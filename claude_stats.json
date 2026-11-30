@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "lastComputedDate": "2026-11-29",
-  "totalUserPrompts": 21675,
+  "lastComputedDate": "2026-11-30",
+  "totalUserPrompts": 21733,
   "totalSessions": 524,
-  "totalToolCalls": 139920,
+  "totalToolCalls": 140114,
   "totalMessages": 147332,
   "firstSessionDate": "2025-12-29",
   "modelUsage": {
@@ -32,10 +32,10 @@
       "cacheCreationInputTokens": 4304353
     },
     "claude-opus-5-5": {
-      "inputTokens": 87244,
-      "outputTokens": 26900183,
-      "cacheReadInputTokens": 8480722974,
-      "cacheCreationInputTokens": 209203418
+      "inputTokens": 87852,
+      "outputTokens": 26987500,
+      "cacheReadInputTokens": 8507569847,
+      "cacheCreationInputTokens": 209489796
     },
     "claude-haiku-4-5-20251001": {
       "inputTokens": 26,
@@ -927,10 +927,21 @@
       "date": "2026-11-29",
       "tokensByModel": {
         "claude-opus-5-5": {
+          "inputTokens": 608,
+          "outputTokens": 87465,
+          "cacheReadInputTokens": 26618685,
+          "cacheCreationInputTokens": 286555
+        }
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "tokensByModel": {
+        "claude-opus-5-5": {
           "inputTokens": 22,
-          "outputTokens": 897,
-          "cacheReadInputTokens": 573263,
-          "cacheCreationInputTokens": 2356
+          "outputTokens": 749,
+          "cacheReadInputTokens": 801451,
+          "cacheCreationInputTokens": 2179
         }
       }
     }
@@ -2774,36 +2785,42 @@
     },
     {
       "date": "2026-11-29",
+      "userPrompts": 58,
+      "sessionCount": 0,
+      "toolCallCount": 195
+    },
+    {
+      "date": "2026-11-30",
       "userPrompts": 4,
       "sessionCount": 0,
-      "toolCallCount": 5
+      "toolCallCount": 4
     }
   ],
   "hourCounts": {
     "17": 301,
-    "13": 285,
-    "22": 185,
-    "23": 121,
+    "13": 287,
+    "22": 187,
+    "23": 123,
     "7": 444,
     "8": 393,
-    "12": 361,
+    "12": 363,
     "11": 403,
     "9": 325,
-    "10": 425,
+    "10": 430,
     "18": 294,
     "14": 276,
-    "15": 327,
-    "16": 316,
-    "0": 22,
-    "20": 236,
-    "19": 248,
-    "21": 121,
+    "15": 329,
+    "16": 318,
+    "0": 24,
+    "20": 238,
+    "19": 250,
+    "21": 123,
     "4": 89,
     "5": 224,
     "6": 332,
-    "1": 8,
+    "1": 10,
     "2": 10,
-    "3": 11
+    "3": 13
   },
   "longestSession": {
     "sessionId": "0d69771c-a005-40c6-8b90-c8d8408025c7",
