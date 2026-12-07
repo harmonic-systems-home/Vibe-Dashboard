@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "lastComputedDate": "2026-12-06",
-  "totalUserPrompts": 22659,
-  "totalSessions": 525,
-  "totalToolCalls": 141998,
+  "lastComputedDate": "2026-12-07",
+  "totalUserPrompts": 22903,
+  "totalSessions": 526,
+  "totalToolCalls": 142278,
   "totalMessages": 147332,
   "firstSessionDate": "2025-12-29",
   "modelUsage": {
@@ -32,10 +32,10 @@
       "cacheCreationInputTokens": 4304353
     },
     "claude-opus-5-5": {
-      "inputTokens": 106998,
-      "outputTokens": 31818845,
-      "cacheReadInputTokens": 10548779052,
-      "cacheCreationInputTokens": 272790645
+      "inputTokens": 112772,
+      "outputTokens": 33335697,
+      "cacheReadInputTokens": 11059261580,
+      "cacheCreationInputTokens": 298531108
     },
     "claude-haiku-4-5-20251001": {
       "inputTokens": 26,
@@ -1010,10 +1010,21 @@
       "date": "2026-12-06",
       "tokensByModel": {
         "claude-opus-5-5": {
-          "inputTokens": 242,
-          "outputTokens": 50713,
-          "cacheReadInputTokens": 24650945,
-          "cacheCreationInputTokens": 5003947
+          "inputTokens": 5880,
+          "outputTokens": 1543684,
+          "cacheReadInputTokens": 510354577,
+          "cacheCreationInputTokens": 29164413
+        }
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "tokensByModel": {
+        "claude-opus-5-5": {
+          "inputTokens": 136,
+          "outputTokens": 23881,
+          "cacheReadInputTokens": 24778896,
+          "cacheCreationInputTokens": 1579997
         }
       }
     }
@@ -2899,36 +2910,42 @@
     },
     {
       "date": "2026-12-06",
-      "userPrompts": 20,
+      "userPrompts": 254,
+      "sessionCount": 1,
+      "toolCallCount": 278
+    },
+    {
+      "date": "2026-12-07",
+      "userPrompts": 10,
       "sessionCount": 0,
-      "toolCallCount": 7
+      "toolCallCount": 9
     }
   ],
   "hourCounts": {
-    "17": 365,
-    "13": 321,
-    "22": 215,
-    "23": 162,
+    "17": 369,
+    "13": 324,
+    "22": 222,
+    "23": 168,
     "7": 444,
     "8": 393,
-    "12": 403,
-    "11": 442,
+    "12": 427,
+    "11": 469,
     "9": 325,
-    "10": 502,
-    "18": 332,
+    "10": 527,
+    "18": 337,
     "14": 276,
-    "15": 380,
-    "16": 391,
-    "0": 68,
-    "20": 271,
-    "19": 296,
-    "21": 173,
+    "15": 384,
+    "16": 394,
+    "0": 72,
+    "20": 284,
+    "19": 307,
+    "21": 182,
     "4": 89,
     "5": 224,
     "6": 332,
-    "3": 36,
-    "1": 33,
-    "2": 18
+    "3": 42,
+    "2": 29,
+    "1": 39
   },
   "longestSession": {
     "sessionId": "0d69771c-a005-40c6-8b90-c8d8408025c7",
