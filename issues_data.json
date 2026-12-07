@@ -1,19 +1,24 @@
 {
-  "generated_at": "2026-12-07T10:11:24.581512+00:00",
+  "generated_at": "2026-12-07T20:36:49.009391+00:00",
   "stats": {
-    "total": 672,
-    "open": 143,
+    "total": 673,
+    "open": 144,
     "closed": 529,
     "close_rate": 79,
     "opened_last_30": 97,
-    "closed_last_30": 64,
+    "closed_last_30": 62,
     "opened_last_90": 229,
-    "closed_last_90": 171,
+    "closed_last_90": 170,
     "median_days_to_close": 0.3,
-    "median_open_age_days": 87.5,
-    "oldest_open_days": 265.8,
+    "median_open_age_days": 87.9,
+    "oldest_open_days": 266.3,
     "repo_count": 24,
     "by_repo": {
+      "Dealer3": {
+        "open": 13,
+        "closed": 42,
+        "total": 55
+      },
       "rusty-bidding-bot": {
         "open": 4,
         "closed": 8,
@@ -83,11 +88,6 @@
         "open": 5,
         "closed": 5,
         "total": 10
-      },
-      "Dealer3": {
-        "open": 12,
-        "closed": 42,
-        "total": 54
       },
       "pbn-to-pdf": {
         "open": 0,
@@ -166,7 +166,7 @@
       "full_name": "bridge-craftwork/Dealer3",
       "url": "https://github.com/bridge-craftwork/Dealer3",
       "external": false,
-      "open": 12,
+      "open": 13,
       "closed": 42
     },
     {
@@ -331,6 +331,20 @@
     }
   ],
   "issues": [
+    {
+      "repo": "Dealer3",
+      "full_name": "bridge-craftwork/Dealer3",
+      "external": false,
+      "number": 141,
+      "title": "--input-deals: optional rotations (try each deal in all 4 rotations, keep the first match)",
+      "state": "open",
+      "created_at": "2026-12-07T15:30:04Z",
+      "closed_at": null,
+      "url": "https://github.com/bridge-craftwork/Dealer3/issues/141",
+      "labels": [],
+      "comments": 1,
+      "author": "Rick-Wilson"
+    },
     {
       "repo": "rusty-bidding-bot",
       "full_name": "bridge-craftwork/rusty-bidding-bot",
