@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "lastComputedDate": "2026-12-09",
-  "totalUserPrompts": 23418,
-  "totalSessions": 529,
-  "totalToolCalls": 143290,
+  "lastComputedDate": "2026-12-10",
+  "totalUserPrompts": 23727,
+  "totalSessions": 530,
+  "totalToolCalls": 144535,
   "totalMessages": 147332,
   "firstSessionDate": "2025-12-29",
   "modelUsage": {
@@ -32,10 +32,10 @@
       "cacheCreationInputTokens": 4304353
     },
     "claude-opus-5-5": {
-      "inputTokens": 122786,
-      "outputTokens": 35610769,
-      "cacheReadInputTokens": 11834301659,
-      "cacheCreationInputTokens": 333963215
+      "inputTokens": 129332,
+      "outputTokens": 37642934,
+      "cacheReadInputTokens": 12773656967,
+      "cacheCreationInputTokens": 351657975
     },
     "claude-haiku-4-5-20251001": {
       "inputTokens": 26,
@@ -50,10 +50,10 @@
       "cacheCreationInputTokens": 4757478
     },
     "claude-haiku-5-5": {
-      "inputTokens": 168,
-      "outputTokens": 92837,
-      "cacheReadInputTokens": 1789989,
-      "cacheCreationInputTokens": 754331
+      "inputTokens": 178,
+      "outputTokens": 99409,
+      "cacheReadInputTokens": 1850760,
+      "cacheCreationInputTokens": 780394
     },
     "claude-fable-5-2": {
       "inputTokens": 4450,
@@ -1049,10 +1049,16 @@
       "date": "2026-12-09",
       "tokensByModel": {
         "claude-opus-5-5": {
-          "inputTokens": 34,
-          "outputTokens": 8453,
-          "cacheReadInputTokens": 4256180,
-          "cacheCreationInputTokens": 20541
+          "inputTokens": 6580,
+          "outputTokens": 2040618,
+          "cacheReadInputTokens": 943611488,
+          "cacheCreationInputTokens": 17715301
+        },
+        "claude-haiku-5-5": {
+          "inputTokens": 10,
+          "outputTokens": 6572,
+          "cacheReadInputTokens": 60771,
+          "cacheCreationInputTokens": 26063
         }
       }
     }
@@ -2956,9 +2962,9 @@
     },
     {
       "date": "2026-12-09",
-      "userPrompts": 4,
-      "sessionCount": 0,
-      "toolCallCount": 0
+      "userPrompts": 313,
+      "sessionCount": 1,
+      "toolCallCount": 1245
     }
   ],
   "hourCounts": {
@@ -2977,7 +2983,7 @@
     "19": 314,
     "18": 362,
     "20": 303,
-    "21": 185,
+    "21": 194,
     "4": 89,
     "5": 224,
     "6": 332,
