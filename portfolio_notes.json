@@ -1,0 +1,1171 @@
+{
+  "portfolio": {
+    "overview": "One developer's portfolio across three GitHub owners. Most of it (bridge-craftwork) is a contract-bridge ecosystem: Bridge Classroom, a browser-based teaching and practice app, sits on top of self-hosted services (dealer, double-dummy solver, table, seat, event parser, card PDF) running on one droplet configured in bridge-craftwork-platform; rusty-bidding-bot and bridge-common-conventions supply bidding logic and the shared convention vocabulary; convention-card and its BBO extensions handle convention cards; and Rust libraries (bridge-types, Bridge-Parsers, bridge-solver, Dealer3, bridge-wrangler, pbn-to-pdf) plus lesson repos turn deals into classroom handouts. harmonic-systems-home holds home automation and house projects, Apple apps (Kennit, IceQueue, BT label printing), astronomy tools and personal projects; Rick-Wilson is the personal account.",
+    "priorities": []
+  },
+  "repos": {
+    "bridge-craftwork/ABS-Lessons": {
+      "area": "bridge-teaching",
+      "kind": "content",
+      "tech": "PBN/PDF content + shell build config",
+      "depends_on": [
+        "bridge-craftwork/bridge-lesson-packaging",
+        "bridge-craftwork/bridge-wrangler",
+        "bridge-craftwork/pdf-handouts"
+      ],
+      "visibility": "private"
+    },
+    "bridge-craftwork/acbl-proxy": {
+      "description": "Pipeline that scrapes the ACBL tournament calendar into a Google Sheet and per-district Google Calendars. A Google Apps Script refreshes nightly; because ACBL's site is now behind a Cloudflare bot check, a local headed-Chrome Playwright scraper (run by a launchd job) fetches the data and posts it to the Apps Script web app. A small Express proxy on Google Cloud Run was the original fetch path.",
+      "area": "bridge-tools",
+      "kind": "service",
+      "tech": "Node.js/Express (Cloud Run) + Google Apps Script + Playwright",
+      "status_note": "Cloud Run proxy is blocked by Cloudflare since Aug 2026; the local Playwright scraper is the working ingest path.",
+      "depends_on": [],
+      "docs": [
+        "README.md",
+        "CLAUDE.md"
+      ],
+      "next_steps": []
+    },
+    "bridge-craftwork/Baker-Bridge": {
+      "description": "Content pipeline that extracts the Baker Bridge lesson website (HTML mirror) into CSV and then into interactive PBN files with explicit control directives ([show], [BID], [PLAY], [NEXT]...). It produces two exports from one master collection: bridge-classroom/ (manifest + interactive PBNs served to the Bridge Classroom app, which renders them as a 'dumb renderer') and Rotations/ (rotated, sliced and replicated PBN/PDF sets with dealing sheets for face-to-face classes). Passer (opponent) hands are generated deterministically and rejected if a bidding engine would have them bid.",
+      "area": "bridge-teaching",
+      "kind": "content",
+      "tech": "Python (BeautifulSoup) + shell build scripts; PBN/PDF output",
+      "depends_on": [
+        "bridge-craftwork/bridge-wrangler",
+        "bridge-craftwork/Dealer3",
+        "bridge-craftwork/pbn-to-pdf"
+      ],
+      "docs": [
+        "README.md",
+        "CLAUDE.md",
+        "Tools/rotations-contract.md",
+        "Tools/face-to-face-contract.md",
+        "Tools/passer-fill-bba-redesign.md"
+      ],
+      "next_steps": [
+        "Retire the frozen Package/ folder once the Bridge Classroom cutover to bridge-classroom/ is complete"
+      ]
+    },
+    "bridge-craftwork/bba-mac-private": {
+      "area": "bridge-bidding",
+      "kind": "library",
+      "tech": "C#/.NET NativeAOT, C API",
+      "depends_on": [],
+      "visibility": "private"
+    },
+    "bridge-craftwork/bba-native-libraries": {
+      "description": "Builds self-contained native libraries (macOS .dylib, Linux .so, Windows .dll) from Edward Piwowar's managed .NET EPBot bidding-engine DLL using NativeAOT, with a thin 1:1 C FFI layer and a C header (include/epbot.h) exposing all ~66 EPBot functions. Lets Rust/C/Python tools call the BBA/EPBot engine without a .NET runtime; callers (e.g. a BBA CLI) do the table orchestration.",
+      "area": "bridge-bidding",
+      "kind": "library",
+      "tech": "C#/.NET NativeAOT, C FFI",
+      "depends_on": [],
+      "docs": [
+        "README.md",
+        "CLAUDE.md",
+        "include/epbot.h"
+      ],
+      "next_steps": []
+    },
+    "bridge-craftwork/ben-service": {
+      "area": "bridge-platform",
+      "kind": "config",
+      "tech": "Docker (upstream ghcr.io/lorserker/ben-play image), ADR docs",
+      "depends_on": [
+        "bridge-craftwork/bridge-craftwork-platform"
+      ],
+      "visibility": "private"
+    },
+    "bridge-craftwork/Better-BBO-Convention-Card": {
+      "description": "Browser extension (Chrome, Edge, Firefox, Safari) that improves Bridge Base Online's convention-card manager: print that fits one page, ACBL-format PDF export (fillable or flat), JSON export/import, PDF import, open-in-tab, list sorting, and hand-off of a card to the bridge-craftwork.com card editor or Bridge Classroom. PDFs are rendered in the browser by the convention-card library.",
+      "area": "bridge-bidding",
+      "kind": "browser-extension",
+      "tech": "JavaScript (Manifest V3), Vite, Vitest; Safari via Xcode",
+      "status_note": "1.0.0 live on Chrome Web Store and Edge Add-ons; Firefox and Mac App Store pending review.",
+      "depends_on": [
+        "bridge-craftwork/convention-card",
+        "bridge-craftwork/bridge-craftwork-site"
+      ],
+      "docs": [
+        "README.md",
+        "BUILD.md",
+        "docs/architecture.md",
+        "store/submission.md"
+      ],
+      "next_steps": [
+        "Firefox Add-ons and Mac App Store 1.0.0 submissions awaiting review (submitted 27 Nov)",
+        "Finish testing on real BBO beyond Chrome before remaining store releases",
+        "Bump the convention-card pin to read the bridge-common-conventions pack (Phase 7 cut-over item)"
+      ]
+    },
+    "bridge-craftwork/bidbase": {
+      "description": "Rust port of Nelson Ford's CardShark BidBase, a rule-based bridge bidder whose knowledge is an Access database of ~16,800 rules, together with his original VB6 programs and rules (published with his written permission). Workspace crates: the engine (2018 and 2026 rule sets), a CLI that bids hands and explains which rules matched, a WASM build powering bridge-craftwork.com/bidbase, and a port of his Bidding Practice program (native and web). Also used to benchmark against BBA and rusty-bidding-bot and to mine rules for Rusty.",
+      "area": "bridge-bidding",
+      "kind": "library",
+      "tech": "Rust (workspace, WASM, egui)",
+      "depends_on": [
+        "bridge-craftwork/bridge-types",
+        "bridge-craftwork/bridge-encodings",
+        "bridge-craftwork/convention-card",
+        "bridge-craftwork/rusty-bidding-bot"
+      ],
+      "docs": [
+        "README.md",
+        "CLAUDE.md",
+        "docs/PORTING.md",
+        "docs/ENGINE-2026.md",
+        "docs/PRACTICE-PROGRAM.md"
+      ],
+      "next_steps": [
+        "Port Nelson's Editor to Rust (editing the CSVs under data/), then BidSim and the File Viewer",
+        "Measure BidBase against BBA and Rusty on the same deals, scored double-dummy",
+        "Improve Rusty's rules from BidBase's ruleset: coverage gaps, treatments, cited sources",
+        "Add hand valuation (3 rules need it)"
+      ]
+    },
+    "bridge-craftwork/Bridge-Attendance": {
+      "area": "bridge-teaching",
+      "kind": "cli-tool",
+      "tech": "Rust CLI + Python scripts + Cloudflare Workers (Hono, D1)",
+      "depends_on": [
+        "bridge-craftwork/Bridge-Classroom"
+      ],
+      "visibility": "private"
+    },
+    "bridge-craftwork/Bridge-Classroom": {
+      "description": "The flagship bridge teaching platform (bridge-classroom.com / .org): student practice on lesson collections (bidding and play from interactive PBNs), classroom and assignment management, teacher dashboards and progress tracking, convention cards, game analysis, multiplayer server tables with bots, and a teacher 'stage' for presenting PDFs to a class. Vue 3 frontend with a Rust/Axum + SQLite API; it calls the bridge-craftwork droplet services (BBA bidding, double-dummy solver, BEN/CardBot, dealer, table service, event parser) and embeds rusty-bidding-bot and bridge-solver as WASM.",
+      "area": "bridge-teaching",
+      "kind": "web-app",
+      "tech": "Vue 3 + Vite frontend; Rust (Axum, sqlx/SQLite) backend; Cloudflare Workers/GitHub Pages",
+      "depends_on": [
+        "bridge-craftwork/convention-card",
+        "bridge-craftwork/rusty-bidding-bot",
+        "bridge-craftwork/bridge-solver",
+        "bridge-craftwork/Baker-Bridge",
+        "bridge-craftwork/bridge-solver-service",
+        "bridge-craftwork/Bridge-Dealer-Service",
+        "bridge-craftwork/bridge-table-service",
+        "bridge-craftwork/Bridge-Event-Parser-Service",
+        "bridge-craftwork/bridge-common-conventions",
+        "bridge-craftwork/bridge-craftwork-platform"
+      ],
+      "docs": [
+        "CLAUDE.md",
+        "documentation/README.md",
+        "documentation/PROJECT_OVERVIEW.md",
+        "documentation/app-architecture.md",
+        "documentation/table-console-roadmap.md"
+      ],
+      "next_steps": [
+        "Table console: lesson collections (toc.json-driven) as a deal source",
+        "Table console: ?lin= launch parameter and a game-analysis launch button",
+        "Table console: bid-only / play-only modes (designed, next slice)"
+      ]
+    },
+    "bridge-craftwork/bridge-classroom-bug-artifacts": {
+      "area": "bridge-teaching",
+      "kind": "data",
+      "tech": "GitHub repo used as data store (JSON + JPEG bundles)",
+      "depends_on": [
+        "bridge-craftwork/Bridge-Classroom"
+      ],
+      "visibility": "private"
+    },
+    "bridge-craftwork/bridge-classroom-fetch": {
+      "description": "One source tree for two browser extensions. Bridge Classroom Fetch adds an 'Analyze in Bridge Classroom' button on ACBL Live tournament results, my.acbl.org club results and Bridge Base Online history, scrapes boards, contracts and scores, and hands normalized JSON to Bridge Classroom's game analysis, so users never download and re-upload PBN/BWS files. Its sibling Bridge Craftwork DD adds double-dummy review inside BBO's hand viewer.",
+      "area": "bridge-tools",
+      "kind": "browser-extension",
+      "tech": "Vanilla JavaScript (Manifest V3), Vite, Vitest, Playwright; Safari via Xcode",
+      "status_note": "Published on Chrome Web Store, Edge Add-ons and Firefox Add-ons (Fetch 1.1.0, DD 1.1.1).",
+      "depends_on": [
+        "bridge-craftwork/Bridge-Classroom",
+        "bridge-craftwork/bridge-solver"
+      ],
+      "docs": [
+        "README.md",
+        "CLAUDE.md",
+        "docs/architecture.md",
+        "docs/normalized-schema.md",
+        "docs/ingest-protocol.md"
+      ],
+      "next_steps": [
+        "Support ACBL Live team events (not supported yet)"
+      ]
+    },
+    "bridge-craftwork/bridge-common-conventions": {
+      "description": "Content repo of card-independent bridge convention definitions: common names for convention-card settings, contexts, treatments, alerts and announced names, plus the .bid rule files for rusty-bidding-bot. CI validates everything with the engine and publishes a single pack.json snapshot to a 'published' branch (with a browsable overview page) that convention-card, rusty-bidding-bot, Bridge Classroom and the card editor read at run time.",
+      "area": "bridge-bidding",
+      "kind": "data",
+      "tech": "TOML + .bid rule files; Python checks; GitHub Actions publish",
+      "status_note": "Phases 0-7 done (cut-over Nov 2026); pack is live and read by the card tools and engine. README still says 'being set up'.",
+      "depends_on": [
+        "bridge-craftwork/rusty-bidding-bot",
+        "bridge-craftwork/Dealer3"
+      ],
+      "docs": [
+        "README.md",
+        "CLAUDE.md",
+        "docs/PLAN.md",
+        "docs/CONTRACT.md",
+        "docs/WORKED-EXAMPLES.md"
+      ],
+      "next_steps": [
+        "Finish Phase 7 cut-over leftovers: Better BBO Convention Card pin bump and ID checks (test a save to a real BBO account)",
+        "Validate Practice-Bidding-Scenarios and lesson-studio IDs against the snapshot",
+        "Phase 8: deals and references (dealer scripts in rbb; scripts validated like rules)"
+      ]
+    },
+    "bridge-craftwork/bridge-craftwork-platform": {
+      "area": "bridge-platform",
+      "kind": "config",
+      "tech": "Docker Compose, Caddy, Prometheus/Grafana, shell; Rust service template",
+      "depends_on": [
+        "bridge-craftwork/Bridge-Dealer-Service",
+        "bridge-craftwork/Bridge-Event-Parser-Service",
+        "bridge-craftwork/bridge-solver-service",
+        "bridge-craftwork/bridge-table-service",
+        "bridge-craftwork/rusty-seat-service",
+        "bridge-craftwork/card-pdf-service",
+        "bridge-craftwork/ben-service"
+      ],
+      "visibility": "private"
+    },
+    "bridge-craftwork/bridge-craftwork-site": {
+      "description": "The bridge-craftwork.com launcher and documentation site: a Cloudflare Worker with static assets that serves tool tiles (Try in browser / Download CLI / Docs / Source) and routes each tool's path (/pbn-to-pdf/, /dealer3/, /pdf-handouts/, /bridge-solver/, /rusty-bidding-bot/, /card/, /bidbase/) to that tool's own Cloudflare Pages project. It resolves latest-release downloads at request time and hosts product and privacy pages for the browser extensions.",
+      "area": "bridge-web",
+      "kind": "website",
+      "tech": "Cloudflare Worker (JavaScript) + static HTML/CSS",
+      "status_note": "Live; PLAN phases 3-4 done (2026-09-01), documentation phases still open.",
+      "depends_on": [
+        "bridge-craftwork/pbn-to-pdf",
+        "bridge-craftwork/Dealer3",
+        "bridge-craftwork/pdf-handouts",
+        "bridge-craftwork/bridge-solver",
+        "bridge-craftwork/rusty-bidding-bot",
+        "bridge-craftwork/convention-card",
+        "bridge-craftwork/bidbase"
+      ],
+      "docs": [
+        "README.md",
+        "CLAUDE.md",
+        "PLAN.md"
+      ],
+      "next_steps": [
+        "Phase 5: per-tool documentation at /docs/<tool>/ plus machine-readable docs (llms.txt, issue #3)",
+        "Phase 6: repoint Bridge-Classroom's hub tile and CLAUDE.md to the bridge-craftwork.com tool paths, and cross-link the two sites",
+        "Phase 2: mount the remaining tools on paths instead of subdomains"
+      ]
+    },
+    "bridge-craftwork/Bridge-Dealer-Scripts": {
+      "description": "Collection of dealer scripts and helper JavaScript for generating practice deals in Bridge Base Online's deal generator, organized into Lessons, Training, Analysis, Library and Sandbox folders, plus a lesson-hands menu and ABS button definitions. An older, BBO-facing predecessor to the dealer3-based tooling.",
+      "area": "bridge-teaching",
+      "kind": "content",
+      "tech": "Dealer scripts + JavaScript (BBO)",
+      "status_note": "Inactive since March 2024.",
+      "depends_on": [],
+      "docs": [
+        "README.md"
+      ],
+      "next_steps": []
+    },
+    "bridge-craftwork/Bridge-Dealer-Service": {
+      "area": "bridge-platform",
+      "kind": "service",
+      "tech": "Rust (Axum), Docker",
+      "depends_on": [
+        "bridge-craftwork/Dealer3"
+      ],
+      "visibility": "private"
+    },
+    "bridge-craftwork/bridge-encodings": {
+      "description": "Rust library of parsers and writers for bridge file formats: PBN (including in-place editing of hand-authored files and a DoubleDummyPlay section), BBO LIN, and dealer's oneline format. Builds on bridge-types and is a shared dependency of most bridge-craftwork Rust tools and services.",
+      "area": "bridge-tools",
+      "kind": "library",
+      "tech": "Rust",
+      "depends_on": [
+        "bridge-craftwork/bridge-types"
+      ],
+      "docs": [
+        "README.md",
+        "docs/double-dummy-play.md",
+        "docs/pbn_v21.txt"
+      ],
+      "next_steps": []
+    },
+    "bridge-craftwork/Bridge-Event-Parser-Service": {
+      "description": "Containerized REST service that parses club and tournament bridge event files (PBN/LIN and related result files) via the Bridge-Parsers crate and returns normalized JSON, including double-dummy tables. Deployed on the bridge-craftwork droplet as the game-parser endpoint used by Bridge Classroom's game analysis.",
+      "area": "bridge-platform",
+      "kind": "service",
+      "tech": "Rust (Axum), Docker",
+      "depends_on": [
+        "bridge-craftwork/Bridge-Parsers",
+        "bridge-craftwork/bridge-types",
+        "bridge-craftwork/bridge-encodings"
+      ],
+      "docs": [
+        "CLAUDE.md"
+      ],
+      "next_steps": []
+    },
+    "bridge-craftwork/bridge-gallery": {
+      "description": "Shared bridge-table UI component library (npm package @bridge-craftwork/bridge-components) with two parallel renderers, Vue 3 and plain JavaScript, over one geometry core, plus a live gallery of every app's scenes at each supported layout. It defines three fixed scaled canvases (wide/standard/tall), panel modes, viewer vs compass orientation and large senior-friendly cards and bidding-box calls. Consumed by git tag from Bridge-Classroom, lesson-studio and the lesson-stage popout; build-less apps copy the committed dist/ bundle.",
+      "area": "bridge-platform",
+      "kind": "library",
+      "tech": "JavaScript, Vue 3, Vite, Vitest, Playwright parity tests",
+      "status_note": "v0.1.0; layout set decided 2026-12-09, recent work on the C1 teacher console scenes",
+      "depends_on": [],
+      "docs": [
+        "README.md",
+        "CLAUDE.md"
+      ],
+      "next_steps": [
+        "Phone fallback layout (decided but not built yet)"
+      ]
+    },
+    "bridge-craftwork/Bridge-Game-Analysis": {
+      "description": "Club Game Analysis: a web app that explains a bridge player's club or tournament results board by board, classifying each result by cause (good play, lucky, auction error, play error, defense error, unlucky). Input is uploaded ACBLscore BWS+PBN files, a normalized-schema JSON file, or a push from the ACBL Live browser extension. Now a hand-authored static SPA on GitHub Pages: parsing is delegated to Bridge-Event-Parser-Service, auctions come from the BBA server, and double-dummy runs in-browser via the bridge-solver WASM build; boards hand off to Bridge-Classroom's table and to the solver site.",
+      "area": "bridge-tools",
+      "kind": "web-app",
+      "tech": "Static HTML/JS SPA (GitHub Pages), bridge-solver WASM; retired Rust/Axum backend",
+      "status_note": "Live on GitHub Pages; droplet container backend retired 2026-06-29",
+      "depends_on": [
+        "bridge-craftwork/Bridge-Event-Parser-Service",
+        "bridge-craftwork/bridge-solver",
+        "bridge-craftwork/Bridge-Classroom"
+      ],
+      "docs": [
+        "CLAUDE.md",
+        "docs/user-guide.md",
+        "docs/analysis.md"
+      ],
+      "next_steps": []
+    },
+    "bridge-craftwork/bridge-lesson-packaging": {
+      "description": "Collection-agnostic toolset that turns a lesson collection's PBN deals into standard mixed-use teaching materials: board-set slicing, Full Table / North-South / South rotations, block replication for multi-table play, PDFs (dealer summaries, bidding sheets, declarer's plans) and merged handouts, for both in-person and online (e.g. Shark Bridge) classes. Each lesson repo supplies deals plus a small config and calls package.sh, replacing drifting per-collection scripts. Also ships stats.py, rotations_manifest.py (navigation manifest for web pickers) and a deal-survey difficulty profiler.",
+      "area": "bridge-teaching",
+      "kind": "cli-tool",
+      "tech": "Bash + Python (deal-survey in Rust)",
+      "status_note": "v1 complete; validated byte-for-byte against an existing collection's output",
+      "depends_on": [
+        "bridge-craftwork/bridge-wrangler",
+        "bridge-craftwork/pdf-handouts"
+      ],
+      "docs": [
+        "README.md",
+        "CONTRACT.md",
+        "deal-survey-spec.md",
+        "configs/example.conf"
+      ],
+      "next_steps": [
+        "Per-collection cutover: point each lesson repo at the shared package.sh and retire its own build script"
+      ]
+    },
+    "bridge-craftwork/Bridge-Lessons-Advanced": {
+      "description": "Placeholder repo for advanced bridge lesson material; currently holds a single annotated PBN practice file (Mini-Maxi Roman 2D opening) with [bid] prompts and commentary in the Bridge-Classroom lesson format.",
+      "area": "bridge-teaching",
+      "kind": "content",
+      "tech": "PBN",
+      "status_note": "Single initial commit; essentially a stub",
+      "depends_on": [],
+      "docs": [],
+      "next_steps": []
+    },
+    "bridge-craftwork/Bridge-Lessons-by-Andrew-Rowberg": {
+      "description": "Precision 1C bidding lessons built from Andrew Rowberg's leveled auction material. Python pipeline parses the source auction text, expands and annotates the auctions, merges them with the deal PBN and emits Lock-Step practice lessons (Responder, Opener and Mixed variants) as South-perspective PBN with [BID] prompts for Bridge-Classroom, plus PDFs via pbn-to-pdf.",
+      "area": "bridge-bidding",
+      "kind": "content",
+      "tech": "Python, PBN",
+      "depends_on": [
+        "bridge-craftwork/pbn-to-pdf"
+      ],
+      "docs": [
+        "generate_pbn.py",
+        "generate_lesson.py"
+      ],
+      "next_steps": []
+    },
+    "bridge-craftwork/Bridge-Lessons-by-Eddie-Kantar": {
+      "area": "bridge-teaching",
+      "kind": "content",
+      "tech": "PBN, Bash + Python build",
+      "depends_on": [
+        "bridge-craftwork/bridge-lesson-packaging",
+        "bridge-craftwork/bridge-wrangler"
+      ],
+      "visibility": "private"
+    },
+    "bridge-craftwork/Bridge-Lessons-by-Grant-Robinson": {
+      "area": "bridge-teaching",
+      "kind": "content",
+      "tech": "PBN, Bash build",
+      "depends_on": [
+        "bridge-craftwork/bridge-wrangler",
+        "bridge-craftwork/pdf-handouts"
+      ],
+      "visibility": "private"
+    },
+    "bridge-craftwork/bridge-master": {
+      "area": "bridge-tools",
+      "kind": "data",
+      "tech": "Node.js",
+      "depends_on": [],
+      "visibility": "private"
+    },
+    "bridge-craftwork/Bridge-OCR": {
+      "description": "Empty placeholder repo for a planned bridge OCR tool (e.g. reading hand records or scoresheets from images); contains only a license and .gitignore.",
+      "area": "bridge-tools",
+      "kind": "cli-tool",
+      "tech": "none yet",
+      "status_note": "Empty stub, no code",
+      "depends_on": [],
+      "docs": [],
+      "next_steps": []
+    },
+    "bridge-craftwork/Bridge-Offline-Practice": {
+      "description": "Early Vue 3 web app for practicing bridge bidding from PBN files with recorded auctions and commentary: the student bids from their seat with a bidding box, gets immediate feedback, and sees full commentary after the auction. An early standalone prototype of PBN-driven bidding practice, the same [BID]-prompt lesson format later used by Bridge-Classroom lessons.",
+      "area": "bridge-bidding",
+      "kind": "web-app",
+      "tech": "Vue 3 + Vite",
+      "status_note": "Prototype; untouched since initial commits",
+      "depends_on": [],
+      "docs": [
+        "README.md"
+      ],
+      "next_steps": [
+        "Student progress tracking (local results, per-convention accuracy, history)",
+        "Teacher integration (export results, aggregate stats, assign practice sets)",
+        "PWA support for offline mobile use",
+        "Full auction replay mode",
+        "Multiple bidding system / custom convention card support"
+      ]
+    },
+    "bridge-craftwork/Bridge-Parsers": {
+      "description": "Rust library and CLI for bridge file formats: reads Bridgemate BWS databases (via mdbtools), PBN and BBO LIN, exports Excel hand records and game results, merges PBN hands with BWS scores, fetches ACBL Live masterpoints and resolves short links to BBO hand records. PBN reading/writing now comes from bridge-encodings (re-exported); this crate keeps BWS, XLSX and ACBL integration.",
+      "area": "bridge-tools",
+      "kind": "library",
+      "tech": "Rust (library + CLI)",
+      "depends_on": [
+        "bridge-craftwork/bridge-types",
+        "bridge-craftwork/bridge-encodings"
+      ],
+      "docs": [
+        "README.md",
+        "CLAUDE.md"
+      ],
+      "next_steps": []
+    },
+    "bridge-craftwork/bridge-rulebot": {
+      "description": "Deterministic, stateless rule-based cardplay bot for Bridge Classroom with teachable reason codes: each decision returns the card, a stable rule slug and a student-facing explanation (opening leads, second-hand-low, third-hand-high, attitude/count signals, ruffing, minimal declarer play). Sub-millisecond, it fills the gap between random-legal play and the slow-to-start BEN engine. Used natively by bridge-table-service and as a WASM wrapper vendored into the Bridge-Classroom frontend by CI.",
+      "area": "bridge-platform",
+      "kind": "library",
+      "tech": "Rust (wasm-clean core) + wasm-bindgen wrapper",
+      "status_note": "V1 rule set implemented; integrated in bridge-table-service and Bridge-Classroom via WASM",
+      "depends_on": [
+        "bridge-craftwork/bridge-types"
+      ],
+      "docs": [
+        "README.md",
+        "CLAUDE.md",
+        "docs/requirements.md",
+        "docs/architecture.md"
+      ],
+      "next_steps": []
+    },
+    "bridge-craftwork/bridge-solver": {
+      "description": "Fast double-dummy solver for bridge with par scoring, card-by-card play analysis and a claim checker. Ships a CLI that annotates PBN files/libraries in Bridge Composer tags, a Rust crate, a WASM build with a browser app (GitHub Pages / bridge-craftwork.com), a C FFI library and a Python package, all over one JSON API. It is the double-dummy engine for the whole ecosystem: solver service, table service claim checks, Bridge Viewer, Game Analysis and Classroom.",
+      "area": "bridge-tools",
+      "kind": "library",
+      "tech": "Rust + WASM, C FFI, Python (maturin); web front end",
+      "status_note": "Released (v2.3.0); browser app and claim checker live",
+      "depends_on": [
+        "bridge-craftwork/bridge-types",
+        "bridge-craftwork/bridge-encodings"
+      ],
+      "docs": [
+        "README.md",
+        "docs/ROADMAP.md",
+        "docs/cli-guide.md",
+        "docs/claim-checker.md",
+        "docs/performance-baseline.md"
+      ],
+      "next_steps": [
+        "Performance plan phases 3-7 (defer the DD table off the critical path first)",
+        "Gallery as a scene grid with URL params and an accept-precomputed-analysis path",
+        "Repin stale sibling repos onto the fixed bridge-types",
+        "Fold EDGAR-Defense-Toolkit's second solver implementation onto this engine",
+        "Parse PBN [Auction] and [Play] so PBN play records get play analysis"
+      ]
+    },
+    "bridge-craftwork/bridge-solver-service": {
+      "area": "bridge-platform",
+      "kind": "service",
+      "tech": "Rust + Axum, SQLite, Docker",
+      "depends_on": [
+        "bridge-craftwork/bridge-solver",
+        "bridge-craftwork/bridge-types",
+        "bridge-craftwork/bridge-encodings",
+        "bridge-craftwork/bridge-craftwork-platform"
+      ],
+      "visibility": "private"
+    },
+    "bridge-craftwork/bridge-table-service": {
+      "description": "Realtime multiplayer bridge table server for Bridge Classroom: server-authoritative bidding and play over WebSockets with event-sourced tables (unlimited undo), teacher-managed class table sets and ad-hoc social tables, HMAC join tickets from the Classroom API, claims verified with bridge-solver, and a stage protocol that mirrors the teacher's lesson pages to a class. Bot seats bid via rusty-seat-service (BBA as rollback) and play via BEN/CardBot, falling back to bridge-rulebot.",
+      "area": "bridge-platform",
+      "kind": "service",
+      "tech": "Rust + Axum WebSockets, Docker",
+      "status_note": "In production behind Bridge Classroom; Rusty bidding replaced BBA in Dec 2026",
+      "depends_on": [
+        "bridge-craftwork/bridge-types",
+        "bridge-craftwork/bridge-encodings",
+        "bridge-craftwork/bridge-rulebot",
+        "bridge-craftwork/bridge-solver",
+        "bridge-craftwork/rusty-seat-service",
+        "bridge-craftwork/ben-service",
+        "bridge-craftwork/bridge-craftwork-platform"
+      ],
+      "docs": [
+        "README.md",
+        "CLAUDE.md",
+        "docs/stage-protocol.md"
+      ],
+      "next_steps": []
+    },
+    "bridge-craftwork/bridge-types": {
+      "description": "Zero-dependency Rust crate of core contract-bridge types: cards, hands (HCP, losers, shape), deals, vulnerability, calls and auctions with legality, contracts and duplicate scoring, tricks and play sequences, and double-dummy play costs, with PBN parsing of the primitives and optional serde. It is the foundation crate under bridge-encodings, bridge-solver, Bridge-Parsers, bridge-rulebot, bridge-wrangler and the Rust services.",
+      "area": "bridge-tools",
+      "kind": "library",
+      "tech": "Rust",
+      "depends_on": [],
+      "docs": [
+        "README.md",
+        "CLAUDE.md",
+        "docs/pbn_v21.txt"
+      ],
+      "next_steps": []
+    },
+    "bridge-craftwork/bridge-viewer": {
+      "description": "Native SwiftUI app for iPhone, iPad and Mac that opens PBN or LIN files and renders printable teaching PDFs (declarer's plans, bidding sheets, dealer summaries, analysis, hand records) using the pbn-to-pdf Rust renderer compiled as a static library via FFI. Adds board index, search, page grid, view-source linked to the PDF, play records by seat, and background double-dummy solving with bridge-solver, saving the annotated PBN.",
+      "area": "apps",
+      "kind": "app",
+      "tech": "Swift/SwiftUI (iOS/iPadOS/macOS) + Rust FFI xcframework",
+      "depends_on": [
+        "bridge-craftwork/pbn-to-pdf",
+        "bridge-craftwork/bridge-encodings",
+        "bridge-craftwork/bridge-solver"
+      ],
+      "docs": [
+        "README.md",
+        "CLAUDE.md",
+        "vendor/README.md"
+      ],
+      "next_steps": []
+    },
+    "bridge-craftwork/bridge-wrangler": {
+      "description": "Rust CLI for operating on PBN files: rotate deals to a dealer/declarer pattern (rotating every seat-bearing tag including double-dummy tables), convert to PDF via pbn-to-pdf, convert to LIN via bridge-encodings, block-replicate boards for multi-table play, filter boards by regex and set Event tags. The workhorse behind lesson packaging and the lesson collections' builds.",
+      "area": "bridge-tools",
+      "kind": "cli-tool",
+      "tech": "Rust",
+      "status_note": "Released (v0.11.x)",
+      "depends_on": [
+        "bridge-craftwork/bridge-types",
+        "bridge-craftwork/bridge-encodings",
+        "bridge-craftwork/pbn-to-pdf"
+      ],
+      "docs": [
+        "README.md"
+      ],
+      "next_steps": []
+    },
+    "bridge-craftwork/bridgemate-companion": {
+      "area": "bridge-tools",
+      "kind": "app",
+      "tech": ".NET 8 (C#) on Windows ARM64",
+      "depends_on": [],
+      "visibility": "private"
+    },
+    "bridge-craftwork/brill-data": {
+      "area": "bridge-bidding",
+      "kind": "data",
+      "tech": "JSON data + Python tools",
+      "depends_on": [
+        "bridge-craftwork/convention-card",
+        "bridge-craftwork/rusty-bidding-bot"
+      ],
+      "visibility": "private"
+    },
+    "bridge-craftwork/card-pdf-service": {
+      "area": "bridge-tools",
+      "kind": "service",
+      "tech": "Node.js + Docker",
+      "depends_on": [
+        "bridge-craftwork/convention-card",
+        "bridge-craftwork/bridge-craftwork-platform"
+      ],
+      "visibility": "private"
+    },
+    "bridge-craftwork/claude-bridge-plugins": {
+      "description": "Claude Code plugin marketplace for bridge-craftwork. Its one plugin, lesson-authoring, is a skill (versioned markdown plus Python scripts such as a lesson linter and a difficulty estimator) for generating and reviewing student-facing bridge lessons from PBN deal files, aimed at beginner classes. Maintainers correct the skill by committing to it, and installed machines pick the change up via auto-update.",
+      "area": "dev-tools",
+      "kind": "config",
+      "tech": "Claude Code plugin (Markdown + Python)",
+      "depends_on": [],
+      "docs": [
+        "README.md",
+        "plugins/lesson-authoring/skills/lesson-authoring/SKILL.md"
+      ],
+      "next_steps": [
+        "SKILL.md assumes Standard American as the default system; adjust if classes teach something else",
+        "Optionally add docs/deal-repo-settings.json as .claude/settings.json in each deal repo so new clones are offered the marketplace"
+      ]
+    },
+    "bridge-craftwork/convention-card": {
+      "description": "The shared bridge convention card: a spec (a synced snapshot of bridge-common-conventions plus format maps for BBO, BridgeWinners/Swan, Bridgodex and BBA), a framework-free JavaScript library (import/export, ACBL PDF fill and read-back), the Vue 3 editor served at bridge-craftwork.com/card/, and the Rust bridge-card crate. It records partnership agreements, not bid meanings. Consumers pin it by git tag: Bridge Classroom, the Better BBO Convention Card extension, rusty-bidding-bot and card-pdf-service.",
+      "area": "bridge-bidding",
+      "kind": "library",
+      "tech": "JavaScript + Vue 3 + Rust, Cloudflare (wrangler)",
+      "status_note": "Phases 0-4 of the migration done; editor live at bridge-craftwork.com/card/ (v0.62.0)",
+      "depends_on": [
+        "bridge-craftwork/bridge-common-conventions"
+      ],
+      "docs": [
+        "CLAUDE.md",
+        "docs/DESIGN.md",
+        "docs/DECISIONS.md",
+        "docs/MIGRATION.md",
+        "docs/FIELD-COVERAGE.md"
+      ],
+      "next_steps": [
+        "Migration Phase 5: every consumer on the one spec (rusty-bidding-bot drops its own skills.toml, lesson-studio validates against the taxonomy, Baker-Bridge carries skill-to-lesson data in its manifest)",
+        "Better BBO Convention Card: use the library for BBO and PDF, with an 'Open in the convention card editor' button",
+        "Writing a card back to BBO waits on finding BBO's save endpoint"
+      ]
+    },
+    "bridge-craftwork/dealer-legacy-shuffle": {
+      "description": "Small Rust library and CLI that reproduces, from a seed, the exact deal sequence of the classic C dealer.exe build (its vintage random() seeding and biased Knuth shuffle), verified against stored test vectors. It preserves seed-compatibility that Dealer3 is dropping, carries the generator's original 1983 UC Regents licensing correctly, and documents the code's lineage in PROVENANCE.md. Deliberately frozen once it matches dealer.exe.",
+      "area": "bridge-tools",
+      "kind": "library",
+      "tech": "Rust",
+      "status_note": "Not actively developed by design: done once it matches dealer.exe",
+      "depends_on": [],
+      "docs": [
+        "README.md",
+        "PLAN.md",
+        "PROVENANCE.md"
+      ],
+      "next_steps": [
+        "Phase 6 dealer3 changes: remove GnuRandom and the compat shuffle path from dealer3",
+        "Move dealer3 from the Unlicense to MIT OR Apache-2.0 and sweep stale credits/claims",
+        "dealer3 major version bump noting -s no longer reproduces dealer.exe; cross-link PROVENANCE"
+      ]
+    },
+    "bridge-craftwork/Dealer3": {
+      "description": "dealer3: a Rust reimplementation of the classic dealer.exe bridge hand generator that runs dealer.exe constraint scripts unchanged, accepts its command line plus DealerV2_4 enhancements, and adds levelling of scenario hand types, double-dummy evaluation and multithreading. Ships a CLI, a WebAssembly build and a browser app at bridge-craftwork.com/dealer3/ (Cloudflare). Workspace crates cover core generation, PBN I/O, a pest parser, the evaluator, levelling and DDS; it builds on the shared bridge-types, bridge-encodings, bridge-solver and rpdd-reader crates.",
+      "area": "bridge-tools",
+      "kind": "cli-tool",
+      "tech": "Rust + WebAssembly, Cloudflare Pages",
+      "status_note": "v1.2.0 (Dec 2026); deliberately not seed-compatible with dealer.exe",
+      "depends_on": [
+        "bridge-craftwork/bridge-types",
+        "bridge-craftwork/bridge-solver",
+        "bridge-craftwork/bridge-encodings",
+        "bridge-craftwork/rpdd-reader"
+      ],
+      "docs": [
+        "README.md",
+        "CLAUDE.md",
+        "docs/implementation_roadmap.md",
+        "docs/leveling-guide.md",
+        "docs/CHANGELOG.md"
+      ],
+      "next_steps": [
+        "Remaining roadmap items are all rated 'unlikely': --bbo-strict warnings (#13), bktfreq, export(side), ltc() losing-trick count"
+      ]
+    },
+    "bridge-craftwork/EDGAR-Defense-Toolkit": {
+      "description": "EDGAR (Error Detection for Game Analysis and Review): Rust tools for players accused of online cheating, who get evidence as thousands of BBO hand-record links. It bulk-fetches cardplay from BBO, uses double-dummy analysis to compute each card's cost, runs statistical and opening-lead hotspot reports, and anonymizes data (CSV, PDF, DOCX) for sharing. Includes a CLI (bbo-csv), debugging and report binaries, and a macOS front end.",
+      "area": "bridge-tools",
+      "kind": "cli-tool",
+      "tech": "Rust (+ macOS app, Python scripts)",
+      "depends_on": [
+        "bridge-craftwork/Bridge-Parsers",
+        "bridge-craftwork/bridge-types",
+        "bridge-craftwork/bridge-solver"
+      ],
+      "docs": [
+        "README.md",
+        "CLAUDE.md"
+      ],
+      "next_steps": []
+    },
+    "bridge-craftwork/lesson-library": {
+      "description": "CC0 content library of one-page bridge topic introductions ('PD lessons') for the Bridge Classroom platform, one markdown + bridge-DSL file per lesson, tagged with taxonomy skill paths so the platform can surface them for remediation, convention-card-driven discovery and curriculum coverage. Content only: the editor, DSL grammar, print pipeline and lint tool live in lesson-studio, whose validator runs in this repo's CI on every PR. Merge to main = published.",
+      "area": "bridge-teaching",
+      "kind": "content",
+      "tech": "Markdown + lesson DSL, GitHub Actions lint",
+      "status_note": "Early: a handful of seed lessons (New Minor Forcing, Lessons 1-6 summary, Opening Leads draft).",
+      "depends_on": [
+        "bridge-craftwork/lesson-studio"
+      ],
+      "docs": [
+        "README.md",
+        "CLAUDE.md",
+        "CONTRIBUTING.md"
+      ],
+      "next_steps": []
+    },
+    "bridge-craftwork/lesson-stage": {
+      "description": "iPadOS classroom presenter for bridge lesson PDFs, replacing GoodReader: tabbed PDF viewing, Apple Pencil annotation stored in content-hash-keyed sidecars, and a tap-to-open bridge popout that plays out a hand from the lesson payload embedded in the PDF. It owns Contract 5 (the PDF attachment/click-map spec) produced by lesson-studio and pbn-to-pdf, runs vendored Bridge-Classroom Vue components in a WKWebView for the popout, and can broadcast the page, ink and zoom to students' Bridge Classroom class pages via bridge-table-service's stage protocol.",
+      "area": "bridge-teaching",
+      "kind": "app",
+      "tech": "Swift/SwiftUI iPadOS (PDFKit, PencilKit) + Vue in WKWebView",
+      "status_note": "In use for classroom teaching; Phases 1, 2, 5 built, Contract 5 reader and class broadcast working; personal/TestFlight distribution.",
+      "depends_on": [
+        "bridge-craftwork/Bridge-Classroom",
+        "bridge-craftwork/bridge-table-service",
+        "bridge-craftwork/bridge-solver-service"
+      ],
+      "docs": [
+        "README.md",
+        "CLAUDE.md",
+        "docs/PLAN.md",
+        "docs/contracts/pdf-attachments.md",
+        "docs/adr/ADR-003-popout-runs-vue-directly.md"
+      ],
+      "next_steps": [
+        "Phase 6 classroom polish: optional dedicated projector UIWindowScene (clean student view) if mirroring proves limiting",
+        "Performance pass with 8 large PDFs open",
+        "Export: flatten Pencil drawings into a PDF copy for sharing marked-up lessons",
+        "Swap the vendored Bridge-Classroom snapshot for @bridge-craftwork/bridge-components when Contract 2's package lands"
+      ]
+    },
+    "bridge-craftwork/lesson-studio": {
+      "description": "Authoring web app and DSL definition for the Bridge Classroom lesson library: a Vue 3 + Milkdown editor that renders bridge blocks (hands, auctions, quizzes, response boxes, plan boxes, tables) as live components and prints one-page PDF lessons via Playwright, embedding the Contract 5 payload. It owns the lesson DSL grammar, the versioned contracts, and the lint tool that lesson-library's CI runs; skill-path taxonomy is synced from the conventions pack and lesson sets. Hosted on GitHub Pages.",
+      "area": "bridge-teaching",
+      "kind": "web-app",
+      "tech": "TypeScript/Vue 3 + Vite, Milkdown/ProseMirror, Playwright, pdf-lib",
+      "status_note": "Phase 1 essentially complete (editor, print to PDF, hosted, CI lint); Phase 2 not started.",
+      "depends_on": [
+        "bridge-craftwork/Bridge-Classroom",
+        "bridge-craftwork/bridge-common-conventions"
+      ],
+      "docs": [
+        "CLAUDE.md",
+        "documentation/lesson-library-architecture.md",
+        "documentation/contracts/dsl-grammar.md",
+        "documentation/contracts/taxonomy-and-front-matter.md",
+        "documentation/lobby-and-session.md"
+      ],
+      "next_steps": [
+        "pdf-handouts integration and branch protection (remaining Phase 1 items)",
+        "Phase 2: publish @bridge-craftwork/bridge-components package and real taxonomy JSON",
+        "Phase 2: wire the deal block to bba-filtered references",
+        "Phase 2: quiz-picker plugin fed by the Practice Bidding Scenarios quiz emitter",
+        "Phase 2: volunteer submit flow (PR on the author's behalf); Phase 3: bridge-classroom.org renders published lessons, remediation and coverage dashboard"
+      ]
+    },
+    "bridge-craftwork/pbn-to-pdf": {
+      "description": "Rust CLI, library and WebAssembly web app that converts PBN bridge files into Bridge Composer-style PDFs: hand diagrams with compass, bidding tables, commentary, play records, 1/2/4 boards per page, and layouts such as analysis, bidding sheets and declarer's plans. Every PDF embeds its source PBN and a click map (Contract 5 'pbn' profile) so lesson-stage can tap a board and play it. bridge-viewer links the crate natively; the browser version runs entirely client-side on Cloudflare Pages.",
+      "area": "bridge-tools",
+      "kind": "cli-tool",
+      "tech": "Rust (printpdf, lopdf, nom) + WASM web front-end",
+      "status_note": "v1.0.0; web version deployed on Cloudflare Pages.",
+      "depends_on": [
+        "bridge-craftwork/bridge-types",
+        "bridge-craftwork/bridge-encodings"
+      ],
+      "docs": [
+        "README.md",
+        "CLAUDE.md",
+        "DESIGN.md",
+        "ROADMAP.md",
+        "docs/AnalysisFormatting.md"
+      ],
+      "next_steps": [
+        "Add Dealer Summary, Winners and Losers, and two-column layouts",
+        "Pre-rotate bidding sheets so the practising player is always South",
+        "GitHub Actions binaries for Windows and Linux, plus an auto-update mechanism",
+        "Optional double-dummy panel",
+        "Only drop '(Practice Page)' from headers when the title is long"
+      ]
+    },
+    "bridge-craftwork/pbs-bbo-extension": {
+      "description": "Chrome (Manifest V3) and Safari browser extension that runs Practice Bidding Scenarios inside Bridge Base Online: a stripped-down derivative of BBOalert keeping only the script engine, shortcuts panel and plugin support (BBA Compare, PBN Capture). PBS data and plugins are fetched at runtime from the Practice-Bidding-Scenarios repo and BBOalert repos rather than bundled. Used by PBS contributors and bidding-practice users.",
+      "area": "bridge-bidding",
+      "kind": "browser-extension",
+      "tech": "JavaScript (Chrome MV3) + Safari Web Extension Xcode wrapper",
+      "status_note": "Beta, for testing by PBS contributors; store release in preparation.",
+      "depends_on": [],
+      "docs": [
+        "README.md",
+        "CLAUDE.md",
+        "PLAN.md",
+        "docs/2026-10-local-dd-solver-plan.md",
+        "docs/testing-with-playwright.md"
+      ],
+      "next_steps": [
+        "Replace the third-party double-dummy service in BBA Compare with a local bridge-solver WebAssembly build, falling back to our own solver service (planned, blocked on bridge-solver#37)"
+      ]
+    },
+    "bridge-craftwork/pdf-handouts": {
+      "description": "Rust CLI, library and in-browser WebAssembly tool for merging PDFs and screenshots into a handout and adding custom headers and footers. The web version runs entirely client-side under a strict Content Security Policy so student data never leaves the browser, and is hosted on Cloudflare Pages under bridge-craftwork.com. lesson-studio plans to use it for page chrome in its lesson print pipeline.",
+      "area": "bridge-tools",
+      "kind": "cli-tool",
+      "tech": "Rust (+ WASM, dependency-free JS front-end)",
+      "status_note": "v1.0.0; web version live on bridge-craftwork.com (moved from GitHub Pages to Cloudflare).",
+      "depends_on": [],
+      "docs": [
+        "README.md",
+        "LIBRARY.md",
+        "STATUS.md",
+        "CLAUDE.md"
+      ],
+      "next_steps": []
+    },
+    "bridge-craftwork/rpdd-library": {
+      "description": "Mirror of Richard Pavlicek's double-dummy tables for 10,485,760 solved bridge deals, split into CDN-served chunks with a versioned manifest so a program or browser can fetch just the piece it needs. The deals themselves are not stored, since they are a pure function of their index computed by rpdd-reader. Republished with Pavlicek's permission on his noncommercial, credited terms.",
+      "area": "bridge-tools",
+      "kind": "data",
+      "tech": "Binary data chunks + JSON manifest, Cloudflare CDN",
+      "depends_on": [],
+      "docs": [
+        "README.md",
+        "docs/design.md",
+        "docs/rpdd.txt"
+      ],
+      "next_steps": []
+    },
+    "bridge-craftwork/rpdd-reader": {
+      "description": "Rust crate and CLI that reads Richard Pavlicek's library of 10,485,760 solved bridge deals: regenerates any deal from its index (a clean reimplementation of his xxdd.exe unranking) and returns its double-dummy table, from his single 241 MB file or from the browser-sized chunks in rpdd-library. Gives other tools a large corpus of deals with known double-dummy results; release binaries for macOS, Linux and Windows.",
+      "area": "bridge-tools",
+      "kind": "library",
+      "tech": "Rust",
+      "depends_on": [
+        "bridge-craftwork/bridge-encodings",
+        "bridge-craftwork/rpdd-library"
+      ],
+      "docs": [
+        "README.md",
+        "docs/design.md",
+        "docs/reference-implementation.py"
+      ],
+      "next_steps": []
+    },
+    "bridge-craftwork/rusty-bidding-bot": {
+      "description": "Open-source rule-based bridge bidding engine in Rust (native, CLI and WASM). Systems and conventions are small rule files in the bidspec language, sourced from bridge-common-conventions and switched on by a convention card (bridge-card from convention-card, .bbsa import), and every call comes with an explanation. Includes rbb bid-pbn (a bba-cli-like batch bidder), a comparison harness against BBA reference auctions, a desktop workbench, a showcase web site, and the engine behind the 'Rusty' robot in the Brill daily events.",
+      "area": "bridge-bidding",
+      "kind": "library",
+      "tech": "Rust workspace (engine, bidspec, CLI, desktop workbench, WASM)",
+      "status_note": "v0.20.0; conventions-first 'practice my card' focus; no end users yet beyond the Brill robot.",
+      "depends_on": [
+        "bridge-craftwork/bridge-types",
+        "bridge-craftwork/convention-card",
+        "bridge-craftwork/bridge-common-conventions"
+      ],
+      "docs": [
+        "CLAUDE.md",
+        "docs/DESIGN.md",
+        "docs/ROADMAP.md",
+        "docs/BIDDING-MODEL.md",
+        "docs/JUDGMENT-LAYER.md"
+      ],
+      "next_steps": [
+        "Foundation pass Phase A: move judgment values onto the convention card (refactor, no bidding change)",
+        "Phase B: simulation for close calls, with a results registry tool",
+        "Phase C: build the bidding primitives and rewrite the hot rule families",
+        "Phase D: express robot cards by settings alone",
+        "Proposed top-down judgment layer for placement, competition and slam entry"
+      ]
+    },
+    "bridge-craftwork/rusty-seat-service": {
+      "description": "Stateless HTTP seat robot that enters Rusty Bidding Bot in the Brill daily robot events via the BEN-compatible seat API: /bid is answered by rbb-engine with its embedded rules and cards, while /lead and /play are forwarded to a BEN instance on the same server. Follows the bridge-craftwork service contract (JSON logs, /healthz, /metrics, gated dashboard, /version with deployment history) and ships as a Docker image to the platform droplet.",
+      "area": "bridge-platform",
+      "kind": "service",
+      "tech": "Rust (axum, tokio, sqlx/SQLite), Docker",
+      "status_note": "In production since 2026-10, entered in the Brill dailies as 'Rusty'.",
+      "depends_on": [
+        "bridge-craftwork/rusty-bidding-bot",
+        "bridge-craftwork/bridge-types",
+        "bridge-craftwork/convention-card",
+        "bridge-craftwork/ben-service",
+        "bridge-craftwork/bridge-craftwork-platform"
+      ],
+      "docs": [
+        "README.md",
+        "CLAUDE.md",
+        "docs/seat-api.txt",
+        "docs/plan-their-system.md"
+      ],
+      "next_steps": []
+    },
+    "harmonic-systems-home/Better-Gmail-Search": {
+      "description": "Chrome extension that adds substring search to Gmail: finds recent conversations by any part of a name, address, subject or preview (e.g. 'smith' matches jsmith@...), with AND/OR/NOT, phrases and grouping. It reads Gmail's own pages in a background tab (no Google Cloud project or API key), caches the last 30 days, and can optionally scan full message text.",
+      "area": "apps",
+      "kind": "browser-extension",
+      "tech": "JavaScript (Manifest V3 Chrome extension)",
+      "status_note": "Early version (0.1.0).",
+      "depends_on": [],
+      "docs": [
+        "README.md",
+        "PRIVACY.md"
+      ],
+      "next_steps": []
+    },
+    "harmonic-systems-home/bridge-tools": {
+      "area": "bridge-teaching",
+      "kind": "cli-tool",
+      "tech": "Bash, Python, PowerShell, Automator workflows",
+      "depends_on": [
+        "bridge-craftwork/pdf-handouts"
+      ],
+      "visibility": "private"
+    },
+    "harmonic-systems-home/BT-Label-Printing-App": {
+      "description": "BTLabel: a native macOS app for designing and printing labels on the Brother P-touch PT-P300BT over Bluetooth Classic (IOBluetooth RFCOMM), with a clean-room raster protocol, live 1-bit preview, icons, images, favorites/history and substitution tokens. Built as a reusable PTouchKit Swift package plus two CLIs (ptsmoke, ptprint) and a SwiftUI/SwiftData app with iCloud sync. Sold on the Mac App Store (5-print trial, $14.99 unlock) and also released free on GitHub; the btlabel.org site lives in site/.",
+      "area": "apps",
+      "kind": "app",
+      "tech": "Swift/SwiftUI macOS + SwiftPM package",
+      "status_note": "Live on the Mac App Store (v1.0.1, Sept 2026) plus a free GitHub edition",
+      "depends_on": [],
+      "docs": [
+        "README.md",
+        "CLAUDE.md",
+        "ARCHITECTURE.md"
+      ],
+      "next_steps": [
+        "Generate IAP promo codes",
+        "Larger font list from NSFontManager available families",
+        "Portrait vs landscape label orientation",
+        "Marketing polish: lead with paste-anything and 'Mac app for the PT-P300BT'",
+        "iPhone/iPad app via a Mac relay (Bonjour) reusing PTouchKit rendering"
+      ]
+    },
+    "harmonic-systems-home/celestron-starsense-controller": {
+      "area": "astronomy",
+      "kind": "docs",
+      "tech": "Ghidra analysis notes",
+      "depends_on": [],
+      "visibility": "private"
+    },
+    "harmonic-systems-home/celestron-workbench": {
+      "description": "Diagnostics for Celestron computerized telescope mounts that use an iPhone's motion sensors as an independent observer of what the mount actually does. An iOS IMU Logger app (Swift, Core Motion) streams to a Mac receiver (Rust workspace: protocol, SQLite storage, analysis, a mount safety state machine and simulator, Celestron discovery/setup, and the `cwb` CLI), with ADRs for every design decision. It has grown a Moon Mosaic capability: attended, camera-closed-loop Moon acquisition and tiled capture plus stitching scripts.",
+      "area": "astronomy",
+      "kind": "app",
+      "tech": "Rust (Mac) + Swift/SwiftUI iOS",
+      "status_note": "M3 in progress (per README)",
+      "depends_on": [],
+      "docs": [
+        "README.md",
+        "docs/plan.md",
+        "docs/adr/0022-attended-moon-acquisition.md",
+        "docs/track2-todo.md",
+        "docs/night-card.md"
+      ],
+      "next_steps": [
+        "Plan Prompt 8: first hardware trial of `cwb mount run` (single-axis indoor low-speed runner under interlocks)",
+        "Moon Mosaic: enable mount tracking during capture",
+        "Moon Mosaic: centre the tile plan on the Moon so every tile contains Moon",
+        "Moon Mosaic: verify the centre-outward search on a night at the real mount"
+      ]
+    },
+    "harmonic-systems-home/family-computing": {
+      "area": "home",
+      "kind": "docs",
+      "tech": "Markdown + shell/Python tools",
+      "depends_on": [],
+      "visibility": "private"
+    },
+    "harmonic-systems-home/harmonic-systems-private": {
+      "area": "personal",
+      "kind": "docs",
+      "tech": "Markdown",
+      "depends_on": [],
+      "visibility": "private"
+    },
+    "harmonic-systems-home/harmonic-systems-site": {
+      "description": "The public harmonicsystems.com site, served by GitHub Pages: a home page, family-history pages (an annotated early-1900s postcard collection, legacy family-tree pages) and the support and privacy pages for the IceQueue app. Planning notes are in harmonic-systems-private.",
+      "area": "personal",
+      "kind": "website",
+      "tech": "Static HTML (GitHub Pages)",
+      "depends_on": [],
+      "docs": [
+        "README.md"
+      ],
+      "next_steps": []
+    },
+    "harmonic-systems-home/Holiday-Lights": {
+      "area": "home",
+      "kind": "config",
+      "tech": "Python (stdlib) + WLED/xLights config",
+      "depends_on": [
+        "harmonic-systems-home/Synology-NAS",
+        "harmonic-systems-home/Home-Assistant"
+      ],
+      "visibility": "private"
+    },
+    "harmonic-systems-home/Home-Assistant": {
+      "area": "home",
+      "kind": "config",
+      "tech": "Home Assistant YAML + Python/shell scripts",
+      "depends_on": [],
+      "visibility": "private"
+    },
+    "harmonic-systems-home/ice-queue": {
+      "area": "apps",
+      "kind": "app",
+      "tech": "Swift/SwiftUI (macOS, iPadOS, iOS)",
+      "depends_on": [],
+      "visibility": "private"
+    },
+    "harmonic-systems-home/Justin-s-Pool": {
+      "description": "Interactive system map, simulator and operating manual for a residential pool equipment pad, built for a non-technical owner: tap equipment and valves to see what flows where, follow heating procedures, practise on a pump-controller menu emulator, and log schedules and service visits. A Vite/React single-file build is deployed to Cloudflare/GitHub Pages; a Cloudflare Worker saves results to the private Justin-s-Pool-data repo.",
+      "area": "home",
+      "kind": "web-app",
+      "tech": "JavaScript/React (Vite) + Cloudflare Worker",
+      "depends_on": [
+        "harmonic-systems-home/Justin-s-Pool-data"
+      ],
+      "docs": [
+        "README.md",
+        "POOL-SYSTEM-HANDOFF.md",
+        "CHANGES-REQUESTED.md",
+        "TABBED-REDESIGN-SPEC.md",
+        "pool-pump-schedule.md"
+      ],
+      "next_steps": [
+        "Add pool volume and turnover data to the pump-energy table",
+        "Schedule editor: keep pump Speed 1 and Speed 2 windows as separate entries",
+        "Gas heater cost model, pending the heater's BTU rating",
+        "Resolve the remaining field-checklist unknowns in POOL-SYSTEM-HANDOFF.md"
+      ]
+    },
+    "harmonic-systems-home/Justin-s-Pool-data": {
+      "area": "home",
+      "kind": "data",
+      "tech": "JSON",
+      "depends_on": [],
+      "visibility": "private"
+    },
+    "harmonic-systems-home/Kennit-App": {
+      "area": "apps",
+      "kind": "app",
+      "tech": "Swift/SwiftUI + SwiftData, CloudKit",
+      "depends_on": [
+        "harmonic-systems-home/kennit-decks"
+      ],
+      "visibility": "private"
+    },
+    "harmonic-systems-home/kennit-decks": {
+      "description": "Source and build scripts for the downloadable premade decks for the Kennit app (a US/Mexican states relief-map deck and an illustrated Authors deck). Each folder builds a .kennitdeck zip (manifest.json plus images) that the app imports; decks are published as GitHub Releases with a decks.json index that kennit.app reads. Lives outside Kennit-App so decks can be rebuilt and republished without an app release; the states deck renders its maps through map-generation-toolset.",
+      "area": "apps",
+      "kind": "content",
+      "tech": "Python build/validate scripts, WebP images",
+      "status_note": "Import-only decks; built .kennitdeck files are published as releases, not tracked in git.",
+      "depends_on": [
+        "harmonic-systems-home/Kennit-App",
+        "harmonic-systems-home/map-generation-toolset"
+      ],
+      "docs": [
+        "README.md",
+        "DECK-FORMAT.md",
+        "PUBLISHING.md"
+      ],
+      "next_steps": []
+    },
+    "harmonic-systems-home/lillian-shed-design": {
+      "area": "home",
+      "kind": "docs",
+      "tech": "Markdown docs, Three.js-style HTML model, Python/shell build scripts",
+      "depends_on": [],
+      "visibility": "private"
+    },
+    "harmonic-systems-home/lillian-shed-model": {
+      "description": "Generated GitHub Pages site hosting the interactive 3D model of a backyard shed (rotate, zoom, toggle framing layers, photo markers, colour-coded damage and proposed work), plus a second shed-planning model and a yard sun/shade planner. Built output only: source lives in the private lillian-shed-design repo and is pushed here by its publish script.",
+      "area": "home",
+      "kind": "website",
+      "tech": "Static HTML/JS (GitHub Pages)",
+      "status_note": "Generated repository; do not edit directly.",
+      "depends_on": [
+        "harmonic-systems-home/lillian-shed-design"
+      ],
+      "docs": [
+        "README.md"
+      ],
+      "next_steps": []
+    },
+    "harmonic-systems-home/Livermore-Bridge-Club": {
+      "area": "bridge-web",
+      "kind": "website",
+      "tech": "WordPress.com block markup, managed via WordPress.com MCP",
+      "depends_on": [],
+      "visibility": "private"
+    },
+    "harmonic-systems-home/map-generation-toolset": {
+      "area": "apps",
+      "kind": "cli-tool",
+      "tech": "Python (GDAL, GeoPandas, rasterio via conda-forge) + Swift/SwiftUI macOS GUI",
+      "depends_on": [],
+      "visibility": "private"
+    },
+    "harmonic-systems-home/photo-library": {
+      "area": "personal",
+      "kind": "data",
+      "tech": "Python scripts + JSON metadata",
+      "depends_on": [],
+      "visibility": "private"
+    },
+    "harmonic-systems-home/pool-pad-controller": {
+      "area": "home",
+      "kind": "hardware",
+      "tech": "ESP32 + ESPHome (custom components), RS-485/Modbus, Home Assistant",
+      "depends_on": [
+        "harmonic-systems-home/Justin-s-Pool"
+      ],
+      "visibility": "private"
+    },
+    "harmonic-systems-home/Synology-NAS": {
+      "area": "home",
+      "kind": "config",
+      "tech": "Docker Compose on Synology DSM",
+      "depends_on": [],
+      "visibility": "private"
+    },
+    "harmonic-systems-home/Vibe-Dashboard": {
+      "description": "Static GitHub Pages dashboard of Rick's development activity across all repos in the personal account and the bridge-craftwork and harmonic-systems-home orgs: commits, lines of code (tokei), language mix, codebase growth, releases, open issues, App Store/browser-store status of apps, and Claude Code usage stats. A GitHub Actions workflow clones every repo and regenerates the JSON data daily and on push; a nightly launchd job pushes Claude stats. Also produces the portfolio summary consumed by planning assistants.",
+      "area": "dev-tools",
+      "kind": "web-app",
+      "tech": "Python data scripts + single-page HTML/JS, GitHub Actions, launchd",
+      "status_note": "Live at harmonic-systems-home.github.io/Vibe-Dashboard, updated daily.",
+      "depends_on": [],
+      "docs": [
+        "README.md",
+        "CLAUDE.md",
+        "APP_MANIFEST.md"
+      ],
+      "next_steps": []
+    },
+    "harmonic-systems-home/wellness-center": {
+      "area": "personal",
+      "kind": "web-app",
+      "tech": "Self-hosted on the home NAS",
+      "depends_on": [
+        "harmonic-systems-home/Synology-NAS"
+      ],
+      "visibility": "private"
+    },
+    "Rick-Wilson/frameo-ha-panel": {
+      "description": "Turns a rooted Frameo digital photo frame (Android 6) into a hybrid photo frame and Home Assistant wall panel without reflashing. A small sideloaded Android overlay app (plain Java, built without Gradle) toggles between the stock slideshow and a kiosk HA dashboard in Firefox, returns to photos after idle, and runs a night mode that switches the backlight off. The lean dashboard and fullscreen card live in the Home-Assistant config repo.",
+      "area": "home",
+      "kind": "app",
+      "tech": "Java (Android, no Gradle)",
+      "depends_on": [
+        "harmonic-systems-home/Home-Assistant"
+      ],
+      "docs": [
+        "README.md"
+      ],
+      "next_steps": []
+    }
+  }
+}

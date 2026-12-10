@@ -1,0 +1,4987 @@
+{
+ "generated_at": "2026-12-10T18:12:29.805365+00:00",
+ "about": "Lightweight overview of every repository in the portfolio: what each project is, how they relate, current status, recent work and planned next steps. No daily time series; see the files listed under 'related_files' for those. Curated fields (description, area, kind, depends_on, docs, next_steps, priority, status overrides) come from portfolio_notes.json; everything else is regenerated daily.",
+ "field_guide": {
+  "status": "active = commit in last 14 days; recent = last 60; dormant = last year; inactive = older. A curated value overrides this.",
+  "priority": "Owner-assigned (high/medium/low); absent when not set.",
+  "description_source": "'curated' when written in portfolio_notes.json, 'github' when it is just the GitHub repo description, 'withheld' for a private repo not yet described.",
+  "recent_accomplishments": "Last 30 days: closed issues and releases; commit subjects for public repos only (private repos show a count).",
+  "open_issues": "Public repos only (from issues_data.json).",
+  "next_steps": "Plans written down in the repo itself or in portfolio_notes.json; not inferred."
+ },
+ "related_files": {
+  "dashboard_data.json": "Per-repo commit/LOC time series, languages, releases",
+  "issues_data.json": "Every open and closed issue in the public repos",
+  "apps_data.json": "Xcode app inventory with App Store Connect status",
+  "loc_history.json": "Daily lines-of-code history per repo",
+  "claude_stats.json": "Claude Code usage statistics",
+  "portfolio_notes.json": "Curated source for this file's descriptive fields"
+ },
+ "owners": [
+  "Rick-Wilson",
+  "bridge-craftwork",
+  "harmonic-systems-home"
+ ],
+ "overview": "One developer's portfolio across three GitHub owners. Most of it (bridge-craftwork) is a contract-bridge ecosystem: Bridge Classroom, a browser-based teaching and practice app, sits on top of self-hosted services (dealer, double-dummy solver, table, seat, event parser, card PDF) running on one droplet configured in bridge-craftwork-platform; rusty-bidding-bot and bridge-common-conventions supply bidding logic and the shared convention vocabulary; convention-card and its BBO extensions handle convention cards; and Rust libraries (bridge-types, Bridge-Parsers, bridge-solver, Dealer3, bridge-wrangler, pbn-to-pdf) plus lesson repos turn deals into classroom handouts. harmonic-systems-home holds home automation and house projects, Apple apps (Kennit, IceQueue, BT label printing), astronomy tools and personal projects; Rick-Wilson is the personal account.",
+ "priorities": [],
+ "totals": {
+  "repos": 80,
+  "by_status": {
+   "active": 23,
+   "dormant": 31,
+   "recent": 25,
+   "inactive": 1
+  },
+  "total_loc": 497843,
+  "open_issues_public": 141
+ },
+ "current_focus": [
+  {
+   "name": "bridge-common-conventions",
+   "commits_last_30_days": 518
+  },
+  {
+   "name": "rusty-bidding-bot",
+   "commits_last_30_days": 255
+  },
+  {
+   "name": "convention-card",
+   "commits_last_30_days": 159
+  },
+  {
+   "name": "bridge-solver",
+   "commits_last_30_days": 106
+  },
+  {
+   "name": "celestron-workbench",
+   "commits_last_30_days": 96
+  },
+  {
+   "name": "Bridge-Classroom",
+   "commits_last_30_days": 81
+  },
+  {
+   "name": "Better-BBO-Convention-Card",
+   "commits_last_30_days": 74
+  },
+  {
+   "name": "bridge-classroom-fetch",
+   "commits_last_30_days": 55
+  },
+  {
+   "name": "Vibe-Dashboard",
+   "commits_last_30_days": 37
+  },
+  {
+   "name": "bridge-craftwork-site",
+   "commits_last_30_days": 36
+  },
+  {
+   "name": "family-computing",
+   "commits_last_30_days": 36
+  },
+  {
+   "name": "ice-queue",
+   "commits_last_30_days": 32
+  }
+ ],
+ "areas": {
+  "apps": {
+   "label": "Standalone apps",
+   "repos": [
+    "Better-Gmail-Search",
+    "bridge-viewer",
+    "BT-Label-Printing-App",
+    "ice-queue",
+    "Kennit-App",
+    "kennit-decks",
+    "map-generation-toolset"
+   ]
+  },
+  "astronomy": {
+   "label": "Astronomy",
+   "repos": [
+    "celestron-starsense-controller",
+    "celestron-workbench"
+   ]
+  },
+  "bridge-bidding": {
+   "label": "Bridge: bidding engines, conventions and convention cards",
+   "repos": [
+    "bba-mac-private",
+    "bba-native-libraries",
+    "Better-BBO-Convention-Card",
+    "bidbase",
+    "bridge-common-conventions",
+    "Bridge-Lessons-by-Andrew-Rowberg",
+    "Bridge-Offline-Practice",
+    "brill-data",
+    "convention-card",
+    "pbs-bbo-extension",
+    "rusty-bidding-bot"
+   ]
+  },
+  "bridge-platform": {
+   "label": "Bridge: online play platform and services",
+   "repos": [
+    "ben-service",
+    "bridge-craftwork-platform",
+    "Bridge-Dealer-Service",
+    "Bridge-Event-Parser-Service",
+    "bridge-gallery",
+    "bridge-rulebot",
+    "bridge-solver-service",
+    "bridge-table-service",
+    "rusty-seat-service"
+   ]
+  },
+  "bridge-teaching": {
+   "label": "Bridge: lessons, classroom and teaching material",
+   "repos": [
+    "ABS-Lessons",
+    "Baker-Bridge",
+    "Bridge-Attendance",
+    "Bridge-Classroom",
+    "bridge-classroom-bug-artifacts",
+    "Bridge-Dealer-Scripts",
+    "bridge-lesson-packaging",
+    "Bridge-Lessons-Advanced",
+    "Bridge-Lessons-by-Eddie-Kantar",
+    "Bridge-Lessons-by-Grant-Robinson",
+    "bridge-tools",
+    "lesson-library",
+    "lesson-stage",
+    "lesson-studio"
+   ]
+  },
+  "bridge-tools": {
+   "label": "Bridge: dealing, parsing, solving, formats and analysis",
+   "repos": [
+    "acbl-proxy",
+    "bridge-classroom-fetch",
+    "bridge-encodings",
+    "Bridge-Game-Analysis",
+    "bridge-master",
+    "Bridge-OCR",
+    "Bridge-Parsers",
+    "bridge-solver",
+    "bridge-types",
+    "bridge-wrangler",
+    "bridgemate-companion",
+    "card-pdf-service",
+    "dealer-legacy-shuffle",
+    "Dealer3",
+    "EDGAR-Defense-Toolkit",
+    "pbn-to-pdf",
+    "pdf-handouts",
+    "rpdd-library",
+    "rpdd-reader"
+   ]
+  },
+  "bridge-web": {
+   "label": "Bridge: club and business websites",
+   "repos": [
+    "bridge-craftwork-site",
+    "Livermore-Bridge-Club"
+   ]
+  },
+  "dev-tools": {
+   "label": "Developer tooling",
+   "repos": [
+    "claude-bridge-plugins",
+    "Vibe-Dashboard"
+   ]
+  },
+  "home": {
+   "label": "Home automation and house projects",
+   "repos": [
+    "family-computing",
+    "frameo-ha-panel",
+    "Holiday-Lights",
+    "Home-Assistant",
+    "Justin-s-Pool",
+    "Justin-s-Pool-data",
+    "lillian-shed-design",
+    "lillian-shed-model",
+    "pool-pad-controller",
+    "Synology-NAS"
+   ]
+  },
+  "personal": {
+   "label": "Personal and family",
+   "repos": [
+    "harmonic-systems-private",
+    "harmonic-systems-site",
+    "photo-library",
+    "wellness-center"
+   ]
+  }
+ },
+ "repos": [
+  {
+   "name": "Better-Gmail-Search",
+   "full_name": "harmonic-systems-home/Better-Gmail-Search",
+   "url": "https://github.com/harmonic-systems-home/Better-Gmail-Search",
+   "visibility": "public",
+   "description": "Chrome extension that adds substring search to Gmail: finds recent conversations by any part of a name, address, subject or preview (e.g. 'smith' matches jsmith@...), with AND/OR/NOT, phrases and grouping. It reads Gmail's own pages in a background tab (no Google Cloud project or API key), caches the last 30 days, and can optionally scan full message text.",
+   "description_source": "curated",
+   "area": "apps",
+   "kind": "browser-extension",
+   "tech": "JavaScript (Manifest V3 Chrome extension)",
+   "status": "active",
+   "status_note": "Early version (0.1.0).",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-11-28",
+    "days_since_last_commit": 12,
+    "commits_last_30_days": 3,
+    "commits_total": 3,
+    "loc": 898,
+    "top_languages": [
+     "JavaScript"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [],
+   "recent_accomplishments": {
+    "commits": [
+     {
+      "date": "2026-11-28",
+      "subject": "Rename to Better Gmail Search; MIT license"
+     },
+     {
+      "date": "2026-11-28",
+      "subject": "Search message text too: conversations opened one a second in the background tab"
+     },
+     {
+      "date": "2026-11-27",
+      "subject": "Better Gmail Search: Chrome extension for fragment search of recent Gmail"
+     }
+    ]
+   },
+   "next_steps": [],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/harmonic-systems-home/Better-Gmail-Search/blob/HEAD/README.md"
+    },
+    {
+     "path": "PRIVACY.md",
+     "url": "https://github.com/harmonic-systems-home/Better-Gmail-Search/blob/HEAD/PRIVACY.md"
+    }
+   ]
+  },
+  {
+   "name": "bridge-viewer",
+   "full_name": "bridge-craftwork/bridge-viewer",
+   "url": "https://github.com/bridge-craftwork/bridge-viewer",
+   "visibility": "public",
+   "description": "Native SwiftUI app for iPhone, iPad and Mac that opens PBN or LIN files and renders printable teaching PDFs (declarer's plans, bidding sheets, dealer summaries, analysis, hand records) using the pbn-to-pdf Rust renderer compiled as a static library via FFI. Adds board index, search, page grid, view-source linked to the PDF, play records by seat, and background double-dummy solving with bridge-solver, saving the annotated PBN.",
+   "description_source": "curated",
+   "area": "apps",
+   "kind": "app",
+   "tech": "Swift/SwiftUI (iOS/iPadOS/macOS) + Rust FFI xcframework",
+   "status": "active",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-11-28",
+    "days_since_last_commit": 12,
+    "commits_last_30_days": 18,
+    "commits_total": 38,
+    "loc": 3204,
+    "top_languages": [
+     "Swift",
+     "Rust",
+     "Shell"
+    ],
+    "latest_release": null
+   },
+   "apps": [
+    {
+     "name": "BridgeViewer",
+     "platforms": [
+      "iOS",
+      "macOS"
+     ],
+     "version": "0.1.0",
+     "status": "Development"
+    }
+   ],
+   "depends_on": [
+    "bridge-craftwork/pbn-to-pdf",
+    "bridge-craftwork/bridge-encodings",
+    "bridge-craftwork/bridge-solver"
+   ],
+   "recent_accomplishments": {
+    "commits": [
+     {
+      "date": "2026-11-25",
+      "subject": "Solve double dummy in the app, in the background, and save as PBN"
+     },
+     {
+      "date": "2026-11-24",
+      "subject": "CI fixes: cargo fmt, and build the simulator app for arm64 only"
+     },
+     {
+      "date": "2026-11-24",
+      "subject": "Add CI: Rust checks, the Swift tests and unsigned app builds"
+     },
+     {
+      "date": "2026-11-24",
+      "subject": "Run cargo through dev-build.sh, as the other Rust repos do"
+     },
+     {
+      "date": "2026-11-23",
+      "subject": "Play records by seat"
+     },
+     {
+      "date": "2026-11-23",
+      "subject": "Refit the page when restoring its place after a width change"
+     },
+     {
+      "date": "2026-11-23",
+      "subject": "Keep the reader's place when View Source opens or closes"
+     },
+     {
+      "date": "2026-11-23",
+      "subject": "View Source: the PBN or LIN beside the PDF, each pointing at the other"
+     }
+    ]
+   },
+   "next_steps": [],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/bridge-viewer/blob/HEAD/README.md"
+    },
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/bridge-craftwork/bridge-viewer/blob/HEAD/CLAUDE.md"
+    },
+    {
+     "path": "vendor/README.md",
+     "url": "https://github.com/bridge-craftwork/bridge-viewer/blob/HEAD/vendor/README.md"
+    }
+   ]
+  },
+  {
+   "name": "BT-Label-Printing-App",
+   "full_name": "harmonic-systems-home/BT-Label-Printing-App",
+   "url": "https://github.com/harmonic-systems-home/BT-Label-Printing-App",
+   "visibility": "public",
+   "description": "BTLabel: a native macOS app for designing and printing labels on the Brother P-touch PT-P300BT over Bluetooth Classic (IOBluetooth RFCOMM), with a clean-room raster protocol, live 1-bit preview, icons, images, favorites/history and substitution tokens. Built as a reusable PTouchKit Swift package plus two CLIs (ptsmoke, ptprint) and a SwiftUI/SwiftData app with iCloud sync. Sold on the Mac App Store (5-print trial, $14.99 unlock) and also released free on GitHub; the btlabel.org site lives in site/.",
+   "description_source": "curated",
+   "area": "apps",
+   "kind": "app",
+   "tech": "Swift/SwiftUI macOS + SwiftPM package",
+   "status": "dormant",
+   "status_note": "Live on the Mac App Store (v1.0.1, Sept 2026) plus a free GitHub edition",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-10-04",
+    "days_since_last_commit": 66,
+    "commits_last_30_days": 0,
+    "commits_total": 105,
+    "loc": 3437,
+    "top_languages": [
+     "Swift",
+     "Shell",
+     "CSS"
+    ],
+    "latest_release": {
+     "tag": "v1.0.1",
+     "date": "2026-09-14"
+    }
+   },
+   "apps": [
+    {
+     "name": "BTLabel",
+     "platforms": [
+      "iOS",
+      "macOS",
+      "visionOS"
+     ],
+     "version": "1.0.1",
+     "status": "Released"
+    }
+   ],
+   "depends_on": [],
+   "next_steps": [
+    "Generate IAP promo codes",
+    "Larger font list from NSFontManager available families",
+    "Portrait vs landscape label orientation",
+    "Marketing polish: lead with paste-anything and 'Mac app for the PT-P300BT'",
+    "iPhone/iPad app via a Mac relay (Bonjour) reusing PTouchKit rendering"
+   ],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/harmonic-systems-home/BT-Label-Printing-App/blob/HEAD/README.md"
+    },
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/harmonic-systems-home/BT-Label-Printing-App/blob/HEAD/CLAUDE.md"
+    },
+    {
+     "path": "ARCHITECTURE.md",
+     "url": "https://github.com/harmonic-systems-home/BT-Label-Printing-App/blob/HEAD/ARCHITECTURE.md"
+    }
+   ]
+  },
+  {
+   "name": "ice-queue",
+   "full_name": "harmonic-systems-home/ice-queue",
+   "url": "https://github.com/harmonic-systems-home/ice-queue",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "apps",
+   "kind": "app",
+   "tech": "Swift/SwiftUI (macOS, iPadOS, iOS)",
+   "status": "recent",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-11-23",
+    "days_since_last_commit": 16,
+    "commits_last_30_days": 32,
+    "commits_total": 53,
+    "loc": 8183,
+    "top_languages": [
+     "Swift",
+     "Python",
+     "JavaScript"
+    ],
+    "latest_release": null
+   },
+   "apps": [
+    {
+     "name": "IceQueue",
+     "platforms": [
+      "iOS",
+      "macOS",
+      "visionOS"
+     ],
+     "version": "1.0",
+     "status": "Released"
+    }
+   ],
+   "depends_on": [],
+   "recent_accomplishments": {
+    "commit_count": 26
+   },
+   "next_steps": []
+  },
+  {
+   "name": "Kennit-App",
+   "full_name": "harmonic-systems-home/Kennit-App",
+   "url": "https://github.com/harmonic-systems-home/Kennit-App",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "apps",
+   "kind": "app",
+   "tech": "Swift/SwiftUI + SwiftData, CloudKit",
+   "status": "recent",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-11-23",
+    "days_since_last_commit": 16,
+    "commits_last_30_days": 1,
+    "commits_total": 166,
+    "loc": 11232,
+    "top_languages": [
+     "Swift",
+     "Python",
+     "CSS"
+    ],
+    "latest_release": null
+   },
+   "apps": [
+    {
+     "name": "Kennit",
+     "platforms": [
+      "iOS",
+      "macOS"
+     ],
+     "version": "1.0",
+     "status": "Released"
+    }
+   ],
+   "depends_on": [
+    "harmonic-systems-home/kennit-decks"
+   ],
+   "recent_accomplishments": {
+    "commit_count": 1
+   },
+   "next_steps": [],
+   "used_by": [
+    "harmonic-systems-home/kennit-decks"
+   ]
+  },
+  {
+   "name": "kennit-decks",
+   "full_name": "harmonic-systems-home/kennit-decks",
+   "url": "https://github.com/harmonic-systems-home/kennit-decks",
+   "visibility": "public",
+   "description": "Source and build scripts for the downloadable premade decks for the Kennit app (a US/Mexican states relief-map deck and an illustrated Authors deck). Each folder builds a .kennitdeck zip (manifest.json plus images) that the app imports; decks are published as GitHub Releases with a decks.json index that kennit.app reads. Lives outside Kennit-App so decks can be rebuilt and republished without an app release; the states deck renders its maps through map-generation-toolset.",
+   "description_source": "curated",
+   "area": "apps",
+   "kind": "content",
+   "tech": "Python build/validate scripts, WebP images",
+   "status": "dormant",
+   "status_note": "Import-only decks; built .kennitdeck files are published as releases, not tracked in git.",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-08-05",
+    "days_since_last_commit": 126,
+    "commits_last_30_days": 0,
+    "commits_total": 11,
+    "loc": 1295,
+    "top_languages": [
+     "Python"
+    ],
+    "latest_release": {
+     "tag": "deck-mx-states-maps",
+     "date": "2026-08-05"
+    }
+   },
+   "depends_on": [
+    "harmonic-systems-home/Kennit-App",
+    "harmonic-systems-home/map-generation-toolset"
+   ],
+   "next_steps": [],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/harmonic-systems-home/kennit-decks/blob/HEAD/README.md"
+    },
+    {
+     "path": "DECK-FORMAT.md",
+     "url": "https://github.com/harmonic-systems-home/kennit-decks/blob/HEAD/DECK-FORMAT.md"
+    },
+    {
+     "path": "PUBLISHING.md",
+     "url": "https://github.com/harmonic-systems-home/kennit-decks/blob/HEAD/PUBLISHING.md"
+    }
+   ],
+   "used_by": [
+    "harmonic-systems-home/Kennit-App"
+   ]
+  },
+  {
+   "name": "map-generation-toolset",
+   "full_name": "harmonic-systems-home/map-generation-toolset",
+   "url": "https://github.com/harmonic-systems-home/map-generation-toolset",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "apps",
+   "kind": "cli-tool",
+   "tech": "Python (GDAL, GeoPandas, rasterio via conda-forge) + Swift/SwiftUI macOS GUI",
+   "status": "recent",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-10-26",
+    "days_since_last_commit": 45,
+    "commits_last_30_days": 0,
+    "commits_total": 70,
+    "loc": 5531,
+    "top_languages": [
+     "Python",
+     "Swift",
+     "Shell"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [],
+   "next_steps": [],
+   "used_by": [
+    "harmonic-systems-home/kennit-decks"
+   ]
+  },
+  {
+   "name": "celestron-starsense-controller",
+   "full_name": "harmonic-systems-home/celestron-starsense-controller",
+   "url": "https://github.com/harmonic-systems-home/celestron-starsense-controller",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "astronomy",
+   "kind": "docs",
+   "tech": "Ghidra analysis notes",
+   "status": "recent",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-11-16",
+    "days_since_last_commit": 23,
+    "commits_last_30_days": 2,
+    "commits_total": 2,
+    "loc": 854,
+    "top_languages": [
+     "ColdFusion"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [],
+   "recent_accomplishments": {
+    "commit_count": 15
+   },
+   "next_steps": []
+  },
+  {
+   "name": "celestron-workbench",
+   "full_name": "harmonic-systems-home/celestron-workbench",
+   "url": "https://github.com/harmonic-systems-home/celestron-workbench",
+   "visibility": "public",
+   "description": "Diagnostics for Celestron computerized telescope mounts that use an iPhone's motion sensors as an independent observer of what the mount actually does. An iOS IMU Logger app (Swift, Core Motion) streams to a Mac receiver (Rust workspace: protocol, SQLite storage, analysis, a mount safety state machine and simulator, Celestron discovery/setup, and the `cwb` CLI), with ADRs for every design decision. It has grown a Moon Mosaic capability: attended, camera-closed-loop Moon acquisition and tiled capture plus stitching scripts.",
+   "description_source": "curated",
+   "area": "astronomy",
+   "kind": "app",
+   "tech": "Rust (Mac) + Swift/SwiftUI iOS",
+   "status": "recent",
+   "status_note": "M3 in progress (per README)",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-11-23",
+    "days_since_last_commit": 16,
+    "commits_last_30_days": 96,
+    "commits_total": 167,
+    "loc": 44817,
+    "top_languages": [
+     "Rust",
+     "Swift",
+     "Python"
+    ],
+    "latest_release": null
+   },
+   "apps": [
+    {
+     "name": "ImuLogger",
+     "platforms": [
+      "iOS"
+     ],
+     "version": "0.1.0",
+     "status": "Development"
+    },
+    {
+     "name": "Moon Mosaic",
+     "platforms": [
+      "macOS"
+     ],
+     "version": "0.1.0",
+     "status": "Development"
+    }
+   ],
+   "depends_on": [],
+   "recent_accomplishments": {
+    "commits": [
+     {
+      "date": "2026-12-02",
+      "subject": "Moon Mosaic: each tile saves only its sharpest 40% of frames, written during the next move"
+     },
+     {
+      "date": "2026-11-28",
+      "subject": "Moon Mosaic: capture checks the centre against the limb every 3 min; gentler Hold; disk-space help"
+     },
+     {
+      "date": "2026-11-28",
+      "subject": "Moon Mosaic: Start finds a stale centre again; the run's log and record end with its capture; stitching leaves sky tiles out"
+     },
+     {
+      "date": "2026-11-26",
+      "subject": "Moon Mosaic: each run finished as a folder with the mosaic, a JPEG, a report and a run log"
+     },
+     {
+      "date": "2026-11-26",
+      "subject": "Moon Mosaic: names to the minute (2026-11-25_20-03), with the seconds only when that name is taken"
+     },
+     {
+      "date": "2026-11-26",
+      "subject": "Moon Mosaic: run, setup and trace names in local time like the log's (2026-11-25_200313), not UTC"
+     },
+     {
+      "date": "2026-11-25",
+      "subject": "Moon mosaic processing: enblend seams by the nearest-feature transform; the graph-cut default left a tile's share black"
+     },
+     {
+      "date": "2026-11-25",
+      "subject": "Moon Mosaic: a new plan clears the tiles picked for Redo; picked tiles shaded, not bold like the camera's frame"
+     }
+    ]
+   },
+   "next_steps": [
+    "Plan Prompt 8: first hardware trial of `cwb mount run` (single-axis indoor low-speed runner under interlocks)",
+    "Moon Mosaic: enable mount tracking during capture",
+    "Moon Mosaic: centre the tile plan on the Moon so every tile contains Moon",
+    "Moon Mosaic: verify the centre-outward search on a night at the real mount"
+   ],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/harmonic-systems-home/celestron-workbench/blob/HEAD/README.md"
+    },
+    {
+     "path": "docs/plan.md",
+     "url": "https://github.com/harmonic-systems-home/celestron-workbench/blob/HEAD/docs/plan.md"
+    },
+    {
+     "path": "docs/adr/0022-attended-moon-acquisition.md",
+     "url": "https://github.com/harmonic-systems-home/celestron-workbench/blob/HEAD/docs/adr/0022-attended-moon-acquisition.md"
+    },
+    {
+     "path": "docs/track2-todo.md",
+     "url": "https://github.com/harmonic-systems-home/celestron-workbench/blob/HEAD/docs/track2-todo.md"
+    },
+    {
+     "path": "docs/night-card.md",
+     "url": "https://github.com/harmonic-systems-home/celestron-workbench/blob/HEAD/docs/night-card.md"
+    }
+   ]
+  },
+  {
+   "name": "bba-mac-private",
+   "full_name": "bridge-craftwork/bba-mac-private",
+   "url": "https://github.com/bridge-craftwork/bba-mac-private",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "bridge-bidding",
+   "kind": "library",
+   "tech": "C#/.NET NativeAOT, C API",
+   "status": "dormant",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-10-04",
+    "days_since_last_commit": 66,
+    "commits_last_30_days": 0,
+    "commits_total": 4,
+    "loc": 2270,
+    "top_languages": [
+     "Python",
+     "MSBuild",
+     "Shell"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [],
+   "next_steps": []
+  },
+  {
+   "name": "bba-native-libraries",
+   "full_name": "bridge-craftwork/bba-native-libraries",
+   "url": "https://github.com/bridge-craftwork/bba-native-libraries",
+   "visibility": "public",
+   "description": "Builds self-contained native libraries (macOS .dylib, Linux .so, Windows .dll) from Edward Piwowar's managed .NET EPBot bidding-engine DLL using NativeAOT, with a thin 1:1 C FFI layer and a C header (include/epbot.h) exposing all ~66 EPBot functions. Lets Rust/C/Python tools call the BBA/EPBot engine without a .NET runtime; callers (e.g. a BBA CLI) do the table orchestration.",
+   "description_source": "curated",
+   "area": "bridge-bidding",
+   "kind": "library",
+   "tech": "C#/.NET NativeAOT, C FFI",
+   "status": "dormant",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-03-08",
+    "days_since_last_commit": 276,
+    "commits_last_30_days": 0,
+    "commits_total": 7,
+    "loc": 1049,
+    "top_languages": [
+     "C#",
+     "C Header",
+     "Shell"
+    ],
+    "latest_release": {
+     "tag": "v8739.0",
+     "date": "2026-03-08"
+    }
+   },
+   "depends_on": [],
+   "next_steps": [],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/bba-native-libraries/blob/HEAD/README.md"
+    },
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/bridge-craftwork/bba-native-libraries/blob/HEAD/CLAUDE.md"
+    },
+    {
+     "path": "include/epbot.h",
+     "url": "https://github.com/bridge-craftwork/bba-native-libraries/blob/HEAD/include/epbot.h"
+    }
+   ]
+  },
+  {
+   "name": "Better-BBO-Convention-Card",
+   "full_name": "bridge-craftwork/Better-BBO-Convention-Card",
+   "url": "https://github.com/bridge-craftwork/Better-BBO-Convention-Card",
+   "visibility": "public",
+   "description": "Browser extension (Chrome, Edge, Firefox, Safari) that improves Bridge Base Online's convention-card manager: print that fits one page, ACBL-format PDF export (fillable or flat), JSON export/import, PDF import, open-in-tab, list sorting, and hand-off of a card to the bridge-craftwork.com card editor or Bridge Classroom. PDFs are rendered in the browser by the convention-card library.",
+   "description_source": "curated",
+   "area": "bridge-bidding",
+   "kind": "browser-extension",
+   "tech": "JavaScript (Manifest V3), Vite, Vitest; Safari via Xcode",
+   "status": "active",
+   "status_note": "1.0.0 live on Chrome Web Store and Edge Add-ons; Firefox and Mac App Store pending review.",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-11-30",
+    "days_since_last_commit": 9,
+    "commits_last_30_days": 74,
+    "commits_total": 83,
+    "loc": 4216,
+    "top_languages": [
+     "JavaScript",
+     "Shell",
+     "Swift"
+    ],
+    "latest_release": {
+     "tag": "v1.0.0",
+     "date": "2026-11-27"
+    }
+   },
+   "apps": [
+    {
+     "name": "Better BBO Convention Card",
+     "platforms": [],
+     "version": null,
+     "status": "Released · update pending"
+    }
+   ],
+   "depends_on": [
+    "bridge-craftwork/convention-card",
+    "bridge-craftwork/bridge-craftwork-site"
+   ],
+   "recent_accomplishments": {
+    "releases": [
+     {
+      "tag": "v1.0.0",
+      "date": "2026-11-27"
+     }
+    ],
+    "commits": [
+     {
+      "date": "2026-11-30",
+      "subject": "Card library v0.59.6: leads BBO has no row for go on Other Leads"
+     },
+     {
+      "date": "2026-11-30",
+      "subject": "Import reads a card saved from the card editor or Bridge Classroom"
+     },
+     {
+      "date": "2026-11-28",
+      "subject": "Capture: a sixth shot, the tidy list, for the product page"
+     },
+     {
+      "date": "2026-11-28",
+      "subject": "Privacy page: last updated 28 November"
+     },
+     {
+      "date": "2026-11-28",
+      "subject": "Support by email: the product page as the support URL, and bridge.craftwork@gmail.com"
+     },
+     {
+      "date": "2026-11-28",
+      "subject": "Record Chrome 1.0.0 as live"
+     },
+     {
+      "date": "2026-11-28",
+      "subject": "Record Edge 1.0.0 as live, and give the dashboard its id"
+     },
+     {
+      "date": "2026-11-28",
+      "subject": "Dashboard manifest: add the Edge Add-ons listing"
+     }
+    ]
+   },
+   "next_steps": [
+    "Firefox Add-ons and Mac App Store 1.0.0 submissions awaiting review (submitted 27 Nov)",
+    "Finish testing on real BBO beyond Chrome before remaining store releases",
+    "Bump the convention-card pin to read the bridge-common-conventions pack (Phase 7 cut-over item)"
+   ],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/Better-BBO-Convention-Card/blob/HEAD/README.md"
+    },
+    {
+     "path": "BUILD.md",
+     "url": "https://github.com/bridge-craftwork/Better-BBO-Convention-Card/blob/HEAD/BUILD.md"
+    },
+    {
+     "path": "docs/architecture.md",
+     "url": "https://github.com/bridge-craftwork/Better-BBO-Convention-Card/blob/HEAD/docs/architecture.md"
+    },
+    {
+     "path": "store/submission.md",
+     "url": "https://github.com/bridge-craftwork/Better-BBO-Convention-Card/blob/HEAD/store/submission.md"
+    }
+   ]
+  },
+  {
+   "name": "bidbase",
+   "full_name": "bridge-craftwork/bidbase",
+   "url": "https://github.com/bridge-craftwork/bidbase",
+   "visibility": "public",
+   "description": "Rust port of Nelson Ford's CardShark BidBase, a rule-based bridge bidder whose knowledge is an Access database of ~16,800 rules, together with his original VB6 programs and rules (published with his written permission). Workspace crates: the engine (2018 and 2026 rule sets), a CLI that bids hands and explains which rules matched, a WASM build powering bridge-craftwork.com/bidbase, and a port of his Bidding Practice program (native and web). Also used to benchmark against BBA and rusty-bidding-bot and to mine rules for Rusty.",
+   "description_source": "curated",
+   "area": "bridge-bidding",
+   "kind": "library",
+   "tech": "Rust (workspace, WASM, egui)",
+   "status": "recent",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-10-17",
+    "days_since_last_commit": 54,
+    "commits_last_30_days": 0,
+    "commits_total": 15,
+    "loc": 10822,
+    "top_languages": [
+     "Rust",
+     "TOML",
+     "SQL"
+    ],
+    "latest_release": {
+     "tag": "practice-v0.1.1",
+     "date": "2026-10-14"
+    }
+   },
+   "depends_on": [
+    "bridge-craftwork/bridge-types",
+    "bridge-craftwork/bridge-encodings",
+    "bridge-craftwork/convention-card",
+    "bridge-craftwork/rusty-bidding-bot"
+   ],
+   "next_steps": [
+    "Port Nelson's Editor to Rust (editing the CSVs under data/), then BidSim and the File Viewer",
+    "Measure BidBase against BBA and Rusty on the same deals, scored double-dummy",
+    "Improve Rusty's rules from BidBase's ruleset: coverage gaps, treatments, cited sources",
+    "Add hand valuation (3 rules need it)"
+   ],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/bidbase/blob/HEAD/README.md"
+    },
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/bridge-craftwork/bidbase/blob/HEAD/CLAUDE.md"
+    },
+    {
+     "path": "docs/PORTING.md",
+     "url": "https://github.com/bridge-craftwork/bidbase/blob/HEAD/docs/PORTING.md"
+    },
+    {
+     "path": "docs/ENGINE-2026.md",
+     "url": "https://github.com/bridge-craftwork/bidbase/blob/HEAD/docs/ENGINE-2026.md"
+    },
+    {
+     "path": "docs/PRACTICE-PROGRAM.md",
+     "url": "https://github.com/bridge-craftwork/bidbase/blob/HEAD/docs/PRACTICE-PROGRAM.md"
+    }
+   ],
+   "used_by": [
+    "bridge-craftwork/bridge-craftwork-site"
+   ]
+  },
+  {
+   "name": "bridge-common-conventions",
+   "full_name": "bridge-craftwork/bridge-common-conventions",
+   "url": "https://github.com/bridge-craftwork/bridge-common-conventions",
+   "visibility": "public",
+   "description": "Content repo of card-independent bridge convention definitions: common names for convention-card settings, contexts, treatments, alerts and announced names, plus the .bid rule files for rusty-bidding-bot. CI validates everything with the engine and publishes a single pack.json snapshot to a 'published' branch (with a browsable overview page) that convention-card, rusty-bidding-bot, Bridge Classroom and the card editor read at run time.",
+   "description_source": "curated",
+   "area": "bridge-bidding",
+   "kind": "data",
+   "tech": "TOML + .bid rule files; Python checks; GitHub Actions publish",
+   "status": "active",
+   "status_note": "Phases 0-7 done (cut-over Nov 2026); pack is live and read by the card tools and engine. README still says 'being set up'.",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-12-09",
+    "days_since_last_commit": 0,
+    "commits_last_30_days": 518,
+    "commits_total": 1062,
+    "loc": 10546,
+    "top_languages": [
+     "TOML",
+     "Python",
+     "JavaScript"
+    ],
+    "latest_release": null
+   },
+   "open_issues": {
+    "count": 27,
+    "newest": [
+     {
+      "number": 137,
+      "title": "Card settings for three ACBL Classic boxes: minor J/S forcing raise, forcing jump raise after overcall, Forcing Stayman",
+      "url": "https://github.com/bridge-craftwork/bridge-common-conventions/issues/137"
+     },
+     {
+      "number": 132,
+      "title": "Check each rule's alert flag against alerts.toml",
+      "url": "https://github.com/bridge-craftwork/bridge-common-conventions/issues/132"
+     },
+     {
+      "number": 128,
+      "title": "Scenarios whose dealer script rarely or never reaches its convention's rules",
+      "url": "https://github.com/bridge-craftwork/bridge-common-conventions/issues/128"
+     },
+     {
+      "number": 118,
+      "title": "Designed test cards: 295 rules fire with a captured card and with no designed one",
+      "url": "https://github.com/bridge-craftwork/bridge-common-conventions/issues/118"
+     },
+     {
+      "number": 102,
+      "title": "Measure a convention's match with another bidder apart from the judgement around it",
+      "url": "https://github.com/bridge-craftwork/bridge-common-conventions/issues/102"
+     }
+    ]
+   },
+   "depends_on": [
+    "bridge-craftwork/rusty-bidding-bot",
+    "bridge-craftwork/Dealer3"
+   ],
+   "recent_accomplishments": {
+    "issues_closed": [
+     {
+      "date": "2026-11-20",
+      "title": "Announced convention names: a table from what opponents say to our card fields",
+      "url": "https://github.com/bridge-craftwork/bridge-common-conventions/issues/133"
+     },
+     {
+      "date": "2026-11-16",
+      "title": "Record what cannot share a card: Reverse Flannery with invitational jump shifts, Lebensohl with Rubensohl",
+      "url": "https://github.com/bridge-craftwork/bridge-common-conventions/issues/117"
+     },
+     {
+      "date": "2026-11-16",
+      "title": "Pin bumps in Bridge Classroom and Better BBO Convention Card",
+      "url": "https://github.com/bridge-craftwork/bridge-common-conventions/issues/38"
+     },
+     {
+      "date": "2026-11-16",
+      "title": "Practice-Bidding-Scenarios and lesson-studio validate against the snapshot",
+      "url": "https://github.com/bridge-craftwork/bridge-common-conventions/issues/40"
+     },
+     {
+      "date": "2026-11-16",
+      "title": "Correct the stale docs",
+      "url": "https://github.com/bridge-craftwork/bridge-common-conventions/issues/42"
+     }
+    ],
+    "commits": [
+     {
+      "date": "2026-11-29",
+      "subject": "The 2♥ bust is its own convention; the Parrish relay is another, played after it"
+     },
+     {
+      "date": "2026-11-28",
+      "subject": "option_labels: how an editor names an enum's options; Minor-suit transfers' styles by their bids"
+     },
+     {
+      "date": "2026-11-28",
+      "subject": "general.style is hidden: an editor doesn't offer the BBA A/B-test style"
+     },
+     {
+      "date": "2026-11-28",
+      "subject": "Rename major_openings.bergen_raises_notes to other_responses (card schema 3.1)"
+     },
+     {
+      "date": "2026-11-20",
+      "subject": "alerts.toml: Stayman's entries name Stayman, not its forcing treatment"
+     },
+     {
+      "date": "2026-11-20",
+      "subject": "announced-names: Drury is Reverse Drury unless announced as original (Rick, 2026-11-20)"
+     },
+     {
+      "date": "2026-11-19",
+      "subject": "CI: report rule alert flags against alerts.toml (#132)"
+     },
+     {
+      "date": "2026-11-19",
+      "subject": "announced-names.toml: what an opponent's announced name sets on their card (#133)"
+     }
+    ]
+   },
+   "next_steps": [
+    "Finish Phase 7 cut-over leftovers: Better BBO Convention Card pin bump and ID checks (test a save to a real BBO account)",
+    "Validate Practice-Bidding-Scenarios and lesson-studio IDs against the snapshot",
+    "Phase 8: deals and references (dealer scripts in rbb; scripts validated like rules)"
+   ],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/bridge-common-conventions/blob/HEAD/README.md"
+    },
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/bridge-craftwork/bridge-common-conventions/blob/HEAD/CLAUDE.md"
+    },
+    {
+     "path": "docs/PLAN.md",
+     "url": "https://github.com/bridge-craftwork/bridge-common-conventions/blob/HEAD/docs/PLAN.md"
+    },
+    {
+     "path": "docs/CONTRACT.md",
+     "url": "https://github.com/bridge-craftwork/bridge-common-conventions/blob/HEAD/docs/CONTRACT.md"
+    },
+    {
+     "path": "docs/WORKED-EXAMPLES.md",
+     "url": "https://github.com/bridge-craftwork/bridge-common-conventions/blob/HEAD/docs/WORKED-EXAMPLES.md"
+    }
+   ],
+   "used_by": [
+    "bridge-craftwork/Bridge-Classroom",
+    "bridge-craftwork/convention-card",
+    "bridge-craftwork/lesson-studio",
+    "bridge-craftwork/rusty-bidding-bot"
+   ]
+  },
+  {
+   "name": "Bridge-Lessons-by-Andrew-Rowberg",
+   "full_name": "bridge-craftwork/Bridge-Lessons-by-Andrew-Rowberg",
+   "url": "https://github.com/bridge-craftwork/Bridge-Lessons-by-Andrew-Rowberg",
+   "visibility": "public",
+   "description": "Precision 1C bidding lessons built from Andrew Rowberg's leveled auction material. Python pipeline parses the source auction text, expands and annotates the auctions, merges them with the deal PBN and emits Lock-Step practice lessons (Responder, Opener and Mixed variants) as South-perspective PBN with [BID] prompts for Bridge-Classroom, plus PDFs via pbn-to-pdf.",
+   "description_source": "curated",
+   "area": "bridge-bidding",
+   "kind": "content",
+   "tech": "Python, PBN",
+   "status": "dormant",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-02-13",
+    "days_since_last_commit": 299,
+    "commits_last_30_days": 0,
+    "commits_total": 7,
+    "loc": 724,
+    "top_languages": [
+     "Python"
+    ],
+    "latest_release": null
+   },
+   "open_issues": {
+    "count": 1,
+    "newest": [
+     {
+      "number": 1,
+      "title": "Adopt the Non-Persisting Deal Source Contract (ship a menu manifest)",
+      "url": "https://github.com/bridge-craftwork/Bridge-Lessons-by-Andrew-Rowberg/issues/1"
+     }
+    ]
+   },
+   "depends_on": [
+    "bridge-craftwork/pbn-to-pdf"
+   ],
+   "next_steps": [],
+   "docs": [
+    {
+     "path": "generate_pbn.py",
+     "url": "https://github.com/bridge-craftwork/Bridge-Lessons-by-Andrew-Rowberg/blob/HEAD/generate_pbn.py"
+    },
+    {
+     "path": "generate_lesson.py",
+     "url": "https://github.com/bridge-craftwork/Bridge-Lessons-by-Andrew-Rowberg/blob/HEAD/generate_lesson.py"
+    }
+   ]
+  },
+  {
+   "name": "Bridge-Offline-Practice",
+   "full_name": "bridge-craftwork/Bridge-Offline-Practice",
+   "url": "https://github.com/bridge-craftwork/Bridge-Offline-Practice",
+   "visibility": "public",
+   "description": "Early Vue 3 web app for practicing bridge bidding from PBN files with recorded auctions and commentary: the student bids from their seat with a bidding box, gets immediate feedback, and sees full commentary after the auction. An early standalone prototype of PBN-driven bidding practice, the same [BID]-prompt lesson format later used by Bridge-Classroom lessons.",
+   "description_source": "curated",
+   "area": "bridge-bidding",
+   "kind": "web-app",
+   "tech": "Vue 3 + Vite",
+   "status": "dormant",
+   "status_note": "Prototype; untouched since initial commits",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-01-31",
+    "days_since_last_commit": 312,
+    "commits_last_30_days": 0,
+    "commits_total": 4,
+    "loc": 1295,
+    "top_languages": [
+     "JavaScript",
+     "Vue"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [],
+   "next_steps": [
+    "Student progress tracking (local results, per-convention accuracy, history)",
+    "Teacher integration (export results, aggregate stats, assign practice sets)",
+    "PWA support for offline mobile use",
+    "Full auction replay mode",
+    "Multiple bidding system / custom convention card support"
+   ],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/Bridge-Offline-Practice/blob/HEAD/README.md"
+    }
+   ]
+  },
+  {
+   "name": "brill-data",
+   "full_name": "bridge-craftwork/brill-data",
+   "url": "https://github.com/bridge-craftwork/brill-data",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "bridge-bidding",
+   "kind": "data",
+   "tech": "JSON data + Python tools",
+   "status": "recent",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-10-30",
+    "days_since_last_commit": 40,
+    "commits_last_30_days": 0,
+    "commits_total": 5,
+    "loc": 1575,
+    "top_languages": [
+     "TOML",
+     "Python"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [
+    "bridge-craftwork/convention-card",
+    "bridge-craftwork/rusty-bidding-bot"
+   ],
+   "recent_accomplishments": {
+    "commit_count": 1
+   },
+   "next_steps": []
+  },
+  {
+   "name": "convention-card",
+   "full_name": "bridge-craftwork/convention-card",
+   "url": "https://github.com/bridge-craftwork/convention-card",
+   "visibility": "public",
+   "description": "The shared bridge convention card: a spec (a synced snapshot of bridge-common-conventions plus format maps for BBO, BridgeWinners/Swan, Bridgodex and BBA), a framework-free JavaScript library (import/export, ACBL PDF fill and read-back), the Vue 3 editor served at bridge-craftwork.com/card/, and the Rust bridge-card crate. It records partnership agreements, not bid meanings. Consumers pin it by git tag: Bridge Classroom, the Better BBO Convention Card extension, rusty-bidding-bot and card-pdf-service.",
+   "description_source": "curated",
+   "area": "bridge-bidding",
+   "kind": "library",
+   "tech": "JavaScript + Vue 3 + Rust, Cloudflare (wrangler)",
+   "status": "active",
+   "status_note": "Phases 0-4 of the migration done; editor live at bridge-craftwork.com/card/ (v0.62.0)",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-12-05",
+    "days_since_last_commit": 4,
+    "commits_last_30_days": 159,
+    "commits_total": 484,
+    "loc": 26012,
+    "top_languages": [
+     "JavaScript",
+     "Rust",
+     "TOML"
+    ],
+    "latest_release": {
+     "tag": "v0.62.0",
+     "date": "2026-12-05"
+    }
+   },
+   "open_issues": {
+    "count": 7,
+    "newest": [
+     {
+      "number": 139,
+      "title": "Form views: edit the card as the printed ACBL Classic and New cards",
+      "url": "https://github.com/bridge-craftwork/convention-card/issues/139"
+     },
+     {
+      "number": 131,
+      "title": "Test our PDF exports against Chrome's PDF engine (PDFium)",
+      "url": "https://github.com/bridge-craftwork/convention-card/issues/131"
+     },
+     {
+      "number": 129,
+      "title": "PDF export: a flattened card that looks as designed in Preview",
+      "url": "https://github.com/bridge-craftwork/convention-card/issues/129"
+     },
+     {
+      "number": 125,
+      "title": "Card list: show whether a card is shared, and with how many people",
+      "url": "https://github.com/bridge-craftwork/convention-card/issues/125"
+     },
+     {
+      "number": 124,
+      "title": "Card list: show when the card's content last changed, not when this copy was saved",
+      "url": "https://github.com/bridge-craftwork/convention-card/issues/124"
+     }
+    ]
+   },
+   "depends_on": [
+    "bridge-craftwork/bridge-common-conventions"
+   ],
+   "recent_accomplishments": {
+    "issues_closed": [
+     {
+      "date": "2026-11-28",
+      "title": "ACBL New: the second 1NT range's seat/vulnerability words are dropped",
+      "url": "https://github.com/bridge-craftwork/convention-card/issues/145"
+     },
+     {
+      "date": "2026-11-27",
+      "title": "PDF export: option to print the player's entries in green, like BBO's card (default on)",
+      "url": "https://github.com/bridge-craftwork/convention-card/issues/140"
+     },
+     {
+      "date": "2026-11-22",
+      "title": "Notes repeat what the card's boxes already say",
+      "url": "https://github.com/bridge-craftwork/convention-card/issues/132"
+     }
+    ],
+    "releases": [
+     {
+      "tag": "v0.62.0",
+      "date": "2026-12-05"
+     },
+     {
+      "tag": "v0.61.0",
+      "date": "2026-12-01"
+     },
+     {
+      "tag": "v0.60.1",
+      "date": "2026-11-30"
+     },
+     {
+      "tag": "v0.60.0",
+      "date": "2026-11-30"
+     },
+     {
+      "tag": "v0.59.6",
+      "date": "2026-11-30"
+     }
+    ],
+    "commits": [
+     {
+      "date": "2026-12-05",
+      "subject": "0.62.0: the minimum suit lengths are numbers (card schema 3.2)"
+     },
+     {
+      "date": "2026-12-01",
+      "subject": "0.61.0: each field has a type, and the fields page shows what the bot reads"
+     },
+     {
+      "date": "2026-11-30",
+      "subject": "0.60.1: the card prints words, not a program's codes, and names each convention once"
+     },
+     {
+      "date": "2026-11-30",
+      "subject": "0.60.0: the Classic circles every lead it prints, and a convention with no box is named on a spare line"
+     },
+     {
+      "date": "2026-11-30",
+      "subject": "Fields page: yes/no and number fields don't go on the notes page"
+     },
+     {
+      "date": "2026-11-30",
+      "subject": "Fields page: where each card field goes on every card we write, and the gaps"
+     },
+     {
+      "date": "2026-11-30",
+      "subject": "0.59.6: a lead BBO's card has no row for (KT9x vs NT) goes on its Other Leads line, and reads back as a lead"
+     },
+     {
+      "date": "2026-11-30",
+      "subject": "0.59.5: a card made in the editor exports to BBO with its notes, its defense to 1NT, and the Classic's boxes"
+     }
+    ]
+   },
+   "next_steps": [
+    "Migration Phase 5: every consumer on the one spec (rusty-bidding-bot drops its own skills.toml, lesson-studio validates against the taxonomy, Baker-Bridge carries skill-to-lesson data in its manifest)",
+    "Better BBO Convention Card: use the library for BBO and PDF, with an 'Open in the convention card editor' button",
+    "Writing a card back to BBO waits on finding BBO's save endpoint"
+   ],
+   "docs": [
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/bridge-craftwork/convention-card/blob/HEAD/CLAUDE.md"
+    },
+    {
+     "path": "docs/DESIGN.md",
+     "url": "https://github.com/bridge-craftwork/convention-card/blob/HEAD/docs/DESIGN.md"
+    },
+    {
+     "path": "docs/DECISIONS.md",
+     "url": "https://github.com/bridge-craftwork/convention-card/blob/HEAD/docs/DECISIONS.md"
+    },
+    {
+     "path": "docs/MIGRATION.md",
+     "url": "https://github.com/bridge-craftwork/convention-card/blob/HEAD/docs/MIGRATION.md"
+    },
+    {
+     "path": "docs/FIELD-COVERAGE.md",
+     "url": "https://github.com/bridge-craftwork/convention-card/blob/HEAD/docs/FIELD-COVERAGE.md"
+    }
+   ],
+   "used_by": [
+    "bridge-craftwork/Better-BBO-Convention-Card",
+    "bridge-craftwork/bidbase",
+    "bridge-craftwork/Bridge-Classroom",
+    "bridge-craftwork/bridge-craftwork-site",
+    "bridge-craftwork/brill-data",
+    "bridge-craftwork/card-pdf-service",
+    "bridge-craftwork/rusty-bidding-bot",
+    "bridge-craftwork/rusty-seat-service"
+   ]
+  },
+  {
+   "name": "pbs-bbo-extension",
+   "full_name": "bridge-craftwork/pbs-bbo-extension",
+   "url": "https://github.com/bridge-craftwork/pbs-bbo-extension",
+   "visibility": "public",
+   "description": "Chrome (Manifest V3) and Safari browser extension that runs Practice Bidding Scenarios inside Bridge Base Online: a stripped-down derivative of BBOalert keeping only the script engine, shortcuts panel and plugin support (BBA Compare, PBN Capture). PBS data and plugins are fetched at runtime from the Practice-Bidding-Scenarios repo and BBOalert repos rather than bundled. Used by PBS contributors and bidding-practice users.",
+   "description_source": "curated",
+   "area": "bridge-bidding",
+   "kind": "browser-extension",
+   "tech": "JavaScript (Chrome MV3) + Safari Web Extension Xcode wrapper",
+   "status": "recent",
+   "status_note": "Beta, for testing by PBS contributors; store release in preparation.",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-11-23",
+    "days_since_last_commit": 17,
+    "commits_last_30_days": 4,
+    "commits_total": 91,
+    "loc": 9822,
+    "top_languages": [
+     "JavaScript",
+     "Swift",
+     "Shell"
+    ],
+    "latest_release": null
+   },
+   "open_issues": {
+    "count": 2,
+    "newest": [
+     {
+      "number": 4,
+      "title": "Update store listing support URL to bridge-craftwork at next release",
+      "url": "https://github.com/bridge-craftwork/pbs-bbo-extension/issues/4"
+     },
+     {
+      "number": 3,
+      "title": "Investigate auto-upload to the user's BBO deal library as an alternative to dealer scripts",
+      "url": "https://github.com/bridge-craftwork/pbs-bbo-extension/issues/3"
+     }
+    ]
+   },
+   "apps": [
+    {
+     "name": "PBS with BBA Compare",
+     "platforms": [
+      "macOS"
+     ],
+     "version": "1.0.0",
+     "status": "Released"
+    }
+   ],
+   "depends_on": [],
+   "recent_accomplishments": {
+    "commits": [
+     {
+      "date": "2026-11-23",
+      "subject": "Grey the PBS tab text from runtime, ahead of a store release"
+     },
+     {
+      "date": "2026-11-22",
+      "subject": "Keep the rotate preference across sessions; grey PBS tab text"
+     }
+    ]
+   },
+   "next_steps": [
+    "Replace the third-party double-dummy service in BBA Compare with a local bridge-solver WebAssembly build, falling back to our own solver service (planned, blocked on bridge-solver#37)"
+   ],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/pbs-bbo-extension/blob/HEAD/README.md"
+    },
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/bridge-craftwork/pbs-bbo-extension/blob/HEAD/CLAUDE.md"
+    },
+    {
+     "path": "PLAN.md",
+     "url": "https://github.com/bridge-craftwork/pbs-bbo-extension/blob/HEAD/PLAN.md"
+    },
+    {
+     "path": "docs/2026-10-local-dd-solver-plan.md",
+     "url": "https://github.com/bridge-craftwork/pbs-bbo-extension/blob/HEAD/docs/2026-10-local-dd-solver-plan.md"
+    },
+    {
+     "path": "docs/testing-with-playwright.md",
+     "url": "https://github.com/bridge-craftwork/pbs-bbo-extension/blob/HEAD/docs/testing-with-playwright.md"
+    }
+   ]
+  },
+  {
+   "name": "rusty-bidding-bot",
+   "full_name": "bridge-craftwork/rusty-bidding-bot",
+   "url": "https://github.com/bridge-craftwork/rusty-bidding-bot",
+   "visibility": "public",
+   "description": "Open-source rule-based bridge bidding engine in Rust (native, CLI and WASM). Systems and conventions are small rule files in the bidspec language, sourced from bridge-common-conventions and switched on by a convention card (bridge-card from convention-card, .bbsa import), and every call comes with an explanation. Includes rbb bid-pbn (a bba-cli-like batch bidder), a comparison harness against BBA reference auctions, a desktop workbench, a showcase web site, and the engine behind the 'Rusty' robot in the Brill daily events.",
+   "description_source": "curated",
+   "area": "bridge-bidding",
+   "kind": "library",
+   "tech": "Rust workspace (engine, bidspec, CLI, desktop workbench, WASM)",
+   "status": "active",
+   "status_note": "v0.20.0; conventions-first 'practice my card' focus; no end users yet beyond the Brill robot.",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-12-09",
+    "days_since_last_commit": 0,
+    "commits_last_30_days": 255,
+    "commits_total": 920,
+    "loc": 71965,
+    "top_languages": [
+     "Rust",
+     "Python",
+     "JavaScript"
+    ],
+    "latest_release": {
+     "tag": "v0.22.0",
+     "date": "2026-12-09"
+    }
+   },
+   "open_issues": {
+    "count": 4,
+    "newest": [
+     {
+      "number": 106,
+      "title": "Technical inquiry – Educational bridge platform using configurable bidding engines",
+      "url": "https://github.com/bridge-craftwork/rusty-bidding-bot/issues/106"
+     },
+     {
+      "number": 101,
+      "title": "A best card for robot-vs-robot: Rusty partnering Rusty (Brill card stays for the dailies)",
+      "url": "https://github.com/bridge-craftwork/rusty-bidding-bot/issues/101"
+     },
+     {
+      "number": 8,
+      "title": "Native embedding for bridge-table-service: one constructor from card specs, JSON output, version, pin policy",
+      "url": "https://github.com/bridge-craftwork/rusty-bidding-bot/issues/8"
+     },
+     {
+      "number": 7,
+      "title": "Release package for Bridge-Classroom: size and speed budgets, checksums, coverage manifest",
+      "url": "https://github.com/bridge-craftwork/rusty-bidding-bot/issues/7"
+     }
+    ]
+   },
+   "depends_on": [
+    "bridge-craftwork/bridge-types",
+    "bridge-craftwork/convention-card",
+    "bridge-craftwork/bridge-common-conventions"
+   ],
+   "recent_accomplishments": {
+    "issues_closed": [
+     {
+      "date": "2026-11-20",
+      "title": "Announcement audiences: human and brill",
+      "url": "https://github.com/bridge-craftwork/rusty-bidding-bot/issues/98"
+     },
+     {
+      "date": "2026-11-16",
+      "title": "bid check tests skill lines against the built-in definitions, not the pack it is checking",
+      "url": "https://github.com/bridge-craftwork/rusty-bidding-bot/issues/93"
+     }
+    ],
+    "releases": [
+     {
+      "tag": "v0.22.0",
+      "date": "2026-12-09"
+     },
+     {
+      "tag": "v0.21.0",
+      "date": "2026-12-07"
+     },
+     {
+      "tag": "v0.20.0",
+      "date": "2026-12-05"
+     },
+     {
+      "tag": "v0.19.0",
+      "date": "2026-11-20"
+     },
+     {
+      "tag": "v0.18.0",
+      "date": "2026-11-20"
+     }
+    ],
+    "commits": [
+     {
+      "date": "2026-12-05",
+      "subject": "Tests follow rules number 37: splinter 10-12, weak two shows side lengths, 1C X 2H is a weak jump shift on the Brill card"
+     },
+     {
+      "date": "2026-12-05",
+      "subject": "0.20.0: bottom review and rebalance, last_artificial, card JSON for robot cards; rules number 37 compiled in"
+     },
+     {
+      "date": "2026-12-05",
+      "subject": "Pack snapshot: rules number 37 (bottom review, rebalance, preempts setting, fourth seat, last_artificial)"
+     },
+     {
+      "date": "2026-12-05",
+      "subject": "Doubling pilot reads the seats as Brill: --ew-card, Brill's notes as meanings, excluded_by; review 6b"
+     },
+     {
+      "date": "2026-12-05",
+      "subject": "Review: BEN's card play doubled vs undoubled: no effect (-0.003 ± 0.086 tricks, 300 deals)"
+     },
+     {
+      "date": "2026-12-05",
+      "subject": "sim_script: deal from the shown conditions (--conditions shown|ranges); doubling pilot re-run"
+     },
+     {
+      "date": "2026-12-05",
+      "subject": "ROADMAP 5.5: Phase A revised: existing fields first, a private tuning layer with per-robot files (Rick 2026-12-05)"
+     },
+     {
+      "date": "2026-12-05",
+      "subject": "TOOLS 2.3: compare reads .bbsa cards, match/replay read JSON cards; set JSON-only settings explicitly"
+     }
+    ]
+   },
+   "next_steps": [
+    "Foundation pass Phase A: move judgment values onto the convention card (refactor, no bidding change)",
+    "Phase B: simulation for close calls, with a results registry tool",
+    "Phase C: build the bidding primitives and rewrite the hot rule families",
+    "Phase D: express robot cards by settings alone",
+    "Proposed top-down judgment layer for placement, competition and slam entry"
+   ],
+   "docs": [
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/bridge-craftwork/rusty-bidding-bot/blob/HEAD/CLAUDE.md"
+    },
+    {
+     "path": "docs/DESIGN.md",
+     "url": "https://github.com/bridge-craftwork/rusty-bidding-bot/blob/HEAD/docs/DESIGN.md"
+    },
+    {
+     "path": "docs/ROADMAP.md",
+     "url": "https://github.com/bridge-craftwork/rusty-bidding-bot/blob/HEAD/docs/ROADMAP.md"
+    },
+    {
+     "path": "docs/BIDDING-MODEL.md",
+     "url": "https://github.com/bridge-craftwork/rusty-bidding-bot/blob/HEAD/docs/BIDDING-MODEL.md"
+    },
+    {
+     "path": "docs/JUDGMENT-LAYER.md",
+     "url": "https://github.com/bridge-craftwork/rusty-bidding-bot/blob/HEAD/docs/JUDGMENT-LAYER.md"
+    }
+   ],
+   "used_by": [
+    "bridge-craftwork/bidbase",
+    "bridge-craftwork/Bridge-Classroom",
+    "bridge-craftwork/bridge-common-conventions",
+    "bridge-craftwork/bridge-craftwork-site",
+    "bridge-craftwork/brill-data",
+    "bridge-craftwork/rusty-seat-service"
+   ]
+  },
+  {
+   "name": "ben-service",
+   "full_name": "bridge-craftwork/ben-service",
+   "url": "https://github.com/bridge-craftwork/ben-service",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "bridge-platform",
+   "kind": "config",
+   "tech": "Docker (upstream ghcr.io/lorserker/ben-play image), ADR docs",
+   "status": "dormant",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-10-04",
+    "days_since_last_commit": 66,
+    "commits_last_30_days": 0,
+    "commits_total": 12,
+    "loc": 60,
+    "top_languages": [
+     "YAML"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [
+    "bridge-craftwork/bridge-craftwork-platform"
+   ],
+   "next_steps": [],
+   "used_by": [
+    "bridge-craftwork/bridge-craftwork-platform",
+    "bridge-craftwork/bridge-table-service",
+    "bridge-craftwork/rusty-seat-service"
+   ]
+  },
+  {
+   "name": "bridge-craftwork-platform",
+   "full_name": "bridge-craftwork/bridge-craftwork-platform",
+   "url": "https://github.com/bridge-craftwork/bridge-craftwork-platform",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "bridge-platform",
+   "kind": "config",
+   "tech": "Docker Compose, Caddy, Prometheus/Grafana, shell; Rust service template",
+   "status": "active",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-12-09",
+    "days_since_last_commit": 0,
+    "commits_last_30_days": 8,
+    "commits_total": 80,
+    "loc": 1921,
+    "top_languages": [
+     "Shell",
+     "Rust",
+     "YAML"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [
+    "bridge-craftwork/Bridge-Dealer-Service",
+    "bridge-craftwork/Bridge-Event-Parser-Service",
+    "bridge-craftwork/bridge-solver-service",
+    "bridge-craftwork/bridge-table-service",
+    "bridge-craftwork/rusty-seat-service",
+    "bridge-craftwork/card-pdf-service",
+    "bridge-craftwork/ben-service"
+   ],
+   "recent_accomplishments": {
+    "commit_count": 6
+   },
+   "next_steps": [],
+   "used_by": [
+    "bridge-craftwork/ben-service",
+    "bridge-craftwork/Bridge-Classroom",
+    "bridge-craftwork/bridge-solver-service",
+    "bridge-craftwork/bridge-table-service",
+    "bridge-craftwork/card-pdf-service",
+    "bridge-craftwork/rusty-seat-service"
+   ]
+  },
+  {
+   "name": "Bridge-Dealer-Service",
+   "full_name": "bridge-craftwork/Bridge-Dealer-Service",
+   "url": "https://github.com/bridge-craftwork/Bridge-Dealer-Service",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "bridge-platform",
+   "kind": "service",
+   "tech": "Rust (Axum), Docker",
+   "status": "active",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-12-09",
+    "days_since_last_commit": 0,
+    "commits_last_30_days": 3,
+    "commits_total": 14,
+    "loc": 537,
+    "top_languages": [
+     "Rust",
+     "Dockerfile",
+     "TOML"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [
+    "bridge-craftwork/Dealer3"
+   ],
+   "recent_accomplishments": {
+    "commit_count": 2
+   },
+   "next_steps": [],
+   "used_by": [
+    "bridge-craftwork/Bridge-Classroom",
+    "bridge-craftwork/bridge-craftwork-platform"
+   ]
+  },
+  {
+   "name": "Bridge-Event-Parser-Service",
+   "full_name": "bridge-craftwork/Bridge-Event-Parser-Service",
+   "url": "https://github.com/bridge-craftwork/Bridge-Event-Parser-Service",
+   "visibility": "public",
+   "description": "Containerized REST service that parses club and tournament bridge event files (PBN/LIN and related result files) via the Bridge-Parsers crate and returns normalized JSON, including double-dummy tables. Deployed on the bridge-craftwork droplet as the game-parser endpoint used by Bridge Classroom's game analysis.",
+   "description_source": "curated",
+   "area": "bridge-platform",
+   "kind": "service",
+   "tech": "Rust (Axum), Docker",
+   "status": "dormant",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-10-04",
+    "days_since_last_commit": 66,
+    "commits_last_30_days": 0,
+    "commits_total": 12,
+    "loc": 2060,
+    "top_languages": [
+     "Rust",
+     "Shell",
+     "TOML"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [
+    "bridge-craftwork/Bridge-Parsers",
+    "bridge-craftwork/bridge-types",
+    "bridge-craftwork/bridge-encodings"
+   ],
+   "next_steps": [],
+   "docs": [
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/bridge-craftwork/Bridge-Event-Parser-Service/blob/HEAD/CLAUDE.md"
+    }
+   ],
+   "used_by": [
+    "bridge-craftwork/Bridge-Classroom",
+    "bridge-craftwork/bridge-craftwork-platform",
+    "bridge-craftwork/Bridge-Game-Analysis"
+   ]
+  },
+  {
+   "name": "bridge-gallery",
+   "full_name": "bridge-craftwork/bridge-gallery",
+   "url": "https://github.com/bridge-craftwork/bridge-gallery",
+   "visibility": "public",
+   "description": "Shared bridge-table UI component library (npm package @bridge-craftwork/bridge-components) with two parallel renderers, Vue 3 and plain JavaScript, over one geometry core, plus a live gallery of every app's scenes at each supported layout. It defines three fixed scaled canvases (wide/standard/tall), panel modes, viewer vs compass orientation and large senior-friendly cards and bidding-box calls. Consumed by git tag from Bridge-Classroom, lesson-studio and the lesson-stage popout; build-less apps copy the committed dist/ bundle.",
+   "description_source": "curated",
+   "area": "bridge-platform",
+   "kind": "library",
+   "tech": "JavaScript, Vue 3, Vite, Vitest, Playwright parity tests",
+   "status": "active",
+   "status_note": "v0.1.0; layout set decided 2026-12-09, recent work on the C1 teacher console scenes",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-12-09",
+    "days_since_last_commit": 0,
+    "commits_last_30_days": 17,
+    "commits_total": 17,
+    "loc": 4190,
+    "top_languages": [
+     "JavaScript",
+     "CSS",
+     "Vue"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [],
+   "recent_accomplishments": {
+    "commits": [
+     {
+      "date": "2026-12-09",
+      "subject": "Status-grid tooltips sit under the whole grid so edge boxes can't clip them"
+     },
+     {
+      "date": "2026-12-09",
+      "subject": "Interaction check: compare the console desk, not the top bar"
+     },
+     {
+      "date": "2026-12-09",
+      "subject": "Interaction check: keep diff images when it fails"
+     },
+     {
+      "date": "2026-12-09",
+      "subject": "Interaction check: settle a little longer between clicks (CI flake)"
+     },
+     {
+      "date": "2026-12-09",
+      "subject": "Status grid tooltips name the player as well as the seat"
+     },
+     {
+      "date": "2026-12-09",
+      "subject": "Console: trick clears the counter in 4-up, empty auction cells show the felt, tooltips"
+     },
+     {
+      "date": "2026-12-09",
+      "subject": "Console status grid; summary tiles: counter left of the trick, header never clips buttons"
+     },
+     {
+      "date": "2026-12-09",
+      "subject": "Console: bar margin and two-line wrap, Lobby count, DD table in Hand"
+     }
+    ]
+   },
+   "next_steps": [
+    "Phone fallback layout (decided but not built yet)"
+   ],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/bridge-gallery/blob/HEAD/README.md"
+    },
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/bridge-craftwork/bridge-gallery/blob/HEAD/CLAUDE.md"
+    }
+   ]
+  },
+  {
+   "name": "bridge-rulebot",
+   "full_name": "bridge-craftwork/bridge-rulebot",
+   "url": "https://github.com/bridge-craftwork/bridge-rulebot",
+   "visibility": "public",
+   "description": "Deterministic, stateless rule-based cardplay bot for Bridge Classroom with teachable reason codes: each decision returns the card, a stable rule slug and a student-facing explanation (opening leads, second-hand-low, third-hand-high, attitude/count signals, ruffing, minimal declarer play). Sub-millisecond, it fills the gap between random-legal play and the slow-to-start BEN engine. Used natively by bridge-table-service and as a WASM wrapper vendored into the Bridge-Classroom frontend by CI.",
+   "description_source": "curated",
+   "area": "bridge-platform",
+   "kind": "library",
+   "tech": "Rust (wasm-clean core) + wasm-bindgen wrapper",
+   "status": "dormant",
+   "status_note": "V1 rule set implemented; integrated in bridge-table-service and Bridge-Classroom via WASM",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-09-02",
+    "days_since_last_commit": 98,
+    "commits_last_30_days": 0,
+    "commits_total": 13,
+    "loc": 1722,
+    "top_languages": [
+     "Rust",
+     "Shell",
+     "TOML"
+    ],
+    "latest_release": null
+   },
+   "open_issues": {
+    "count": 1,
+    "newest": [
+     {
+      "number": 4,
+      "title": "Card play from Rusty's reading of the auction (cheaper than BEN on the droplet)",
+      "url": "https://github.com/bridge-craftwork/bridge-rulebot/issues/4"
+     }
+    ]
+   },
+   "depends_on": [
+    "bridge-craftwork/bridge-types"
+   ],
+   "next_steps": [],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/bridge-rulebot/blob/HEAD/README.md"
+    },
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/bridge-craftwork/bridge-rulebot/blob/HEAD/CLAUDE.md"
+    },
+    {
+     "path": "docs/requirements.md",
+     "url": "https://github.com/bridge-craftwork/bridge-rulebot/blob/HEAD/docs/requirements.md"
+    },
+    {
+     "path": "docs/architecture.md",
+     "url": "https://github.com/bridge-craftwork/bridge-rulebot/blob/HEAD/docs/architecture.md"
+    }
+   ],
+   "used_by": [
+    "bridge-craftwork/bridge-table-service"
+   ]
+  },
+  {
+   "name": "bridge-solver-service",
+   "full_name": "bridge-craftwork/bridge-solver-service",
+   "url": "https://github.com/bridge-craftwork/bridge-solver-service",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "bridge-platform",
+   "kind": "service",
+   "tech": "Rust + Axum, SQLite, Docker",
+   "status": "dormant",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-10-04",
+    "days_since_last_commit": 66,
+    "commits_last_30_days": 0,
+    "commits_total": 18,
+    "loc": 1246,
+    "top_languages": [
+     "Rust",
+     "Shell",
+     "Dockerfile"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [
+    "bridge-craftwork/bridge-solver",
+    "bridge-craftwork/bridge-types",
+    "bridge-craftwork/bridge-encodings",
+    "bridge-craftwork/bridge-craftwork-platform"
+   ],
+   "next_steps": [],
+   "used_by": [
+    "bridge-craftwork/Bridge-Classroom",
+    "bridge-craftwork/bridge-craftwork-platform",
+    "bridge-craftwork/lesson-stage"
+   ]
+  },
+  {
+   "name": "bridge-table-service",
+   "full_name": "bridge-craftwork/bridge-table-service",
+   "url": "https://github.com/bridge-craftwork/bridge-table-service",
+   "visibility": "public",
+   "description": "Realtime multiplayer bridge table server for Bridge Classroom: server-authoritative bidding and play over WebSockets with event-sourced tables (unlimited undo), teacher-managed class table sets and ad-hoc social tables, HMAC join tickets from the Classroom API, claims verified with bridge-solver, and a stage protocol that mirrors the teacher's lesson pages to a class. Bot seats bid via rusty-seat-service (BBA as rollback) and play via BEN/CardBot, falling back to bridge-rulebot.",
+   "description_source": "curated",
+   "area": "bridge-platform",
+   "kind": "service",
+   "tech": "Rust + Axum WebSockets, Docker",
+   "status": "active",
+   "status_note": "In production behind Bridge Classroom; Rusty bidding replaced BBA in Dec 2026",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-12-09",
+    "days_since_last_commit": 0,
+    "commits_last_30_days": 4,
+    "commits_total": 79,
+    "loc": 8107,
+    "top_languages": [
+     "Rust",
+     "Shell",
+     "JavaScript"
+    ],
+    "latest_release": null
+   },
+   "open_issues": {
+    "count": 2,
+    "newest": [
+     {
+      "number": 17,
+      "title": "Convention cards per session",
+      "url": "https://github.com/bridge-craftwork/bridge-table-service/issues/17"
+     },
+     {
+      "number": 16,
+      "title": "Native Rusty bidder with the BBA fallback",
+      "url": "https://github.com/bridge-craftwork/bridge-table-service/issues/16"
+     }
+    ]
+   },
+   "depends_on": [
+    "bridge-craftwork/bridge-types",
+    "bridge-craftwork/bridge-encodings",
+    "bridge-craftwork/bridge-rulebot",
+    "bridge-craftwork/bridge-solver",
+    "bridge-craftwork/rusty-seat-service",
+    "bridge-craftwork/ben-service",
+    "bridge-craftwork/bridge-craftwork-platform"
+   ],
+   "recent_accomplishments": {
+    "commits": [
+     {
+      "date": "2026-12-10",
+      "subject": "Bot seats bid with Rusty, and the table shows each bot call's explanation"
+     },
+     {
+      "date": "2026-12-09",
+      "subject": "Docker: always rebuild the service crate over the cached stub"
+     },
+     {
+      "date": "2026-12-09",
+      "subject": "The stage: mirror the teacher's lesson pages and ink to a class session"
+     }
+    ]
+   },
+   "next_steps": [],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/bridge-table-service/blob/HEAD/README.md"
+    },
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/bridge-craftwork/bridge-table-service/blob/HEAD/CLAUDE.md"
+    },
+    {
+     "path": "docs/stage-protocol.md",
+     "url": "https://github.com/bridge-craftwork/bridge-table-service/blob/HEAD/docs/stage-protocol.md"
+    }
+   ],
+   "used_by": [
+    "bridge-craftwork/Bridge-Classroom",
+    "bridge-craftwork/bridge-craftwork-platform",
+    "bridge-craftwork/lesson-stage"
+   ]
+  },
+  {
+   "name": "rusty-seat-service",
+   "full_name": "bridge-craftwork/rusty-seat-service",
+   "url": "https://github.com/bridge-craftwork/rusty-seat-service",
+   "visibility": "public",
+   "description": "Stateless HTTP seat robot that enters Rusty Bidding Bot in the Brill daily robot events via the BEN-compatible seat API: /bid is answered by rbb-engine with its embedded rules and cards, while /lead and /play are forwarded to a BEN instance on the same server. Follows the bridge-craftwork service contract (JSON logs, /healthz, /metrics, gated dashboard, /version with deployment history) and ships as a Docker image to the platform droplet.",
+   "description_source": "curated",
+   "area": "bridge-platform",
+   "kind": "service",
+   "tech": "Rust (axum, tokio, sqlx/SQLite), Docker",
+   "status": "active",
+   "status_note": "In production since 2026-10, entered in the Brill dailies as 'Rusty'.",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-12-09",
+    "days_since_last_commit": 0,
+    "commits_last_30_days": 32,
+    "commits_total": 52,
+    "loc": 2570,
+    "top_languages": [
+     "Rust",
+     "Python",
+     "Shell"
+    ],
+    "latest_release": {
+     "tag": "v0.8.0",
+     "date": "2026-12-09"
+    }
+   },
+   "open_issues": {
+    "count": 0,
+    "newest": []
+   },
+   "depends_on": [
+    "bridge-craftwork/rusty-bidding-bot",
+    "bridge-craftwork/bridge-types",
+    "bridge-craftwork/convention-card",
+    "bridge-craftwork/ben-service",
+    "bridge-craftwork/bridge-craftwork-platform"
+   ],
+   "recent_accomplishments": {
+    "issues_closed": [
+     {
+      "date": "2026-11-20",
+      "title": "Read the opponents' meanings",
+      "url": "https://github.com/bridge-craftwork/rusty-seat-service/issues/6"
+     }
+    ],
+    "releases": [
+     {
+      "tag": "v0.8.0",
+      "date": "2026-12-09"
+     },
+     {
+      "tag": "v0.7.0",
+      "date": "2026-12-07"
+     },
+     {
+      "tag": "v0.6.0",
+      "date": "2026-12-05"
+     },
+     {
+      "tag": "v0.5.0",
+      "date": "2026-12-03"
+     },
+     {
+      "tag": "v0.4.1",
+      "date": "2026-12-01"
+     }
+    ],
+    "commits": [
+     {
+      "date": "2026-12-05",
+      "subject": "rusty-bidding-bot v0.20.0: rules number 37 (bottom review, rebalance, preempt setting, last_artificial)"
+     },
+     {
+      "date": "2026-12-03",
+      "subject": "DASHBOARD_SECRET is optional: unset, the dashboard and history are off"
+     },
+     {
+      "date": "2026-12-01",
+      "subject": "GET / asks for the players and names the build answering"
+     },
+     {
+      "date": "2026-11-27",
+      "subject": "docs: BEN is ben-play:0.9.0.5; scoring per request, stricter requests"
+     },
+     {
+      "date": "2026-10-18",
+      "subject": "docs: BEN is ben-play:0.8.8.8; how it reads scoring now"
+     },
+     {
+      "date": "2026-11-27",
+      "subject": "/version and a deployments history: service commit, image tag, rbb, convention-card, rule pack, card, BEN"
+     },
+     {
+      "date": "2026-11-20",
+      "subject": "cargo fmt"
+     },
+     {
+      "date": "2026-11-20",
+      "subject": "Alerts as the WBF has them; pin rusty-bidding-bot v0.19.0"
+     }
+    ]
+   },
+   "next_steps": [],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/rusty-seat-service/blob/HEAD/README.md"
+    },
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/bridge-craftwork/rusty-seat-service/blob/HEAD/CLAUDE.md"
+    },
+    {
+     "path": "docs/seat-api.txt",
+     "url": "https://github.com/bridge-craftwork/rusty-seat-service/blob/HEAD/docs/seat-api.txt"
+    },
+    {
+     "path": "docs/plan-their-system.md",
+     "url": "https://github.com/bridge-craftwork/rusty-seat-service/blob/HEAD/docs/plan-their-system.md"
+    }
+   ],
+   "used_by": [
+    "bridge-craftwork/bridge-craftwork-platform",
+    "bridge-craftwork/bridge-table-service"
+   ]
+  },
+  {
+   "name": "ABS-Lessons",
+   "full_name": "bridge-craftwork/ABS-Lessons",
+   "url": "https://github.com/bridge-craftwork/ABS-Lessons",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "bridge-teaching",
+   "kind": "content",
+   "tech": "PBN/PDF content + shell build config",
+   "status": "dormant",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-09-24",
+    "days_since_last_commit": 76,
+    "commits_last_30_days": 0,
+    "commits_total": 17,
+    "loc": 42,
+    "top_languages": [
+     "Shell"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [
+    "bridge-craftwork/bridge-lesson-packaging",
+    "bridge-craftwork/bridge-wrangler",
+    "bridge-craftwork/pdf-handouts"
+   ],
+   "next_steps": []
+  },
+  {
+   "name": "Baker-Bridge",
+   "full_name": "bridge-craftwork/Baker-Bridge",
+   "url": "https://github.com/bridge-craftwork/Baker-Bridge",
+   "visibility": "public",
+   "description": "Content pipeline that extracts the Baker Bridge lesson website (HTML mirror) into CSV and then into interactive PBN files with explicit control directives ([show], [BID], [PLAY], [NEXT]...). It produces two exports from one master collection: bridge-classroom/ (manifest + interactive PBNs served to the Bridge Classroom app, which renders them as a 'dumb renderer') and Rotations/ (rotated, sliced and replicated PBN/PDF sets with dealing sheets for face-to-face classes). Passer (opponent) hands are generated deterministically and rejected if a bidding engine would have them bid.",
+   "description_source": "curated",
+   "area": "bridge-teaching",
+   "kind": "content",
+   "tech": "Python (BeautifulSoup) + shell build scripts; PBN/PDF output",
+   "status": "recent",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-11-16",
+    "days_since_last_commit": 23,
+    "commits_last_30_days": 2,
+    "commits_total": 148,
+    "loc": 8474,
+    "top_languages": [
+     "Python",
+     "CSS",
+     "Shell"
+    ],
+    "latest_release": null
+   },
+   "open_issues": {
+    "count": 19,
+    "newest": [
+     {
+      "number": 83,
+      "title": "Classroom report: Baker Bridge - Third Hand Play · Deal 18 (from Linnea)",
+      "url": "https://github.com/bridge-craftwork/Baker-Bridge/issues/83"
+     },
+     {
+      "number": 77,
+      "title": "Declarer-play boards don't put the opening lead on the table (49 boards)",
+      "url": "https://github.com/bridge-craftwork/Baker-Bridge/issues/77"
+     },
+     {
+      "number": 76,
+      "title": "Classroom report: Baker Bridge - Third Hand Play · Deal 18",
+      "url": "https://github.com/bridge-craftwork/Baker-Bridge/issues/76"
+     },
+     {
+      "number": 75,
+      "title": "Classroom report: Baker Bridge - Major Suit Openings · Deal 2 (from Jackie Thomas; Please text. let me know.)",
+      "url": "https://github.com/bridge-craftwork/Baker-Bridge/issues/75"
+     },
+     {
+      "number": 74,
+      "title": "Classroom report: OLead · Deal 20",
+      "url": "https://github.com/bridge-craftwork/Baker-Bridge/issues/74"
+     }
+    ]
+   },
+   "depends_on": [
+    "bridge-craftwork/bridge-wrangler",
+    "bridge-craftwork/Dealer3",
+    "bridge-craftwork/pbn-to-pdf"
+   ],
+   "recent_accomplishments": {
+    "commits": [
+     {
+      "date": "2026-11-16",
+      "subject": "The manifest says what each lesson covers"
+     }
+    ]
+   },
+   "next_steps": [
+    "Retire the frozen Package/ folder once the Bridge Classroom cutover to bridge-classroom/ is complete"
+   ],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/Baker-Bridge/blob/HEAD/README.md"
+    },
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/bridge-craftwork/Baker-Bridge/blob/HEAD/CLAUDE.md"
+    },
+    {
+     "path": "Tools/rotations-contract.md",
+     "url": "https://github.com/bridge-craftwork/Baker-Bridge/blob/HEAD/Tools/rotations-contract.md"
+    },
+    {
+     "path": "Tools/face-to-face-contract.md",
+     "url": "https://github.com/bridge-craftwork/Baker-Bridge/blob/HEAD/Tools/face-to-face-contract.md"
+    },
+    {
+     "path": "Tools/passer-fill-bba-redesign.md",
+     "url": "https://github.com/bridge-craftwork/Baker-Bridge/blob/HEAD/Tools/passer-fill-bba-redesign.md"
+    }
+   ],
+   "used_by": [
+    "bridge-craftwork/Bridge-Classroom"
+   ]
+  },
+  {
+   "name": "Bridge-Attendance",
+   "full_name": "bridge-craftwork/Bridge-Attendance",
+   "url": "https://github.com/bridge-craftwork/Bridge-Attendance",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "bridge-teaching",
+   "kind": "cli-tool",
+   "tech": "Rust CLI + Python scripts + Cloudflare Workers (Hono, D1)",
+   "status": "recent",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-10-23",
+    "days_since_last_commit": 47,
+    "commits_last_30_days": 0,
+    "commits_total": 24,
+    "loc": 5021,
+    "top_languages": [
+     "Python",
+     "TypeScript",
+     "Rust"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [
+    "bridge-craftwork/Bridge-Classroom"
+   ],
+   "recent_accomplishments": {
+    "commit_count": 2
+   },
+   "next_steps": []
+  },
+  {
+   "name": "Bridge-Classroom",
+   "full_name": "bridge-craftwork/Bridge-Classroom",
+   "url": "https://github.com/bridge-craftwork/Bridge-Classroom",
+   "visibility": "public",
+   "description": "The flagship bridge teaching platform (bridge-classroom.com / .org): student practice on lesson collections (bidding and play from interactive PBNs), classroom and assignment management, teacher dashboards and progress tracking, convention cards, game analysis, multiplayer server tables with bots, and a teacher 'stage' for presenting PDFs to a class. Vue 3 frontend with a Rust/Axum + SQLite API; it calls the bridge-craftwork droplet services (BBA bidding, double-dummy solver, BEN/CardBot, dealer, table service, event parser) and embeds rusty-bidding-bot and bridge-solver as WASM.",
+   "description_source": "curated",
+   "area": "bridge-teaching",
+   "kind": "web-app",
+   "tech": "Vue 3 + Vite frontend; Rust (Axum, sqlx/SQLite) backend; Cloudflare Workers/GitHub Pages",
+   "status": "active",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-12-09",
+    "days_since_last_commit": 0,
+    "commits_last_30_days": 81,
+    "commits_total": 1478,
+    "loc": 49017,
+    "top_languages": [
+     "JavaScript",
+     "Rust",
+     "Vue"
+    ],
+    "latest_release": null
+   },
+   "open_issues": {
+    "count": 32,
+    "newest": [
+     {
+      "number": 539,
+      "title": "Solo practice bid meanings display when playing own card",
+      "url": "https://github.com/bridge-craftwork/Bridge-Classroom/issues/539"
+     },
+     {
+      "number": 436,
+      "title": "Shared convention cards: members, roles and invitation links",
+      "url": "https://github.com/bridge-craftwork/Bridge-Classroom/issues/436"
+     },
+     {
+      "number": 430,
+      "title": "A1: single-row layout for declarer play hands (classroom projection)",
+      "url": "https://github.com/bridge-craftwork/Bridge-Classroom/issues/430"
+     },
+     {
+      "number": 428,
+      "title": "Served (\"distributed\") table: bidder choice, labels and meanings",
+      "url": "https://github.com/bridge-craftwork/Bridge-Classroom/issues/428"
+     },
+     {
+      "number": 427,
+      "title": "Play my convention card, both ways, with coverage warnings and bidding reports",
+      "url": "https://github.com/bridge-craftwork/Bridge-Classroom/issues/427"
+     }
+    ]
+   },
+   "depends_on": [
+    "bridge-craftwork/convention-card",
+    "bridge-craftwork/rusty-bidding-bot",
+    "bridge-craftwork/bridge-solver",
+    "bridge-craftwork/Baker-Bridge",
+    "bridge-craftwork/bridge-solver-service",
+    "bridge-craftwork/Bridge-Dealer-Service",
+    "bridge-craftwork/bridge-table-service",
+    "bridge-craftwork/Bridge-Event-Parser-Service",
+    "bridge-craftwork/bridge-common-conventions",
+    "bridge-craftwork/bridge-craftwork-platform"
+   ],
+   "next_steps": [
+    "Table console: lesson collections (toc.json-driven) as a deal source",
+    "Table console: ?lin= launch parameter and a game-analysis launch button",
+    "Table console: bid-only / play-only modes (designed, next slice)"
+   ],
+   "docs": [
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/bridge-craftwork/Bridge-Classroom/blob/HEAD/CLAUDE.md"
+    },
+    {
+     "path": "documentation/README.md",
+     "url": "https://github.com/bridge-craftwork/Bridge-Classroom/blob/HEAD/documentation/README.md"
+    },
+    {
+     "path": "documentation/PROJECT_OVERVIEW.md",
+     "url": "https://github.com/bridge-craftwork/Bridge-Classroom/blob/HEAD/documentation/PROJECT_OVERVIEW.md"
+    },
+    {
+     "path": "documentation/app-architecture.md",
+     "url": "https://github.com/bridge-craftwork/Bridge-Classroom/blob/HEAD/documentation/app-architecture.md"
+    },
+    {
+     "path": "documentation/table-console-roadmap.md",
+     "url": "https://github.com/bridge-craftwork/Bridge-Classroom/blob/HEAD/documentation/table-console-roadmap.md"
+    }
+   ],
+   "used_by": [
+    "bridge-craftwork/Bridge-Attendance",
+    "bridge-craftwork/bridge-classroom-bug-artifacts",
+    "bridge-craftwork/bridge-classroom-fetch",
+    "bridge-craftwork/Bridge-Game-Analysis",
+    "bridge-craftwork/lesson-stage",
+    "bridge-craftwork/lesson-studio"
+   ]
+  },
+  {
+   "name": "bridge-classroom-bug-artifacts",
+   "full_name": "bridge-craftwork/bridge-classroom-bug-artifacts",
+   "url": "https://github.com/bridge-craftwork/bridge-classroom-bug-artifacts",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "bridge-teaching",
+   "kind": "data",
+   "tech": "GitHub repo used as data store (JSON + JPEG bundles)",
+   "status": "recent",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-11-05",
+    "days_since_last_commit": 34,
+    "commits_last_30_days": 0,
+    "commits_total": 398,
+    "loc": 0,
+    "top_languages": [],
+    "latest_release": null
+   },
+   "depends_on": [
+    "bridge-craftwork/Bridge-Classroom"
+   ],
+   "next_steps": []
+  },
+  {
+   "name": "Bridge-Dealer-Scripts",
+   "full_name": "bridge-craftwork/Bridge-Dealer-Scripts",
+   "url": "https://github.com/bridge-craftwork/Bridge-Dealer-Scripts",
+   "visibility": "public",
+   "description": "Collection of dealer scripts and helper JavaScript for generating practice deals in Bridge Base Online's deal generator, organized into Lessons, Training, Analysis, Library and Sandbox folders, plus a lesson-hands menu and ABS button definitions. An older, BBO-facing predecessor to the dealer3-based tooling.",
+   "description_source": "curated",
+   "area": "bridge-teaching",
+   "kind": "content",
+   "tech": "Dealer scripts + JavaScript (BBO)",
+   "status": "inactive",
+   "status_note": "Inactive since March 2024.",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2024-03-04",
+    "days_since_last_commit": 1011,
+    "commits_last_30_days": 0,
+    "commits_total": 217,
+    "loc": 122,
+    "top_languages": [
+     "JavaScript"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [],
+   "next_steps": [],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/Bridge-Dealer-Scripts/blob/HEAD/README.md"
+    }
+   ]
+  },
+  {
+   "name": "bridge-lesson-packaging",
+   "full_name": "bridge-craftwork/bridge-lesson-packaging",
+   "url": "https://github.com/bridge-craftwork/bridge-lesson-packaging",
+   "visibility": "public",
+   "description": "Collection-agnostic toolset that turns a lesson collection's PBN deals into standard mixed-use teaching materials: board-set slicing, Full Table / North-South / South rotations, block replication for multi-table play, PDFs (dealer summaries, bidding sheets, declarer's plans) and merged handouts, for both in-person and online (e.g. Shark Bridge) classes. Each lesson repo supplies deals plus a small config and calls package.sh, replacing drifting per-collection scripts. Also ships stats.py, rotations_manifest.py (navigation manifest for web pickers) and a deal-survey difficulty profiler.",
+   "description_source": "curated",
+   "area": "bridge-teaching",
+   "kind": "cli-tool",
+   "tech": "Bash + Python (deal-survey in Rust)",
+   "status": "dormant",
+   "status_note": "v1 complete; validated byte-for-byte against an existing collection's output",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-10-04",
+    "days_since_last_commit": 66,
+    "commits_last_30_days": 0,
+    "commits_total": 35,
+    "loc": 4371,
+    "top_languages": [
+     "Rust",
+     "Shell",
+     "Python"
+    ],
+    "latest_release": null
+   },
+   "open_issues": {
+    "count": 1,
+    "newest": [
+     {
+      "number": 1,
+      "title": "Implement deal-survey: lesson-collection characterization CLI (Rust)",
+      "url": "https://github.com/bridge-craftwork/bridge-lesson-packaging/issues/1"
+     }
+    ]
+   },
+   "depends_on": [
+    "bridge-craftwork/bridge-wrangler",
+    "bridge-craftwork/pdf-handouts"
+   ],
+   "next_steps": [
+    "Per-collection cutover: point each lesson repo at the shared package.sh and retire its own build script"
+   ],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/bridge-lesson-packaging/blob/HEAD/README.md"
+    },
+    {
+     "path": "CONTRACT.md",
+     "url": "https://github.com/bridge-craftwork/bridge-lesson-packaging/blob/HEAD/CONTRACT.md"
+    },
+    {
+     "path": "deal-survey-spec.md",
+     "url": "https://github.com/bridge-craftwork/bridge-lesson-packaging/blob/HEAD/deal-survey-spec.md"
+    },
+    {
+     "path": "configs/example.conf",
+     "url": "https://github.com/bridge-craftwork/bridge-lesson-packaging/blob/HEAD/configs/example.conf"
+    }
+   ],
+   "used_by": [
+    "bridge-craftwork/ABS-Lessons",
+    "bridge-craftwork/Bridge-Lessons-by-Eddie-Kantar"
+   ]
+  },
+  {
+   "name": "Bridge-Lessons-Advanced",
+   "full_name": "bridge-craftwork/Bridge-Lessons-Advanced",
+   "url": "https://github.com/bridge-craftwork/Bridge-Lessons-Advanced",
+   "visibility": "public",
+   "description": "Placeholder repo for advanced bridge lesson material; currently holds a single annotated PBN practice file (Mini-Maxi Roman 2D opening) with [bid] prompts and commentary in the Bridge-Classroom lesson format.",
+   "description_source": "curated",
+   "area": "bridge-teaching",
+   "kind": "content",
+   "tech": "PBN",
+   "status": "dormant",
+   "status_note": "Single initial commit; essentially a stub",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-02-23",
+    "days_since_last_commit": 290,
+    "commits_last_30_days": 0,
+    "commits_total": 1,
+    "loc": 0,
+    "top_languages": [],
+    "latest_release": null
+   },
+   "open_issues": {
+    "count": 1,
+    "newest": [
+     {
+      "number": 1,
+      "title": "Adopt the Non-Persisting Deal Source Contract (ship a menu manifest)",
+      "url": "https://github.com/bridge-craftwork/Bridge-Lessons-Advanced/issues/1"
+     }
+    ]
+   },
+   "depends_on": [],
+   "next_steps": []
+  },
+  {
+   "name": "Bridge-Lessons-by-Eddie-Kantar",
+   "full_name": "bridge-craftwork/Bridge-Lessons-by-Eddie-Kantar",
+   "url": "https://github.com/bridge-craftwork/Bridge-Lessons-by-Eddie-Kantar",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "bridge-teaching",
+   "kind": "content",
+   "tech": "PBN, Bash + Python build",
+   "status": "dormant",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-10-04",
+    "days_since_last_commit": 66,
+    "commits_last_30_days": 0,
+    "commits_total": 11,
+    "loc": 253,
+    "top_languages": [
+     "Python",
+     "Shell"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [
+    "bridge-craftwork/bridge-lesson-packaging",
+    "bridge-craftwork/bridge-wrangler"
+   ],
+   "next_steps": []
+  },
+  {
+   "name": "Bridge-Lessons-by-Grant-Robinson",
+   "full_name": "bridge-craftwork/Bridge-Lessons-by-Grant-Robinson",
+   "url": "https://github.com/bridge-craftwork/Bridge-Lessons-by-Grant-Robinson",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "bridge-teaching",
+   "kind": "content",
+   "tech": "PBN, Bash build",
+   "status": "dormant",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-10-04",
+    "days_since_last_commit": 66,
+    "commits_last_30_days": 0,
+    "commits_total": 11,
+    "loc": 1545,
+    "top_languages": [
+     "Objective-C++",
+     "PowerShell",
+     "Shell"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [
+    "bridge-craftwork/bridge-wrangler",
+    "bridge-craftwork/pdf-handouts"
+   ],
+   "next_steps": []
+  },
+  {
+   "name": "bridge-tools",
+   "full_name": "harmonic-systems-home/bridge-tools",
+   "url": "https://github.com/harmonic-systems-home/bridge-tools",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "bridge-teaching",
+   "kind": "cli-tool",
+   "tech": "Bash, Python, PowerShell, Automator workflows",
+   "status": "dormant",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-10-08",
+    "days_since_last_commit": 62,
+    "commits_last_30_days": 0,
+    "commits_total": 4,
+    "loc": 4906,
+    "top_languages": [
+     "PowerShell",
+     "Shell",
+     "Python"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [
+    "bridge-craftwork/pdf-handouts"
+   ],
+   "next_steps": []
+  },
+  {
+   "name": "lesson-library",
+   "full_name": "bridge-craftwork/lesson-library",
+   "url": "https://github.com/bridge-craftwork/lesson-library",
+   "visibility": "public",
+   "description": "CC0 content library of one-page bridge topic introductions ('PD lessons') for the Bridge Classroom platform, one markdown + bridge-DSL file per lesson, tagged with taxonomy skill paths so the platform can surface them for remediation, convention-card-driven discovery and curriculum coverage. Content only: the editor, DSL grammar, print pipeline and lint tool live in lesson-studio, whose validator runs in this repo's CI on every PR. Merge to main = published.",
+   "description_source": "curated",
+   "area": "bridge-teaching",
+   "kind": "content",
+   "tech": "Markdown + lesson DSL, GitHub Actions lint",
+   "status": "dormant",
+   "status_note": "Early: a handful of seed lessons (New Minor Forcing, Lessons 1-6 summary, Opening Leads draft).",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-09-14",
+    "days_since_last_commit": 86,
+    "commits_last_30_days": 0,
+    "commits_total": 14,
+    "loc": 0,
+    "top_languages": [],
+    "latest_release": null
+   },
+   "depends_on": [
+    "bridge-craftwork/lesson-studio"
+   ],
+   "next_steps": [],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/lesson-library/blob/HEAD/README.md"
+    },
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/bridge-craftwork/lesson-library/blob/HEAD/CLAUDE.md"
+    },
+    {
+     "path": "CONTRIBUTING.md",
+     "url": "https://github.com/bridge-craftwork/lesson-library/blob/HEAD/CONTRIBUTING.md"
+    }
+   ]
+  },
+  {
+   "name": "lesson-stage",
+   "full_name": "bridge-craftwork/lesson-stage",
+   "url": "https://github.com/bridge-craftwork/lesson-stage",
+   "visibility": "public",
+   "description": "iPadOS classroom presenter for bridge lesson PDFs, replacing GoodReader: tabbed PDF viewing, Apple Pencil annotation stored in content-hash-keyed sidecars, and a tap-to-open bridge popout that plays out a hand from the lesson payload embedded in the PDF. It owns Contract 5 (the PDF attachment/click-map spec) produced by lesson-studio and pbn-to-pdf, runs vendored Bridge-Classroom Vue components in a WKWebView for the popout, and can broadcast the page, ink and zoom to students' Bridge Classroom class pages via bridge-table-service's stage protocol.",
+   "description_source": "curated",
+   "area": "bridge-teaching",
+   "kind": "app",
+   "tech": "Swift/SwiftUI iPadOS (PDFKit, PencilKit) + Vue in WKWebView",
+   "status": "recent",
+   "status_note": "In use for classroom teaching; Phases 1, 2, 5 built, Contract 5 reader and class broadcast working; personal/TestFlight distribution.",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-10-27",
+    "days_since_last_commit": 44,
+    "commits_last_30_days": 0,
+    "commits_total": 71,
+    "loc": 6694,
+    "top_languages": [
+     "Swift",
+     "JavaScript",
+     "TypeScript"
+    ],
+    "latest_release": null
+   },
+   "apps": [
+    {
+     "name": "LessonStage",
+     "platforms": [
+      "iOS"
+     ],
+     "version": "0.1.0",
+     "status": "Development"
+    }
+   ],
+   "depends_on": [
+    "bridge-craftwork/Bridge-Classroom",
+    "bridge-craftwork/bridge-table-service",
+    "bridge-craftwork/bridge-solver-service"
+   ],
+   "recent_accomplishments": {
+    "commits": [
+     {
+      "date": "2026-12-10",
+      "subject": "Present to a Bridge Classroom class: page, ink, highlights and zoom (#5)"
+     }
+    ]
+   },
+   "next_steps": [
+    "Phase 6 classroom polish: optional dedicated projector UIWindowScene (clean student view) if mirroring proves limiting",
+    "Performance pass with 8 large PDFs open",
+    "Export: flatten Pencil drawings into a PDF copy for sharing marked-up lessons",
+    "Swap the vendored Bridge-Classroom snapshot for @bridge-craftwork/bridge-components when Contract 2's package lands"
+   ],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/lesson-stage/blob/HEAD/README.md"
+    },
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/bridge-craftwork/lesson-stage/blob/HEAD/CLAUDE.md"
+    },
+    {
+     "path": "docs/PLAN.md",
+     "url": "https://github.com/bridge-craftwork/lesson-stage/blob/HEAD/docs/PLAN.md"
+    },
+    {
+     "path": "docs/contracts/pdf-attachments.md",
+     "url": "https://github.com/bridge-craftwork/lesson-stage/blob/HEAD/docs/contracts/pdf-attachments.md"
+    },
+    {
+     "path": "docs/adr/ADR-003-popout-runs-vue-directly.md",
+     "url": "https://github.com/bridge-craftwork/lesson-stage/blob/HEAD/docs/adr/ADR-003-popout-runs-vue-directly.md"
+    }
+   ]
+  },
+  {
+   "name": "lesson-studio",
+   "full_name": "bridge-craftwork/lesson-studio",
+   "url": "https://github.com/bridge-craftwork/lesson-studio",
+   "visibility": "public",
+   "description": "Authoring web app and DSL definition for the Bridge Classroom lesson library: a Vue 3 + Milkdown editor that renders bridge blocks (hands, auctions, quizzes, response boxes, plan boxes, tables) as live components and prints one-page PDF lessons via Playwright, embedding the Contract 5 payload. It owns the lesson DSL grammar, the versioned contracts, and the lint tool that lesson-library's CI runs; skill-path taxonomy is synced from the conventions pack and lesson sets. Hosted on GitHub Pages.",
+   "description_source": "curated",
+   "area": "bridge-teaching",
+   "kind": "web-app",
+   "tech": "TypeScript/Vue 3 + Vite, Milkdown/ProseMirror, Playwright, pdf-lib",
+   "status": "recent",
+   "status_note": "Phase 1 essentially complete (editor, print to PDF, hosted, CI lint); Phase 2 not started.",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-11-16",
+    "days_since_last_commit": 23,
+    "commits_last_30_days": 2,
+    "commits_total": 84,
+    "loc": 5898,
+    "top_languages": [
+     "TypeScript",
+     "JavaScript",
+     "Vue"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [
+    "bridge-craftwork/Bridge-Classroom",
+    "bridge-craftwork/bridge-common-conventions"
+   ],
+   "recent_accomplishments": {
+    "commits": [
+     {
+      "date": "2026-11-16",
+      "subject": "Valid skill paths come from their owners: the conventions pack, and each collection's lesson sets"
+     }
+    ]
+   },
+   "next_steps": [
+    "pdf-handouts integration and branch protection (remaining Phase 1 items)",
+    "Phase 2: publish @bridge-craftwork/bridge-components package and real taxonomy JSON",
+    "Phase 2: wire the deal block to bba-filtered references",
+    "Phase 2: quiz-picker plugin fed by the Practice Bidding Scenarios quiz emitter",
+    "Phase 2: volunteer submit flow (PR on the author's behalf); Phase 3: bridge-classroom.org renders published lessons, remediation and coverage dashboard"
+   ],
+   "docs": [
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/bridge-craftwork/lesson-studio/blob/HEAD/CLAUDE.md"
+    },
+    {
+     "path": "documentation/lesson-library-architecture.md",
+     "url": "https://github.com/bridge-craftwork/lesson-studio/blob/HEAD/documentation/lesson-library-architecture.md"
+    },
+    {
+     "path": "documentation/contracts/dsl-grammar.md",
+     "url": "https://github.com/bridge-craftwork/lesson-studio/blob/HEAD/documentation/contracts/dsl-grammar.md"
+    },
+    {
+     "path": "documentation/contracts/taxonomy-and-front-matter.md",
+     "url": "https://github.com/bridge-craftwork/lesson-studio/blob/HEAD/documentation/contracts/taxonomy-and-front-matter.md"
+    },
+    {
+     "path": "documentation/lobby-and-session.md",
+     "url": "https://github.com/bridge-craftwork/lesson-studio/blob/HEAD/documentation/lobby-and-session.md"
+    }
+   ],
+   "used_by": [
+    "bridge-craftwork/lesson-library"
+   ]
+  },
+  {
+   "name": "acbl-proxy",
+   "full_name": "bridge-craftwork/acbl-proxy",
+   "url": "https://github.com/bridge-craftwork/acbl-proxy",
+   "visibility": "public",
+   "description": "Pipeline that scrapes the ACBL tournament calendar into a Google Sheet and per-district Google Calendars. A Google Apps Script refreshes nightly; because ACBL's site is now behind a Cloudflare bot check, a local headed-Chrome Playwright scraper (run by a launchd job) fetches the data and posts it to the Apps Script web app. A small Express proxy on Google Cloud Run was the original fetch path.",
+   "description_source": "curated",
+   "area": "bridge-tools",
+   "kind": "service",
+   "tech": "Node.js/Express (Cloud Run) + Google Apps Script + Playwright",
+   "status": "dormant",
+   "status_note": "Cloud Run proxy is blocked by Cloudflare since Aug 2026; the local Playwright scraper is the working ingest path.",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-10-04",
+    "days_since_last_commit": 66,
+    "commits_last_30_days": 0,
+    "commits_total": 6,
+    "loc": 975,
+    "top_languages": [
+     "JavaScript",
+     "Shell"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [],
+   "next_steps": [],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/acbl-proxy/blob/HEAD/README.md"
+    },
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/bridge-craftwork/acbl-proxy/blob/HEAD/CLAUDE.md"
+    }
+   ]
+  },
+  {
+   "name": "bridge-classroom-fetch",
+   "full_name": "bridge-craftwork/bridge-classroom-fetch",
+   "url": "https://github.com/bridge-craftwork/bridge-classroom-fetch",
+   "visibility": "public",
+   "description": "One source tree for two browser extensions. Bridge Classroom Fetch adds an 'Analyze in Bridge Classroom' button on ACBL Live tournament results, my.acbl.org club results and Bridge Base Online history, scrapes boards, contracts and scores, and hands normalized JSON to Bridge Classroom's game analysis, so users never download and re-upload PBN/BWS files. Its sibling Bridge Craftwork DD adds double-dummy review inside BBO's hand viewer.",
+   "description_source": "curated",
+   "area": "bridge-tools",
+   "kind": "browser-extension",
+   "tech": "Vanilla JavaScript (Manifest V3), Vite, Vitest, Playwright; Safari via Xcode",
+   "status": "active",
+   "status_note": "Published on Chrome Web Store, Edge Add-ons and Firefox Add-ons (Fetch 1.1.0, DD 1.1.1).",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-12-09",
+    "days_since_last_commit": 0,
+    "commits_last_30_days": 55,
+    "commits_total": 320,
+    "loc": 19588,
+    "top_languages": [
+     "JavaScript",
+     "Shell",
+     "Swift"
+    ],
+    "latest_release": null
+   },
+   "apps": [
+    {
+     "name": "Bridge Classroom Fetch",
+     "platforms": [
+      "iOS",
+      "macOS"
+     ],
+     "version": "1.1.0",
+     "status": "Released"
+    },
+    {
+     "name": "Bridge Craftwork DD",
+     "platforms": [
+      "macOS"
+     ],
+     "version": "1.1.0",
+     "status": "Released · update pending"
+    }
+   ],
+   "depends_on": [
+    "bridge-craftwork/Bridge-Classroom",
+    "bridge-craftwork/bridge-solver"
+   ],
+   "recent_accomplishments": {
+    "commits": [
+     {
+      "date": "2026-12-10",
+      "subject": "DD 1.1.1: published on Chrome and Firefox"
+     },
+     {
+      "date": "2026-12-09",
+      "subject": "Upload to the Chrome Web Store through its API, with a service account"
+     },
+     {
+      "date": "2026-12-09",
+      "subject": "Record DD 1.1.1's AMO submission"
+     },
+     {
+      "date": "2026-12-09",
+      "subject": "Record DD 1.1.1's submissions: Edge sent; Chrome by hand; AMO waiting on its agreement"
+     },
+     {
+      "date": "2026-12-09",
+      "subject": "Bridge Craftwork DD 1.1.1 for Chrome, Edge and Firefox: click-to-trick in card-by-card mode"
+     },
+     {
+      "date": "2026-12-09",
+      "subject": "Revert the animation tip: jumps are quick with animation on"
+     },
+     {
+      "date": "2026-12-09",
+      "subject": "DD: a one-time tip to turn BBO's animation off, when it slows a jump"
+     },
+     {
+      "date": "2026-12-09",
+      "subject": "DD: click-to-trick works with BBO's Advance card by card"
+     }
+    ]
+   },
+   "next_steps": [
+    "Support ACBL Live team events (not supported yet)"
+   ],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/bridge-classroom-fetch/blob/HEAD/README.md"
+    },
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/bridge-craftwork/bridge-classroom-fetch/blob/HEAD/CLAUDE.md"
+    },
+    {
+     "path": "docs/architecture.md",
+     "url": "https://github.com/bridge-craftwork/bridge-classroom-fetch/blob/HEAD/docs/architecture.md"
+    },
+    {
+     "path": "docs/normalized-schema.md",
+     "url": "https://github.com/bridge-craftwork/bridge-classroom-fetch/blob/HEAD/docs/normalized-schema.md"
+    },
+    {
+     "path": "docs/ingest-protocol.md",
+     "url": "https://github.com/bridge-craftwork/bridge-classroom-fetch/blob/HEAD/docs/ingest-protocol.md"
+    }
+   ]
+  },
+  {
+   "name": "bridge-encodings",
+   "full_name": "bridge-craftwork/bridge-encodings",
+   "url": "https://github.com/bridge-craftwork/bridge-encodings",
+   "visibility": "public",
+   "description": "Rust library of parsers and writers for bridge file formats: PBN (including in-place editing of hand-authored files and a DoubleDummyPlay section), BBO LIN, and dealer's oneline format. Builds on bridge-types and is a shared dependency of most bridge-craftwork Rust tools and services.",
+   "description_source": "curated",
+   "area": "bridge-tools",
+   "kind": "library",
+   "tech": "Rust",
+   "status": "recent",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-11-23",
+    "days_since_last_commit": 16,
+    "commits_last_30_days": 11,
+    "commits_total": 69,
+    "loc": 6908,
+    "top_languages": [
+     "Rust",
+     "Shell",
+     "TOML"
+    ],
+    "latest_release": null
+   },
+   "open_issues": {
+    "count": 2,
+    "newest": [
+     {
+      "number": 19,
+      "title": "Removing a tag written inside a section silently deletes that section's data",
+      "url": "https://github.com/bridge-craftwork/bridge-encodings/issues/19"
+     },
+     {
+      "number": 4,
+      "title": "DealReader silently drops unparseable deal content",
+      "url": "https://github.com/bridge-craftwork/bridge-encodings/issues/4"
+     }
+    ]
+   },
+   "depends_on": [
+    "bridge-craftwork/bridge-types"
+   ],
+   "recent_accomplishments": {
+    "commits": [
+     {
+      "date": "2026-11-23",
+      "subject": "Write each Play line in the opening leader's seat order"
+     },
+     {
+      "date": "2026-11-23",
+      "subject": "Pin bridge-types with the doubled-contract fix"
+     },
+     {
+      "date": "2026-11-23",
+      "subject": "LinData::to_board: a LIN record as the board Bridge Composer opens it as"
+     },
+     {
+      "date": "2026-11-23",
+      "subject": "DoubleDummyPlay: a compact form with * and *+, and no end marker"
+     },
+     {
+      "date": "2026-11-23",
+      "subject": "Pin bridge-types with DoubleDummyPlay"
+     },
+     {
+      "date": "2026-11-23",
+      "subject": "Add the DoubleDummyPlay section: spec, reader and writer"
+     }
+    ]
+   },
+   "next_steps": [],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/bridge-encodings/blob/HEAD/README.md"
+    },
+    {
+     "path": "docs/double-dummy-play.md",
+     "url": "https://github.com/bridge-craftwork/bridge-encodings/blob/HEAD/docs/double-dummy-play.md"
+    },
+    {
+     "path": "docs/pbn_v21.txt",
+     "url": "https://github.com/bridge-craftwork/bridge-encodings/blob/HEAD/docs/pbn_v21.txt"
+    }
+   ],
+   "used_by": [
+    "bridge-craftwork/bidbase",
+    "bridge-craftwork/Bridge-Event-Parser-Service",
+    "bridge-craftwork/Bridge-Parsers",
+    "bridge-craftwork/bridge-solver",
+    "bridge-craftwork/bridge-solver-service",
+    "bridge-craftwork/bridge-table-service",
+    "bridge-craftwork/bridge-viewer",
+    "bridge-craftwork/bridge-wrangler",
+    "bridge-craftwork/Dealer3",
+    "bridge-craftwork/pbn-to-pdf",
+    "bridge-craftwork/rpdd-reader"
+   ]
+  },
+  {
+   "name": "Bridge-Game-Analysis",
+   "full_name": "bridge-craftwork/Bridge-Game-Analysis",
+   "url": "https://github.com/bridge-craftwork/Bridge-Game-Analysis",
+   "visibility": "public",
+   "description": "Club Game Analysis: a web app that explains a bridge player's club or tournament results board by board, classifying each result by cause (good play, lucky, auction error, play error, defense error, unlucky). Input is uploaded ACBLscore BWS+PBN files, a normalized-schema JSON file, or a push from the ACBL Live browser extension. Now a hand-authored static SPA on GitHub Pages: parsing is delegated to Bridge-Event-Parser-Service, auctions come from the BBA server, and double-dummy runs in-browser via the bridge-solver WASM build; boards hand off to Bridge-Classroom's table and to the solver site.",
+   "description_source": "curated",
+   "area": "bridge-tools",
+   "kind": "web-app",
+   "tech": "Static HTML/JS SPA (GitHub Pages), bridge-solver WASM; retired Rust/Axum backend",
+   "status": "active",
+   "status_note": "Live on GitHub Pages; droplet container backend retired 2026-06-29",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-12-02",
+    "days_since_last_commit": 7,
+    "commits_last_30_days": 5,
+    "commits_total": 178,
+    "loc": 1859,
+    "top_languages": [
+     "JavaScript",
+     "Rust"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [
+    "bridge-craftwork/Bridge-Event-Parser-Service",
+    "bridge-craftwork/bridge-solver",
+    "bridge-craftwork/Bridge-Classroom"
+   ],
+   "recent_accomplishments": {
+    "commits": [
+     {
+      "date": "2026-12-02",
+      "subject": "Swap a pair's seats, and keep the player across a session change"
+     },
+     {
+      "date": "2026-11-24",
+      "subject": "Draw the double-dummy table in two rows, with par bold and tooltips"
+     },
+     {
+      "date": "2026-11-23",
+      "subject": "Load a normalized-schema .json file from the upload card"
+     }
+    ]
+   },
+   "next_steps": [],
+   "docs": [
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/bridge-craftwork/Bridge-Game-Analysis/blob/HEAD/CLAUDE.md"
+    },
+    {
+     "path": "docs/user-guide.md",
+     "url": "https://github.com/bridge-craftwork/Bridge-Game-Analysis/blob/HEAD/docs/user-guide.md"
+    },
+    {
+     "path": "docs/analysis.md",
+     "url": "https://github.com/bridge-craftwork/Bridge-Game-Analysis/blob/HEAD/docs/analysis.md"
+    }
+   ]
+  },
+  {
+   "name": "bridge-master",
+   "full_name": "bridge-craftwork/bridge-master",
+   "url": "https://github.com/bridge-craftwork/bridge-master",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "bridge-tools",
+   "kind": "data",
+   "tech": "Node.js",
+   "status": "dormant",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-08-11",
+    "days_since_last_commit": 121,
+    "commits_last_30_days": 0,
+    "commits_total": 4,
+    "loc": 1094,
+    "top_languages": [
+     "JavaScript",
+     "XML"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [],
+   "next_steps": []
+  },
+  {
+   "name": "Bridge-OCR",
+   "full_name": "bridge-craftwork/Bridge-OCR",
+   "url": "https://github.com/bridge-craftwork/Bridge-OCR",
+   "visibility": "public",
+   "description": "Empty placeholder repo for a planned bridge OCR tool (e.g. reading hand records or scoresheets from images); contains only a license and .gitignore.",
+   "description_source": "curated",
+   "area": "bridge-tools",
+   "kind": "cli-tool",
+   "tech": "none yet",
+   "status": "dormant",
+   "status_note": "Empty stub, no code",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-01-31",
+    "days_since_last_commit": 312,
+    "commits_last_30_days": 0,
+    "commits_total": 3,
+    "loc": 0,
+    "top_languages": [],
+    "latest_release": null
+   },
+   "depends_on": [],
+   "next_steps": []
+  },
+  {
+   "name": "Bridge-Parsers",
+   "full_name": "bridge-craftwork/Bridge-Parsers",
+   "url": "https://github.com/bridge-craftwork/Bridge-Parsers",
+   "visibility": "public",
+   "description": "Rust library and CLI for bridge file formats: reads Bridgemate BWS databases (via mdbtools), PBN and BBO LIN, exports Excel hand records and game results, merges PBN hands with BWS scores, fetches ACBL Live masterpoints and resolves short links to BBO hand records. PBN reading/writing now comes from bridge-encodings (re-exported); this crate keeps BWS, XLSX and ACBL integration.",
+   "description_source": "curated",
+   "area": "bridge-tools",
+   "kind": "library",
+   "tech": "Rust (library + CLI)",
+   "status": "dormant",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-10-04",
+    "days_since_last_commit": 66,
+    "commits_last_30_days": 0,
+    "commits_total": 34,
+    "loc": 2391,
+    "top_languages": [
+     "Rust",
+     "Shell",
+     "TOML"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [
+    "bridge-craftwork/bridge-types",
+    "bridge-craftwork/bridge-encodings"
+   ],
+   "next_steps": [],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/Bridge-Parsers/blob/HEAD/README.md"
+    },
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/bridge-craftwork/Bridge-Parsers/blob/HEAD/CLAUDE.md"
+    }
+   ],
+   "used_by": [
+    "bridge-craftwork/Bridge-Event-Parser-Service",
+    "bridge-craftwork/EDGAR-Defense-Toolkit"
+   ]
+  },
+  {
+   "name": "bridge-solver",
+   "full_name": "bridge-craftwork/bridge-solver",
+   "url": "https://github.com/bridge-craftwork/bridge-solver",
+   "visibility": "public",
+   "description": "Fast double-dummy solver for bridge with par scoring, card-by-card play analysis and a claim checker. Ships a CLI that annotates PBN files/libraries in Bridge Composer tags, a Rust crate, a WASM build with a browser app (GitHub Pages / bridge-craftwork.com), a C FFI library and a Python package, all over one JSON API. It is the double-dummy engine for the whole ecosystem: solver service, table service claim checks, Bridge Viewer, Game Analysis and Classroom.",
+   "description_source": "curated",
+   "area": "bridge-tools",
+   "kind": "library",
+   "tech": "Rust + WASM, C FFI, Python (maturin); web front end",
+   "status": "active",
+   "status_note": "Released (v2.3.0); browser app and claim checker live",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-12-09",
+    "days_since_last_commit": 0,
+    "commits_last_30_days": 106,
+    "commits_total": 255,
+    "loc": 21697,
+    "top_languages": [
+     "Rust",
+     "JavaScript",
+     "Python"
+    ],
+    "latest_release": {
+     "tag": "v2.3.0",
+     "date": "2026-11-22"
+    }
+   },
+   "open_issues": {
+    "count": 4,
+    "newest": [
+     {
+      "number": 68,
+      "title": "par() never names 1♣: a 1♣-only deal gets par 0",
+      "url": "https://github.com/bridge-craftwork/bridge-solver/issues/68"
+     },
+     {
+      "number": 51,
+      "title": "Play analysis: charge a robot partner's declaring to the human who played it",
+      "url": "https://github.com/bridge-craftwork/bridge-solver/issues/51"
+     },
+     {
+      "number": 32,
+      "title": "Web app: single-deal solving, deal sets, and PBN in and out",
+      "url": "https://github.com/bridge-craftwork/bridge-solver/issues/32"
+     },
+     {
+      "number": 19,
+      "title": "Implement the AI-readability contract for the web app",
+      "url": "https://github.com/bridge-craftwork/bridge-solver/issues/19"
+     }
+    ]
+   },
+   "depends_on": [
+    "bridge-craftwork/bridge-types",
+    "bridge-craftwork/bridge-encodings"
+   ],
+   "recent_accomplishments": {
+    "issues_closed": [
+     {
+      "date": "2026-11-24",
+      "title": "Is there a memory problem?",
+      "url": "https://github.com/bridge-craftwork/bridge-solver/issues/63"
+     },
+     {
+      "date": "2026-11-17",
+      "title": "Windows: default thread count uses only one 64-thread processor group",
+      "url": "https://github.com/bridge-craftwork/bridge-solver/issues/49"
+     },
+     {
+      "date": "2026-11-17",
+      "title": "Thread-local pattern pool leaks when a solving thread exits",
+      "url": "https://github.com/bridge-craftwork/bridge-solver/issues/48"
+     },
+     {
+      "date": "2026-11-17",
+      "title": "Parallel batch solving waits on hard deals that start last: schedule hardest-first (DDS fanout)",
+      "url": "https://github.com/bridge-craftwork/bridge-solver/issues/47"
+     }
+    ],
+    "releases": [
+     {
+      "tag": "v2.3.0",
+      "date": "2026-11-22"
+     },
+     {
+      "tag": "v2.2.0",
+      "date": "2026-11-18"
+     }
+    ],
+    "commits": [
+     {
+      "date": "2026-12-10",
+      "subject": "Offer the BC Solver shortcut as a one-tap iCloud install"
+     },
+     {
+      "date": "2026-12-10",
+      "subject": "Add a page on opening hands from BBO, including the BBO app on iOS"
+     },
+     {
+      "date": "2026-12-09",
+      "subject": "Open a board with no contract on the double-dummy par contract"
+     },
+     {
+      "date": "2026-12-09",
+      "subject": "Open a LIN board with no contract instead of refusing it"
+     },
+     {
+      "date": "2026-11-25",
+      "subject": "Move PBN annotation into a library module, with progress and cancelling"
+     },
+     {
+      "date": "2026-11-23",
+      "subject": "Pin the merged bridge-types and bridge-encodings"
+     },
+     {
+      "date": "2026-11-23",
+      "subject": "Check both [DoubleDummyPlay] styles in the play-analysis test"
+     },
+     {
+      "date": "2026-11-23",
+      "subject": "--play-explicit, and leave contract parsing to bridge-types"
+     }
+    ]
+   },
+   "next_steps": [
+    "Performance plan phases 3-7 (defer the DD table off the critical path first)",
+    "Gallery as a scene grid with URL params and an accept-precomputed-analysis path",
+    "Repin stale sibling repos onto the fixed bridge-types",
+    "Fold EDGAR-Defense-Toolkit's second solver implementation onto this engine",
+    "Parse PBN [Auction] and [Play] so PBN play records get play analysis"
+   ],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/bridge-solver/blob/HEAD/README.md"
+    },
+    {
+     "path": "docs/ROADMAP.md",
+     "url": "https://github.com/bridge-craftwork/bridge-solver/blob/HEAD/docs/ROADMAP.md"
+    },
+    {
+     "path": "docs/cli-guide.md",
+     "url": "https://github.com/bridge-craftwork/bridge-solver/blob/HEAD/docs/cli-guide.md"
+    },
+    {
+     "path": "docs/claim-checker.md",
+     "url": "https://github.com/bridge-craftwork/bridge-solver/blob/HEAD/docs/claim-checker.md"
+    },
+    {
+     "path": "docs/performance-baseline.md",
+     "url": "https://github.com/bridge-craftwork/bridge-solver/blob/HEAD/docs/performance-baseline.md"
+    }
+   ],
+   "used_by": [
+    "bridge-craftwork/Bridge-Classroom",
+    "bridge-craftwork/bridge-classroom-fetch",
+    "bridge-craftwork/bridge-craftwork-site",
+    "bridge-craftwork/Bridge-Game-Analysis",
+    "bridge-craftwork/bridge-solver-service",
+    "bridge-craftwork/bridge-table-service",
+    "bridge-craftwork/bridge-viewer",
+    "bridge-craftwork/Dealer3",
+    "bridge-craftwork/EDGAR-Defense-Toolkit"
+   ]
+  },
+  {
+   "name": "bridge-types",
+   "full_name": "bridge-craftwork/bridge-types",
+   "url": "https://github.com/bridge-craftwork/bridge-types",
+   "visibility": "public",
+   "description": "Zero-dependency Rust crate of core contract-bridge types: cards, hands (HCP, losers, shape), deals, vulnerability, calls and auctions with legality, contracts and duplicate scoring, tricks and play sequences, and double-dummy play costs, with PBN parsing of the primitives and optional serde. It is the foundation crate under bridge-encodings, bridge-solver, Bridge-Parsers, bridge-rulebot, bridge-wrangler and the Rust services.",
+   "description_source": "curated",
+   "area": "bridge-tools",
+   "kind": "library",
+   "tech": "Rust",
+   "status": "recent",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-11-23",
+    "days_since_last_commit": 17,
+    "commits_last_30_days": 5,
+    "commits_total": 44,
+    "loc": 3127,
+    "top_languages": [
+     "Rust",
+     "TOML"
+    ],
+    "latest_release": null
+   },
+   "open_issues": {
+    "count": 0,
+    "newest": []
+   },
+   "depends_on": [],
+   "recent_accomplishments": {
+    "commits": [
+     {
+      "date": "2026-11-23",
+      "subject": "Read PBN contracts with the double on the strain: 5SX, 6CXX"
+     },
+     {
+      "date": "2026-11-23",
+      "subject": "Iterate a trick's cards rather than indexing them"
+     },
+     {
+      "date": "2026-11-23",
+      "subject": "Add DoubleDummyPlay: card-by-card double-dummy costs of a play"
+     }
+    ]
+   },
+   "next_steps": [],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/bridge-types/blob/HEAD/README.md"
+    },
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/bridge-craftwork/bridge-types/blob/HEAD/CLAUDE.md"
+    },
+    {
+     "path": "docs/pbn_v21.txt",
+     "url": "https://github.com/bridge-craftwork/bridge-types/blob/HEAD/docs/pbn_v21.txt"
+    }
+   ],
+   "used_by": [
+    "bridge-craftwork/bidbase",
+    "bridge-craftwork/bridge-encodings",
+    "bridge-craftwork/Bridge-Event-Parser-Service",
+    "bridge-craftwork/Bridge-Parsers",
+    "bridge-craftwork/bridge-rulebot",
+    "bridge-craftwork/bridge-solver",
+    "bridge-craftwork/bridge-solver-service",
+    "bridge-craftwork/bridge-table-service",
+    "bridge-craftwork/bridge-wrangler",
+    "bridge-craftwork/Dealer3",
+    "bridge-craftwork/EDGAR-Defense-Toolkit",
+    "bridge-craftwork/pbn-to-pdf",
+    "bridge-craftwork/rusty-bidding-bot",
+    "bridge-craftwork/rusty-seat-service"
+   ]
+  },
+  {
+   "name": "bridge-wrangler",
+   "full_name": "bridge-craftwork/bridge-wrangler",
+   "url": "https://github.com/bridge-craftwork/bridge-wrangler",
+   "visibility": "public",
+   "description": "Rust CLI for operating on PBN files: rotate deals to a dealer/declarer pattern (rotating every seat-bearing tag including double-dummy tables), convert to PDF via pbn-to-pdf, convert to LIN via bridge-encodings, block-replicate boards for multi-table play, filter boards by regex and set Event tags. The workhorse behind lesson packaging and the lesson collections' builds.",
+   "description_source": "curated",
+   "area": "bridge-tools",
+   "kind": "cli-tool",
+   "tech": "Rust",
+   "status": "recent",
+   "status_note": "Released (v0.11.x)",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-11-19",
+    "days_since_last_commit": 20,
+    "commits_last_30_days": 0,
+    "commits_total": 53,
+    "loc": 1775,
+    "top_languages": [
+     "Rust",
+     "Shell",
+     "TOML"
+    ],
+    "latest_release": {
+     "tag": "v0.11.5",
+     "date": "2026-11-19"
+    }
+   },
+   "open_issues": {
+    "count": 3,
+    "newest": [
+     {
+      "number": 10,
+      "title": "Catch up with pbn-to-pdf 1.0: repair the build, then pass its new switches through",
+      "url": "https://github.com/bridge-craftwork/bridge-wrangler/issues/10"
+     },
+     {
+      "number": 8,
+      "title": "How the wasm tools should reach each other: link late, hand off rarely",
+      "url": "https://github.com/bridge-craftwork/bridge-wrangler/issues/8"
+     },
+     {
+      "number": 7,
+      "title": "Add a scripting command, and a wasm playground for it",
+      "url": "https://github.com/bridge-craftwork/bridge-wrangler/issues/7"
+     }
+    ]
+   },
+   "depends_on": [
+    "bridge-craftwork/bridge-types",
+    "bridge-craftwork/bridge-encodings",
+    "bridge-craftwork/pbn-to-pdf"
+   ],
+   "recent_accomplishments": {
+    "releases": [
+     {
+      "tag": "v0.11.5",
+      "date": "2026-11-19"
+     }
+    ]
+   },
+   "next_steps": [],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/bridge-wrangler/blob/HEAD/README.md"
+    }
+   ],
+   "used_by": [
+    "bridge-craftwork/ABS-Lessons",
+    "bridge-craftwork/Baker-Bridge",
+    "bridge-craftwork/bridge-lesson-packaging",
+    "bridge-craftwork/Bridge-Lessons-by-Eddie-Kantar",
+    "bridge-craftwork/Bridge-Lessons-by-Grant-Robinson"
+   ]
+  },
+  {
+   "name": "bridgemate-companion",
+   "full_name": "bridge-craftwork/bridgemate-companion",
+   "url": "https://github.com/bridge-craftwork/bridgemate-companion",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "bridge-tools",
+   "kind": "app",
+   "tech": ".NET 8 (C#) on Windows ARM64",
+   "status": "dormant",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-10-05",
+    "days_since_last_commit": 65,
+    "commits_last_30_days": 0,
+    "commits_total": 1,
+    "loc": 45,
+    "top_languages": [
+     "Python"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [],
+   "next_steps": []
+  },
+  {
+   "name": "card-pdf-service",
+   "full_name": "bridge-craftwork/card-pdf-service",
+   "url": "https://github.com/bridge-craftwork/card-pdf-service",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "bridge-tools",
+   "kind": "service",
+   "tech": "Node.js + Docker",
+   "status": "active",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-11-30",
+    "days_since_last_commit": 9,
+    "commits_last_30_days": 30,
+    "commits_total": 35,
+    "loc": 364,
+    "top_languages": [
+     "JavaScript",
+     "Dockerfile"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [
+    "bridge-craftwork/convention-card",
+    "bridge-craftwork/bridge-craftwork-platform"
+   ],
+   "recent_accomplishments": {
+    "commit_count": 15
+   },
+   "next_steps": [],
+   "used_by": [
+    "bridge-craftwork/bridge-craftwork-platform"
+   ]
+  },
+  {
+   "name": "dealer-legacy-shuffle",
+   "full_name": "bridge-craftwork/dealer-legacy-shuffle",
+   "url": "https://github.com/bridge-craftwork/dealer-legacy-shuffle",
+   "visibility": "public",
+   "description": "Small Rust library and CLI that reproduces, from a seed, the exact deal sequence of the classic C dealer.exe build (its vintage random() seeding and biased Knuth shuffle), verified against stored test vectors. It preserves seed-compatibility that Dealer3 is dropping, carries the generator's original 1983 UC Regents licensing correctly, and documents the code's lineage in PROVENANCE.md. Deliberately frozen once it matches dealer.exe.",
+   "description_source": "curated",
+   "area": "bridge-tools",
+   "kind": "library",
+   "tech": "Rust",
+   "status": "dormant",
+   "status_note": "Not actively developed by design: done once it matches dealer.exe",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-10-04",
+    "days_since_last_commit": 66,
+    "commits_last_30_days": 0,
+    "commits_total": 6,
+    "loc": 2330,
+    "top_languages": [
+     "Rust",
+     "Python",
+     "C"
+    ],
+    "latest_release": {
+     "tag": "v0.1.0",
+     "date": "2026-08-30"
+    }
+   },
+   "depends_on": [],
+   "next_steps": [
+    "Phase 6 dealer3 changes: remove GnuRandom and the compat shuffle path from dealer3",
+    "Move dealer3 from the Unlicense to MIT OR Apache-2.0 and sweep stale credits/claims",
+    "dealer3 major version bump noting -s no longer reproduces dealer.exe; cross-link PROVENANCE"
+   ],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/dealer-legacy-shuffle/blob/HEAD/README.md"
+    },
+    {
+     "path": "PLAN.md",
+     "url": "https://github.com/bridge-craftwork/dealer-legacy-shuffle/blob/HEAD/PLAN.md"
+    },
+    {
+     "path": "PROVENANCE.md",
+     "url": "https://github.com/bridge-craftwork/dealer-legacy-shuffle/blob/HEAD/PROVENANCE.md"
+    }
+   ]
+  },
+  {
+   "name": "Dealer3",
+   "full_name": "bridge-craftwork/Dealer3",
+   "url": "https://github.com/bridge-craftwork/Dealer3",
+   "visibility": "public",
+   "description": "dealer3: a Rust reimplementation of the classic dealer.exe bridge hand generator that runs dealer.exe constraint scripts unchanged, accepts its command line plus DealerV2_4 enhancements, and adds levelling of scenario hand types, double-dummy evaluation and multithreading. Ships a CLI, a WebAssembly build and a browser app at bridge-craftwork.com/dealer3/ (Cloudflare). Workspace crates cover core generation, PBN I/O, a pest parser, the evaluator, levelling and DDS; it builds on the shared bridge-types, bridge-encodings, bridge-solver and rpdd-reader crates.",
+   "description_source": "curated",
+   "area": "bridge-tools",
+   "kind": "cli-tool",
+   "tech": "Rust + WebAssembly, Cloudflare Pages",
+   "status": "active",
+   "status_note": "v1.2.0 (Dec 2026); deliberately not seed-compatible with dealer.exe",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-12-09",
+    "days_since_last_commit": 0,
+    "commits_last_30_days": 16,
+    "commits_total": 388,
+    "loc": 38599,
+    "top_languages": [
+     "Rust",
+     "JavaScript",
+     "Python"
+    ],
+    "latest_release": {
+     "tag": "v1.2.0",
+     "date": "2026-12-09"
+    }
+   },
+   "open_issues": {
+    "count": 10,
+    "newest": [
+     {
+      "number": 141,
+      "title": "--input-deals: optional rotations (try each deal in all 4 rotations, keep the first match)",
+      "url": "https://github.com/bridge-craftwork/Dealer3/issues/141"
+     },
+     {
+      "number": 128,
+      "title": "Contract and auction filters in the script language",
+      "url": "https://github.com/bridge-craftwork/Dealer3/issues/128"
+     },
+     {
+      "number": 113,
+      "title": "Meet the cross-tool AI-readability contract: window surface, diagnostic shape, real 404s",
+      "url": "https://github.com/bridge-craftwork/Dealer3/issues/113"
+     },
+     {
+      "number": 111,
+      "title": "Record what a script is — match rate, double-dummy use — as characteristics, not footnotes of one run",
+      "url": "https://github.com/bridge-craftwork/Dealer3/issues/111"
+     },
+     {
+      "number": 107,
+      "title": "Let an AI run a script and read the results back — in the user's own browser",
+      "url": "https://github.com/bridge-craftwork/Dealer3/issues/107"
+     }
+    ]
+   },
+   "depends_on": [
+    "bridge-craftwork/bridge-types",
+    "bridge-craftwork/bridge-solver",
+    "bridge-craftwork/bridge-encodings",
+    "bridge-craftwork/rpdd-reader"
+   ],
+   "recent_accomplishments": {
+    "issues_closed": [
+     {
+      "date": "2026-12-09",
+      "title": "Nothing checks that the deployed page actually uses the thread pool",
+      "url": "https://github.com/bridge-craftwork/Dealer3/issues/90"
+     },
+     {
+      "date": "2026-12-09",
+      "title": "Export a script, its settings and its last runtime as JSON — and export them all",
+      "url": "https://github.com/bridge-craftwork/Dealer3/issues/100"
+     },
+     {
+      "date": "2026-12-09",
+      "title": "Nothing checks what we claim the reference programs' switches are",
+      "url": "https://github.com/bridge-craftwork/Dealer3/issues/62"
+     },
+     {
+      "date": "2026-12-09",
+      "title": "Library input: offer each deal in all four rotations (--rotate)",
+      "url": "https://github.com/bridge-craftwork/Dealer3/issues/143"
+     },
+     {
+      "date": "2026-12-09",
+      "title": "imps(): one IMP too many at each band's top (table read as lower bounds); use the WBF scale",
+      "url": "https://github.com/bridge-craftwork/Dealer3/issues/142"
+     }
+    ],
+    "releases": [
+     {
+      "tag": "v1.2.0",
+      "date": "2026-12-09"
+     }
+    ],
+    "commits": [
+     {
+      "date": "2026-12-09",
+      "subject": "Release 1.2.0 (#146)"
+     },
+     {
+      "date": "2026-12-09",
+      "subject": "Retry the deployed-page check once before failing"
+     },
+     {
+      "date": "2026-11-02",
+      "subject": "Check after each deploy that the page uses the thread pool"
+     },
+     {
+      "date": "2026-12-09",
+      "subject": "-u is in DealerV2_4: accepted and ignored, as in dealer.exe"
+     },
+     {
+      "date": "2026-11-02",
+      "subject": "Hold the switch table's claims to the other programs' option strings"
+     },
+     {
+      "date": "2026-12-09",
+      "subject": "Changelog: export and import scripts"
+     },
+     {
+      "date": "2026-11-02",
+      "subject": "Export scripts as JSON and import them back"
+     },
+     {
+      "date": "2026-12-09",
+      "subject": "--rotate: offer each supplied deal in all four rotations (#143)"
+     }
+    ]
+   },
+   "next_steps": [
+    "Remaining roadmap items are all rated 'unlikely': --bbo-strict warnings (#13), bktfreq, export(side), ltc() losing-trick count"
+   ],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/Dealer3/blob/HEAD/README.md"
+    },
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/bridge-craftwork/Dealer3/blob/HEAD/CLAUDE.md"
+    },
+    {
+     "path": "docs/implementation_roadmap.md",
+     "url": "https://github.com/bridge-craftwork/Dealer3/blob/HEAD/docs/implementation_roadmap.md"
+    },
+    {
+     "path": "docs/leveling-guide.md",
+     "url": "https://github.com/bridge-craftwork/Dealer3/blob/HEAD/docs/leveling-guide.md"
+    },
+    {
+     "path": "docs/CHANGELOG.md",
+     "url": "https://github.com/bridge-craftwork/Dealer3/blob/HEAD/docs/CHANGELOG.md"
+    }
+   ],
+   "used_by": [
+    "bridge-craftwork/Baker-Bridge",
+    "bridge-craftwork/bridge-common-conventions",
+    "bridge-craftwork/bridge-craftwork-site",
+    "bridge-craftwork/Bridge-Dealer-Service"
+   ]
+  },
+  {
+   "name": "EDGAR-Defense-Toolkit",
+   "full_name": "bridge-craftwork/EDGAR-Defense-Toolkit",
+   "url": "https://github.com/bridge-craftwork/EDGAR-Defense-Toolkit",
+   "visibility": "public",
+   "description": "EDGAR (Error Detection for Game Analysis and Review): Rust tools for players accused of online cheating, who get evidence as thousands of BBO hand-record links. It bulk-fetches cardplay from BBO, uses double-dummy analysis to compute each card's cost, runs statistical and opening-lead hotspot reports, and anonymizes data (CSV, PDF, DOCX) for sharing. Includes a CLI (bbo-csv), debugging and report binaries, and a macOS front end.",
+   "description_source": "curated",
+   "area": "bridge-tools",
+   "kind": "cli-tool",
+   "tech": "Rust (+ macOS app, Python scripts)",
+   "status": "dormant",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-09-02",
+    "days_since_last_commit": 98,
+    "commits_last_30_days": 0,
+    "commits_total": 31,
+    "loc": 13310,
+    "top_languages": [
+     "Rust",
+     "Python",
+     "Shell"
+    ],
+    "latest_release": {
+     "tag": "v0.2.0",
+     "date": "2026-04-10"
+    }
+   },
+   "depends_on": [
+    "bridge-craftwork/Bridge-Parsers",
+    "bridge-craftwork/bridge-types",
+    "bridge-craftwork/bridge-solver"
+   ],
+   "next_steps": [],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/EDGAR-Defense-Toolkit/blob/HEAD/README.md"
+    },
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/bridge-craftwork/EDGAR-Defense-Toolkit/blob/HEAD/CLAUDE.md"
+    }
+   ]
+  },
+  {
+   "name": "pbn-to-pdf",
+   "full_name": "bridge-craftwork/pbn-to-pdf",
+   "url": "https://github.com/bridge-craftwork/pbn-to-pdf",
+   "visibility": "public",
+   "description": "Rust CLI, library and WebAssembly web app that converts PBN bridge files into Bridge Composer-style PDFs: hand diagrams with compass, bidding tables, commentary, play records, 1/2/4 boards per page, and layouts such as analysis, bidding sheets and declarer's plans. Every PDF embeds its source PBN and a click map (Contract 5 'pbn' profile) so lesson-stage can tap a board and play it. bridge-viewer links the crate natively; the browser version runs entirely client-side on Cloudflare Pages.",
+   "description_source": "curated",
+   "area": "bridge-tools",
+   "kind": "cli-tool",
+   "tech": "Rust (printpdf, lopdf, nom) + WASM web front-end",
+   "status": "recent",
+   "status_note": "v1.0.0; web version deployed on Cloudflare Pages.",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-11-23",
+    "days_since_last_commit": 16,
+    "commits_last_30_days": 8,
+    "commits_total": 233,
+    "loc": 20853,
+    "top_languages": [
+     "Rust",
+     "JavaScript",
+     "Python"
+    ],
+    "latest_release": {
+     "tag": "v1.0.0",
+     "date": "2026-09-14"
+    }
+   },
+   "open_issues": {
+    "count": 0,
+    "newest": []
+   },
+   "depends_on": [
+    "bridge-craftwork/bridge-types",
+    "bridge-craftwork/bridge-encodings"
+   ],
+   "recent_accomplishments": {
+    "commits": [
+     {
+      "date": "2026-11-23",
+      "subject": "cargo fmt"
+     },
+     {
+      "date": "2026-11-23",
+      "subject": "Play records by seat, and the source beside the PDF on the web page"
+     },
+     {
+      "date": "2026-11-23",
+      "subject": "Keep the leader's letter clear of two-digit trick numbers"
+     },
+     {
+      "date": "2026-11-23",
+      "subject": "Add an option to draw every board's play record"
+     },
+     {
+      "date": "2026-11-18",
+      "subject": "Deploy with the organization's Cloudflare token"
+     }
+    ]
+   },
+   "next_steps": [
+    "Add Dealer Summary, Winners and Losers, and two-column layouts",
+    "Pre-rotate bidding sheets so the practising player is always South",
+    "GitHub Actions binaries for Windows and Linux, plus an auto-update mechanism",
+    "Optional double-dummy panel",
+    "Only drop '(Practice Page)' from headers when the title is long"
+   ],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/pbn-to-pdf/blob/HEAD/README.md"
+    },
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/bridge-craftwork/pbn-to-pdf/blob/HEAD/CLAUDE.md"
+    },
+    {
+     "path": "DESIGN.md",
+     "url": "https://github.com/bridge-craftwork/pbn-to-pdf/blob/HEAD/DESIGN.md"
+    },
+    {
+     "path": "ROADMAP.md",
+     "url": "https://github.com/bridge-craftwork/pbn-to-pdf/blob/HEAD/ROADMAP.md"
+    },
+    {
+     "path": "docs/AnalysisFormatting.md",
+     "url": "https://github.com/bridge-craftwork/pbn-to-pdf/blob/HEAD/docs/AnalysisFormatting.md"
+    }
+   ],
+   "used_by": [
+    "bridge-craftwork/Baker-Bridge",
+    "bridge-craftwork/bridge-craftwork-site",
+    "bridge-craftwork/Bridge-Lessons-by-Andrew-Rowberg",
+    "bridge-craftwork/bridge-viewer",
+    "bridge-craftwork/bridge-wrangler"
+   ]
+  },
+  {
+   "name": "pdf-handouts",
+   "full_name": "bridge-craftwork/pdf-handouts",
+   "url": "https://github.com/bridge-craftwork/pdf-handouts",
+   "visibility": "public",
+   "description": "Rust CLI, library and in-browser WebAssembly tool for merging PDFs and screenshots into a handout and adding custom headers and footers. The web version runs entirely client-side under a strict Content Security Policy so student data never leaves the browser, and is hosted on Cloudflare Pages under bridge-craftwork.com. lesson-studio plans to use it for page chrome in its lesson print pipeline.",
+   "description_source": "curated",
+   "area": "bridge-tools",
+   "kind": "cli-tool",
+   "tech": "Rust (+ WASM, dependency-free JS front-end)",
+   "status": "recent",
+   "status_note": "v1.0.0; web version live on bridge-craftwork.com (moved from GitHub Pages to Cloudflare).",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-11-19",
+    "days_since_last_commit": 21,
+    "commits_last_30_days": 2,
+    "commits_total": 46,
+    "loc": 8436,
+    "top_languages": [
+     "Rust",
+     "CSS",
+     "JavaScript"
+    ],
+    "latest_release": {
+     "tag": "v1.0.0",
+     "date": "2026-07-27"
+    }
+   },
+   "depends_on": [],
+   "next_steps": [],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/pdf-handouts/blob/HEAD/README.md"
+    },
+    {
+     "path": "LIBRARY.md",
+     "url": "https://github.com/bridge-craftwork/pdf-handouts/blob/HEAD/LIBRARY.md"
+    },
+    {
+     "path": "STATUS.md",
+     "url": "https://github.com/bridge-craftwork/pdf-handouts/blob/HEAD/STATUS.md"
+    },
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/bridge-craftwork/pdf-handouts/blob/HEAD/CLAUDE.md"
+    }
+   ],
+   "used_by": [
+    "bridge-craftwork/ABS-Lessons",
+    "bridge-craftwork/bridge-craftwork-site",
+    "bridge-craftwork/bridge-lesson-packaging",
+    "bridge-craftwork/Bridge-Lessons-by-Grant-Robinson",
+    "harmonic-systems-home/bridge-tools"
+   ]
+  },
+  {
+   "name": "rpdd-library",
+   "full_name": "bridge-craftwork/rpdd-library",
+   "url": "https://github.com/bridge-craftwork/rpdd-library",
+   "visibility": "public",
+   "description": "Mirror of Richard Pavlicek's double-dummy tables for 10,485,760 solved bridge deals, split into CDN-served chunks with a versioned manifest so a program or browser can fetch just the piece it needs. The deals themselves are not stored, since they are a pure function of their index computed by rpdd-reader. Republished with Pavlicek's permission on his noncommercial, credited terms.",
+   "description_source": "curated",
+   "area": "bridge-tools",
+   "kind": "data",
+   "tech": "Binary data chunks + JSON manifest, Cloudflare CDN",
+   "status": "recent",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-11-19",
+    "days_since_last_commit": 21,
+    "commits_last_30_days": 2,
+    "commits_total": 14,
+    "loc": 97,
+    "top_languages": [
+     "Python"
+    ],
+    "latest_release": null
+   },
+   "open_issues": {
+    "count": 0,
+    "newest": []
+   },
+   "depends_on": [],
+   "next_steps": [],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/rpdd-library/blob/HEAD/README.md"
+    },
+    {
+     "path": "docs/design.md",
+     "url": "https://github.com/bridge-craftwork/rpdd-library/blob/HEAD/docs/design.md"
+    },
+    {
+     "path": "docs/rpdd.txt",
+     "url": "https://github.com/bridge-craftwork/rpdd-library/blob/HEAD/docs/rpdd.txt"
+    }
+   ],
+   "used_by": [
+    "bridge-craftwork/rpdd-reader"
+   ]
+  },
+  {
+   "name": "rpdd-reader",
+   "full_name": "bridge-craftwork/rpdd-reader",
+   "url": "https://github.com/bridge-craftwork/rpdd-reader",
+   "visibility": "public",
+   "description": "Rust crate and CLI that reads Richard Pavlicek's library of 10,485,760 solved bridge deals: regenerates any deal from its index (a clean reimplementation of his xxdd.exe unranking) and returns its double-dummy table, from his single 241 MB file or from the browser-sized chunks in rpdd-library. Gives other tools a large corpus of deals with known double-dummy results; release binaries for macOS, Linux and Windows.",
+   "description_source": "curated",
+   "area": "bridge-tools",
+   "kind": "library",
+   "tech": "Rust",
+   "status": "dormant",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-09-21",
+    "days_since_last_commit": 79,
+    "commits_last_30_days": 0,
+    "commits_total": 14,
+    "loc": 2146,
+    "top_languages": [
+     "Rust",
+     "Python",
+     "Assembly"
+    ],
+    "latest_release": {
+     "tag": "v0.1.0",
+     "date": "2026-09-08"
+    }
+   },
+   "open_issues": {
+    "count": 0,
+    "newest": []
+   },
+   "depends_on": [
+    "bridge-craftwork/bridge-encodings",
+    "bridge-craftwork/rpdd-library"
+   ],
+   "next_steps": [],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/rpdd-reader/blob/HEAD/README.md"
+    },
+    {
+     "path": "docs/design.md",
+     "url": "https://github.com/bridge-craftwork/rpdd-reader/blob/HEAD/docs/design.md"
+    },
+    {
+     "path": "docs/reference-implementation.py",
+     "url": "https://github.com/bridge-craftwork/rpdd-reader/blob/HEAD/docs/reference-implementation.py"
+    }
+   ],
+   "used_by": [
+    "bridge-craftwork/Dealer3"
+   ]
+  },
+  {
+   "name": "bridge-craftwork-site",
+   "full_name": "bridge-craftwork/bridge-craftwork-site",
+   "url": "https://github.com/bridge-craftwork/bridge-craftwork-site",
+   "visibility": "public",
+   "description": "The bridge-craftwork.com launcher and documentation site: a Cloudflare Worker with static assets that serves tool tiles (Try in browser / Download CLI / Docs / Source) and routes each tool's path (/pbn-to-pdf/, /dealer3/, /pdf-handouts/, /bridge-solver/, /rusty-bidding-bot/, /card/, /bidbase/) to that tool's own Cloudflare Pages project. It resolves latest-release downloads at request time and hosts product and privacy pages for the browser extensions.",
+   "description_source": "curated",
+   "area": "bridge-web",
+   "kind": "website",
+   "tech": "Cloudflare Worker (JavaScript) + static HTML/CSS",
+   "status": "active",
+   "status_note": "Live; PLAN phases 3-4 done (2026-09-01), documentation phases still open.",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-11-28",
+    "days_since_last_commit": 11,
+    "commits_last_30_days": 36,
+    "commits_total": 86,
+    "loc": 311,
+    "top_languages": [
+     "JavaScript",
+     "CSS"
+    ],
+    "latest_release": null
+   },
+   "open_issues": {
+    "count": 3,
+    "newest": [
+     {
+      "number": 4,
+      "title": "Write a succession plan for the org's accounts and infrastructure",
+      "url": "https://github.com/bridge-craftwork/bridge-craftwork-site/issues/4"
+     },
+     {
+      "number": 3,
+      "title": "A cross-tool AI-readability contract (companion to #2)",
+      "url": "https://github.com/bridge-craftwork/bridge-craftwork-site/issues/3"
+     },
+     {
+      "number": 2,
+      "title": "Make dealer3 AI-friendly, and design the dealer3 → BBA → wrangler chain",
+      "url": "https://github.com/bridge-craftwork/bridge-craftwork-site/issues/2"
+     }
+    ]
+   },
+   "depends_on": [
+    "bridge-craftwork/pbn-to-pdf",
+    "bridge-craftwork/Dealer3",
+    "bridge-craftwork/pdf-handouts",
+    "bridge-craftwork/bridge-solver",
+    "bridge-craftwork/rusty-bidding-bot",
+    "bridge-craftwork/convention-card",
+    "bridge-craftwork/bidbase"
+   ],
+   "recent_accomplishments": {
+    "commits": [
+     {
+      "date": "2026-11-28",
+      "subject": "BBO CC page: the formats the card editor exports; editor docs caught up"
+     },
+     {
+      "date": "2026-11-28",
+      "subject": "BBO CC page: lead with the tidy list"
+     },
+     {
+      "date": "2026-11-28",
+      "subject": "BBO CC page: lead with import and export"
+     },
+     {
+      "date": "2026-11-28",
+      "subject": "BBO CC page: the store screenshots, in a gallery"
+     },
+     {
+      "date": "2026-11-28",
+      "subject": "BBO CC page: what 1.0.0 does; DD privacy: the event note as the extension keeps it"
+     },
+     {
+      "date": "2026-11-28",
+      "subject": "Support by email, bridge.craftwork@gmail.com, on every tool and privacy page"
+     },
+     {
+      "date": "2026-11-28",
+      "subject": "BBO CC: install button for Chrome, now live"
+     },
+     {
+      "date": "2026-11-28",
+      "subject": "BBO CC: install button for Edge, now live"
+     }
+    ]
+   },
+   "next_steps": [
+    "Phase 5: per-tool documentation at /docs/<tool>/ plus machine-readable docs (llms.txt, issue #3)",
+    "Phase 6: repoint Bridge-Classroom's hub tile and CLAUDE.md to the bridge-craftwork.com tool paths, and cross-link the two sites",
+    "Phase 2: mount the remaining tools on paths instead of subdomains"
+   ],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/bridge-craftwork-site/blob/HEAD/README.md"
+    },
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/bridge-craftwork/bridge-craftwork-site/blob/HEAD/CLAUDE.md"
+    },
+    {
+     "path": "PLAN.md",
+     "url": "https://github.com/bridge-craftwork/bridge-craftwork-site/blob/HEAD/PLAN.md"
+    }
+   ],
+   "used_by": [
+    "bridge-craftwork/Better-BBO-Convention-Card"
+   ]
+  },
+  {
+   "name": "Livermore-Bridge-Club",
+   "full_name": "harmonic-systems-home/Livermore-Bridge-Club",
+   "url": "https://github.com/harmonic-systems-home/Livermore-Bridge-Club",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "bridge-web",
+   "kind": "website",
+   "tech": "WordPress.com block markup, managed via WordPress.com MCP",
+   "status": "active",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-12-07",
+    "days_since_last_commit": 2,
+    "commits_last_30_days": 10,
+    "commits_total": 10,
+    "loc": 0,
+    "top_languages": [],
+    "latest_release": null
+   },
+   "depends_on": [],
+   "recent_accomplishments": {
+    "commit_count": 10
+   },
+   "next_steps": []
+  },
+  {
+   "name": "claude-bridge-plugins",
+   "full_name": "bridge-craftwork/claude-bridge-plugins",
+   "url": "https://github.com/bridge-craftwork/claude-bridge-plugins",
+   "visibility": "public",
+   "description": "Claude Code plugin marketplace for bridge-craftwork. Its one plugin, lesson-authoring, is a skill (versioned markdown plus Python scripts such as a lesson linter and a difficulty estimator) for generating and reviewing student-facing bridge lessons from PBN deal files, aimed at beginner classes. Maintainers correct the skill by committing to it, and installed machines pick the change up via auto-update.",
+   "description_source": "curated",
+   "area": "dev-tools",
+   "kind": "config",
+   "tech": "Claude Code plugin (Markdown + Python)",
+   "status": "dormant",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-07-09",
+    "days_since_last_commit": 153,
+    "commits_last_30_days": 0,
+    "commits_total": 5,
+    "loc": 382,
+    "top_languages": [
+     "Python"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [],
+   "next_steps": [
+    "SKILL.md assumes Standard American as the default system; adjust if classes teach something else",
+    "Optionally add docs/deal-repo-settings.json as .claude/settings.json in each deal repo so new clones are offered the marketplace"
+   ],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/bridge-craftwork/claude-bridge-plugins/blob/HEAD/README.md"
+    },
+    {
+     "path": "plugins/lesson-authoring/skills/lesson-authoring/SKILL.md",
+     "url": "https://github.com/bridge-craftwork/claude-bridge-plugins/blob/HEAD/plugins/lesson-authoring/skills/lesson-authoring/SKILL.md"
+    }
+   ]
+  },
+  {
+   "name": "Vibe-Dashboard",
+   "full_name": "harmonic-systems-home/Vibe-Dashboard",
+   "url": "https://github.com/harmonic-systems-home/Vibe-Dashboard",
+   "visibility": "public",
+   "description": "Static GitHub Pages dashboard of Rick's development activity across all repos in the personal account and the bridge-craftwork and harmonic-systems-home orgs: commits, lines of code (tokei), language mix, codebase growth, releases, open issues, App Store/browser-store status of apps, and Claude Code usage stats. A GitHub Actions workflow clones every repo and regenerates the JSON data daily and on push; a nightly launchd job pushes Claude stats. Also produces the portfolio summary consumed by planning assistants.",
+   "description_source": "curated",
+   "area": "dev-tools",
+   "kind": "web-app",
+   "tech": "Python data scripts + single-page HTML/JS, GitHub Actions, launchd",
+   "status": "active",
+   "status_note": "Live at harmonic-systems-home.github.io/Vibe-Dashboard, updated daily.",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-12-10",
+    "days_since_last_commit": 0,
+    "commits_last_30_days": 37,
+    "commits_total": 320,
+    "loc": 2642,
+    "top_languages": [
+     "Python",
+     "Shell"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [],
+   "recent_accomplishments": {
+    "commits": [
+     {
+      "date": "2026-11-28",
+      "subject": "Header: show the update time under the title at every width; Chrome: unpublished items read as not yet live"
+     },
+     {
+      "date": "2026-11-28",
+      "subject": "Nightly stats job: start from origin/main each run; its push refreshes the dashboard"
+     },
+     {
+      "date": "2026-11-23",
+      "subject": "Claude stats: include an estimate for the pruned-log gap in Total Tokens"
+     },
+     {
+      "date": "2026-11-23",
+      "subject": "Claude stats: count tokens from session files; label the most-used recent model"
+     },
+     {
+      "date": "2026-11-23",
+      "subject": "Apps tab: Safari iOS/macOS as columns of the extension's browser grid"
+     },
+     {
+      "date": "2026-11-23",
+      "subject": "Apps tab: 1.0 and 1.0.0 are the same version"
+     },
+     {
+      "date": "2026-11-23",
+      "subject": "Apps tab: per-platform grid for Apple apps; serialize dashboard runs"
+     },
+     {
+      "date": "2026-11-23",
+      "subject": "Apps tab: a Rejected tile when any app is rejected; fix live URL"
+     }
+    ]
+   },
+   "next_steps": [],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/harmonic-systems-home/Vibe-Dashboard/blob/HEAD/README.md"
+    },
+    {
+     "path": "CLAUDE.md",
+     "url": "https://github.com/harmonic-systems-home/Vibe-Dashboard/blob/HEAD/CLAUDE.md"
+    },
+    {
+     "path": "APP_MANIFEST.md",
+     "url": "https://github.com/harmonic-systems-home/Vibe-Dashboard/blob/HEAD/APP_MANIFEST.md"
+    }
+   ]
+  },
+  {
+   "name": "family-computing",
+   "full_name": "harmonic-systems-home/family-computing",
+   "url": "https://github.com/harmonic-systems-home/family-computing",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "home",
+   "kind": "docs",
+   "tech": "Markdown + shell/Python tools",
+   "status": "active",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-12-05",
+    "days_since_last_commit": 4,
+    "commits_last_30_days": 36,
+    "commits_total": 95,
+    "loc": 1610,
+    "top_languages": [
+     "Python",
+     "Zsh",
+     "BASH"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [],
+   "recent_accomplishments": {
+    "commit_count": 36
+   },
+   "next_steps": []
+  },
+  {
+   "name": "frameo-ha-panel",
+   "full_name": "Rick-Wilson/frameo-ha-panel",
+   "url": "https://github.com/Rick-Wilson/frameo-ha-panel",
+   "visibility": "public",
+   "description": "Turns a rooted Frameo digital photo frame (Android 6) into a hybrid photo frame and Home Assistant wall panel without reflashing. A small sideloaded Android overlay app (plain Java, built without Gradle) toggles between the stock slideshow and a kiosk HA dashboard in Firefox, returns to photos after idle, and runs a night mode that switches the backlight off. The lean dashboard and fullscreen card live in the Home-Assistant config repo.",
+   "description_source": "curated",
+   "area": "home",
+   "kind": "app",
+   "tech": "Java (Android, no Gradle)",
+   "status": "recent",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-10-28",
+    "days_since_last_commit": 42,
+    "commits_last_30_days": 0,
+    "commits_total": 2,
+    "loc": 617,
+    "top_languages": [
+     "Java",
+     "Shell",
+     "XML"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [
+    "harmonic-systems-home/Home-Assistant"
+   ],
+   "next_steps": [],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/Rick-Wilson/frameo-ha-panel/blob/HEAD/README.md"
+    }
+   ]
+  },
+  {
+   "name": "Holiday-Lights",
+   "full_name": "harmonic-systems-home/Holiday-Lights",
+   "url": "https://github.com/harmonic-systems-home/Holiday-Lights",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "home",
+   "kind": "config",
+   "tech": "Python (stdlib) + WLED/xLights config",
+   "status": "active",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-12-07",
+    "days_since_last_commit": 2,
+    "commits_last_30_days": 15,
+    "commits_total": 63,
+    "loc": 1337,
+    "top_languages": [
+     "Python",
+     "TOML",
+     "YAML"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [
+    "harmonic-systems-home/Synology-NAS",
+    "harmonic-systems-home/Home-Assistant"
+   ],
+   "recent_accomplishments": {
+    "commit_count": 15
+   },
+   "next_steps": []
+  },
+  {
+   "name": "Home-Assistant",
+   "full_name": "harmonic-systems-home/Home-Assistant",
+   "url": "https://github.com/harmonic-systems-home/Home-Assistant",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "home",
+   "kind": "config",
+   "tech": "Home Assistant YAML + Python/shell scripts",
+   "status": "active",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-12-05",
+    "days_since_last_commit": 4,
+    "commits_last_30_days": 11,
+    "commits_total": 109,
+    "loc": 10029,
+    "top_languages": [
+     "YAML",
+     "Python",
+     "Shell"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [],
+   "recent_accomplishments": {
+    "commit_count": 11
+   },
+   "next_steps": [],
+   "used_by": [
+    "Rick-Wilson/frameo-ha-panel",
+    "harmonic-systems-home/Holiday-Lights"
+   ]
+  },
+  {
+   "name": "Justin-s-Pool",
+   "full_name": "harmonic-systems-home/Justin-s-Pool",
+   "url": "https://github.com/harmonic-systems-home/Justin-s-Pool",
+   "visibility": "public",
+   "description": "Interactive system map, simulator and operating manual for a residential pool equipment pad, built for a non-technical owner: tap equipment and valves to see what flows where, follow heating procedures, practise on a pump-controller menu emulator, and log schedules and service visits. A Vite/React single-file build is deployed to Cloudflare/GitHub Pages; a Cloudflare Worker saves results to the private Justin-s-Pool-data repo.",
+   "description_source": "curated",
+   "area": "home",
+   "kind": "web-app",
+   "tech": "JavaScript/React (Vite) + Cloudflare Worker",
+   "status": "recent",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-11-19",
+    "days_since_last_commit": 20,
+    "commits_last_30_days": 2,
+    "commits_total": 49,
+    "loc": 3257,
+    "top_languages": [
+     "JSX",
+     "JavaScript",
+     "Shell"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [
+    "harmonic-systems-home/Justin-s-Pool-data"
+   ],
+   "next_steps": [
+    "Add pool volume and turnover data to the pump-energy table",
+    "Schedule editor: keep pump Speed 1 and Speed 2 windows as separate entries",
+    "Gas heater cost model, pending the heater's BTU rating",
+    "Resolve the remaining field-checklist unknowns in POOL-SYSTEM-HANDOFF.md"
+   ],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/harmonic-systems-home/Justin-s-Pool/blob/HEAD/README.md"
+    },
+    {
+     "path": "POOL-SYSTEM-HANDOFF.md",
+     "url": "https://github.com/harmonic-systems-home/Justin-s-Pool/blob/HEAD/POOL-SYSTEM-HANDOFF.md"
+    },
+    {
+     "path": "CHANGES-REQUESTED.md",
+     "url": "https://github.com/harmonic-systems-home/Justin-s-Pool/blob/HEAD/CHANGES-REQUESTED.md"
+    },
+    {
+     "path": "TABBED-REDESIGN-SPEC.md",
+     "url": "https://github.com/harmonic-systems-home/Justin-s-Pool/blob/HEAD/TABBED-REDESIGN-SPEC.md"
+    },
+    {
+     "path": "pool-pump-schedule.md",
+     "url": "https://github.com/harmonic-systems-home/Justin-s-Pool/blob/HEAD/pool-pump-schedule.md"
+    }
+   ],
+   "used_by": [
+    "harmonic-systems-home/pool-pad-controller"
+   ]
+  },
+  {
+   "name": "Justin-s-Pool-data",
+   "full_name": "harmonic-systems-home/Justin-s-Pool-data",
+   "url": "https://github.com/harmonic-systems-home/Justin-s-Pool-data",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "home",
+   "kind": "data",
+   "tech": "JSON",
+   "status": "dormant",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-09-11",
+    "days_since_last_commit": 89,
+    "commits_last_30_days": 0,
+    "commits_total": 63,
+    "loc": 0,
+    "top_languages": [],
+    "latest_release": null
+   },
+   "depends_on": [],
+   "next_steps": [],
+   "used_by": [
+    "harmonic-systems-home/Justin-s-Pool"
+   ]
+  },
+  {
+   "name": "lillian-shed-design",
+   "full_name": "harmonic-systems-home/lillian-shed-design",
+   "url": "https://github.com/harmonic-systems-home/lillian-shed-design",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "home",
+   "kind": "docs",
+   "tech": "Markdown docs, Three.js-style HTML model, Python/shell build scripts",
+   "status": "dormant",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-09-18",
+    "days_since_last_commit": 83,
+    "commits_last_30_days": 0,
+    "commits_total": 47,
+    "loc": 166,
+    "top_languages": [
+     "Python",
+     "Shell"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [],
+   "next_steps": [],
+   "used_by": [
+    "harmonic-systems-home/lillian-shed-model"
+   ]
+  },
+  {
+   "name": "lillian-shed-model",
+   "full_name": "harmonic-systems-home/lillian-shed-model",
+   "url": "https://github.com/harmonic-systems-home/lillian-shed-model",
+   "visibility": "public",
+   "description": "Generated GitHub Pages site hosting the interactive 3D model of a backyard shed (rotate, zoom, toggle framing layers, photo markers, colour-coded damage and proposed work), plus a second shed-planning model and a yard sun/shade planner. Built output only: source lives in the private lillian-shed-design repo and is pushed here by its publish script.",
+   "description_source": "curated",
+   "area": "home",
+   "kind": "website",
+   "tech": "Static HTML/JS (GitHub Pages)",
+   "status": "dormant",
+   "status_note": "Generated repository; do not edit directly.",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-09-17",
+    "days_since_last_commit": 84,
+    "commits_last_30_days": 0,
+    "commits_total": 14,
+    "loc": 0,
+    "top_languages": [],
+    "latest_release": null
+   },
+   "depends_on": [
+    "harmonic-systems-home/lillian-shed-design"
+   ],
+   "next_steps": [],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/harmonic-systems-home/lillian-shed-model/blob/HEAD/README.md"
+    }
+   ]
+  },
+  {
+   "name": "pool-pad-controller",
+   "full_name": "harmonic-systems-home/pool-pad-controller",
+   "url": "https://github.com/harmonic-systems-home/pool-pad-controller",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "home",
+   "kind": "hardware",
+   "tech": "ESP32 + ESPHome (custom components), RS-485/Modbus, Home Assistant",
+   "status": "dormant",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-08-17",
+    "days_since_last_commit": 114,
+    "commits_last_30_days": 0,
+    "commits_total": 1,
+    "loc": 0,
+    "top_languages": [],
+    "latest_release": null
+   },
+   "depends_on": [
+    "harmonic-systems-home/Justin-s-Pool"
+   ],
+   "next_steps": []
+  },
+  {
+   "name": "Synology-NAS",
+   "full_name": "harmonic-systems-home/Synology-NAS",
+   "url": "https://github.com/harmonic-systems-home/Synology-NAS",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "home",
+   "kind": "config",
+   "tech": "Docker Compose on Synology DSM",
+   "status": "recent",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-10-22",
+    "days_since_last_commit": 48,
+    "commits_last_30_days": 0,
+    "commits_total": 36,
+    "loc": 837,
+    "top_languages": [
+     "Python",
+     "YAML",
+     "Shell"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [],
+   "next_steps": [],
+   "used_by": [
+    "harmonic-systems-home/Holiday-Lights",
+    "harmonic-systems-home/wellness-center"
+   ]
+  },
+  {
+   "name": "harmonic-systems-private",
+   "full_name": "harmonic-systems-home/harmonic-systems-private",
+   "url": "https://github.com/harmonic-systems-home/harmonic-systems-private",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "personal",
+   "kind": "docs",
+   "tech": "Markdown",
+   "status": "recent",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-10-10",
+    "days_since_last_commit": 60,
+    "commits_last_30_days": 0,
+    "commits_total": 9,
+    "loc": 0,
+    "top_languages": [],
+    "latest_release": null
+   },
+   "depends_on": [],
+   "next_steps": []
+  },
+  {
+   "name": "harmonic-systems-site",
+   "full_name": "harmonic-systems-home/harmonic-systems-site",
+   "url": "https://github.com/harmonic-systems-home/harmonic-systems-site",
+   "visibility": "public",
+   "description": "The public harmonicsystems.com site, served by GitHub Pages: a home page, family-history pages (an annotated early-1900s postcard collection, legacy family-tree pages) and the support and privacy pages for the IceQueue app. Planning notes are in harmonic-systems-private.",
+   "description_source": "curated",
+   "area": "personal",
+   "kind": "website",
+   "tech": "Static HTML (GitHub Pages)",
+   "status": "recent",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-11-22",
+    "days_since_last_commit": 17,
+    "commits_last_30_days": 2,
+    "commits_total": 22,
+    "loc": 0,
+    "top_languages": [],
+    "latest_release": null
+   },
+   "depends_on": [],
+   "recent_accomplishments": {
+    "commits": [
+     {
+      "date": "2026-11-22",
+      "subject": "IceQueue: support page, privacy policy and sample event"
+     },
+     {
+      "date": "2026-11-19",
+      "subject": "README: point to where the org's local secrets are managed"
+     }
+    ]
+   },
+   "next_steps": [],
+   "docs": [
+    {
+     "path": "README.md",
+     "url": "https://github.com/harmonic-systems-home/harmonic-systems-site/blob/HEAD/README.md"
+    }
+   ]
+  },
+  {
+   "name": "photo-library",
+   "full_name": "harmonic-systems-home/photo-library",
+   "url": "https://github.com/harmonic-systems-home/photo-library",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "personal",
+   "kind": "data",
+   "tech": "Python scripts + JSON metadata",
+   "status": "recent",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-10-19",
+    "days_since_last_commit": 52,
+    "commits_last_30_days": 0,
+    "commits_total": 164,
+    "loc": 1940,
+    "top_languages": [
+     "Python"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [],
+   "next_steps": []
+  },
+  {
+   "name": "wellness-center",
+   "full_name": "harmonic-systems-home/wellness-center",
+   "url": "https://github.com/harmonic-systems-home/wellness-center",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "area": "personal",
+   "kind": "web-app",
+   "tech": "Self-hosted on the home NAS",
+   "status": "dormant",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-08-24",
+    "days_since_last_commit": 107,
+    "commits_last_30_days": 0,
+    "commits_total": 30,
+    "loc": 618,
+    "top_languages": [
+     "Python",
+     "YAML",
+     "JavaScript"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [
+    "harmonic-systems-home/Synology-NAS"
+   ],
+   "next_steps": []
+  }
+ ]
+}

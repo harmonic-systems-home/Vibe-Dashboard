@@ -160,11 +160,24 @@ jobs:
             --dashboard-data dashboard_data.json \
             --output issues_data.json
 
+      - name: Generate portfolio summary
+        env:
+          GITHUB_TOKEN: ${{ secrets.PAT_TOKEN }}
+        run: |
+          # Small overview for planning assistants: curated descriptions, deps
+          # and next steps from portfolio_notes.json, merged with status,
+          # issues, releases and recent work from the files generated above.
+          # The token is only used to tell public repos from private ones, so
+          # commit subjects are published for public repos only.
+          python build_portfolio_summary.py \
+            --path ./repos \
+            --output portfolio_summary.json
+
       - name: Commit and push if changed
         run: |
           git config user.name "GitHub Actions"
           git config user.email "actions@github.com"
-          git add dashboard_data.json loc_history.json apps_data.json issues_data.json
+          git add dashboard_data.json loc_history.json apps_data.json issues_data.json portfolio_summary.json
           git add app_icons 2>/dev/null || true
 
           if git diff --staged --quiet; then
