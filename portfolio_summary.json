@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:34:45.060316+00:00",
+ "generated_at": "2026-12-10T23:50:42.236335+00:00",
  "about": "Lightweight overview of every repository in the portfolio: what each project is, how they relate, current status, recent work and planned next steps. No daily time series; see the files listed under 'related_files' for those. Curated fields (description, area, kind, depends_on, docs, next_steps, priority, status overrides) come from portfolio_notes.json; everything else is regenerated daily.",
  "field_guide": {
   "status": "active = commit in last 14 days; recent = last 60; dormant = last year; inactive = older. A curated value overrides this.",
@@ -32,7 +32,7 @@
    "recent": 24,
    "inactive": 1
   },
-  "total_loc": 499640,
+  "total_loc": 500267,
   "open_issues_public": 148
  },
  "current_focus": [
@@ -379,7 +379,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 66,
+    "days_since_last_commit": 67,
     "commits_last_30_days": 0,
     "commits_total": 105,
     "loc": 3437,
@@ -613,7 +613,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-16",
-    "days_since_last_commit": 23,
+    "days_since_last_commit": 24,
     "commits_last_30_days": 2,
     "commits_total": 2,
     "loc": 854,
@@ -752,7 +752,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 66,
+    "days_since_last_commit": 67,
     "commits_last_30_days": 0,
     "commits_total": 4,
     "loc": 2270,
@@ -826,7 +826,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-30",
-    "days_since_last_commit": 9,
+    "days_since_last_commit": 10,
     "commits_last_30_days": 74,
     "commits_total": 83,
     "loc": 4216,
@@ -1551,8 +1551,8 @@
     "last_commit": "2026-12-10",
     "days_since_last_commit": 0,
     "commits_last_30_days": 256,
-    "commits_total": 923,
-    "loc": 72055,
+    "commits_total": 927,
+    "loc": 72443,
     "top_languages": [
      "Rust",
      "Python",
@@ -1631,6 +1631,14 @@
     "commits": [
      {
       "date": "2026-12-10",
+      "subject": "Primitive: hand quality, good_hand, and the middle point of maximum / minimum"
+     },
+     {
+      "date": "2026-12-10",
+      "subject": "Primitive: balance of power, power is ours | theirs | even"
+     },
+     {
+      "date": "2026-12-10",
       "subject": "Results: BEN baseline on v0.22.0 (-1.163 a board, +0.030 paired against s8)"
      },
      {
@@ -1652,14 +1660,6 @@
      {
       "date": "2026-12-09",
       "subject": "Strength band: measured against partner's likely range"
-     },
-     {
-      "date": "2026-12-09",
-      "subject": "Strength band: one slam value, `strength is <band>`, likely ranges counted"
-     },
-     {
-      "date": "2026-12-09",
-      "subject": "Opening meanings: `any` is not an auction pattern's name"
      }
     ]
    },
@@ -1795,7 +1795,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-09",
-    "days_since_last_commit": 0,
+    "days_since_last_commit": 1,
     "commits_last_30_days": 3,
     "commits_total": 14,
     "loc": 537,
@@ -1832,7 +1832,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 66,
+    "days_since_last_commit": 67,
     "commits_last_30_days": 0,
     "commits_total": 12,
     "loc": 2060,
@@ -2055,8 +2055,8 @@
     "last_commit": "2026-12-10",
     "days_since_last_commit": 0,
     "commits_last_30_days": 4,
-    "commits_total": 84,
-    "loc": 8567,
+    "commits_total": 86,
+    "loc": 8633,
     "top_languages": [
      "Rust",
      "Shell",
@@ -2090,6 +2090,14 @@
    ],
    "recent_accomplishments": {
     "commits": [
+     {
+      "date": "2026-12-10",
+      "subject": "The stage: finer stroke points, and a pen width per point (pressure) (#26)"
+     },
+     {
+      "date": "2026-12-10",
+      "subject": "The stage: a view can be a region of any shape (a turned iPad) (#25)"
+     },
      {
       "date": "2026-12-10",
       "subject": "The stage: a resent stroke id replaces its earlier copy (#24)"
@@ -2276,7 +2284,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-24",
-    "days_since_last_commit": 76,
+    "days_since_last_commit": 77,
     "commits_last_30_days": 0,
     "commits_total": 17,
     "loc": 42,
@@ -2306,7 +2314,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-16",
-    "days_since_last_commit": 23,
+    "days_since_last_commit": 24,
     "commits_last_30_days": 2,
     "commits_total": 148,
     "loc": 8474,
@@ -2435,8 +2443,8 @@
     "last_commit": "2026-12-10",
     "days_since_last_commit": 0,
     "commits_last_30_days": 81,
-    "commits_total": 1483,
-    "loc": 49136,
+    "commits_total": 1486,
+    "loc": 49202,
     "top_languages": [
      "JavaScript",
      "Rust",
@@ -2490,6 +2498,18 @@
     "commits": [
      {
       "date": "2026-12-10",
+      "subject": "The stage: draw the presenter's pen pressure, thick to thin (#582)"
+     },
+     {
+      "date": "2026-12-10",
+      "subject": "The stage: a landscape view shows the page in its own shape, not squashed into the frame (#581)"
+     },
+     {
+      "date": "2026-12-10",
+      "subject": "The stage: viewers take the presenter's region, shaped like their screen (#580)"
+     },
+     {
+      "date": "2026-12-10",
       "subject": "The stage: a turned page keeps its own shape; the pairing code fits its box"
      },
      {
@@ -2507,18 +2527,6 @@
      {
       "date": "2026-12-07",
       "subject": "Rusty v0.21.0 (rules 38)"
-     },
-     {
-      "date": "2026-12-07",
-      "subject": "Name the card-play bot CardBot, not BEN"
-     },
-     {
-      "date": "2026-12-02",
-      "subject": "Ingest: don't let a second extension's not-found end the hand-off"
-     },
-     {
-      "date": "2026-11-30",
-      "subject": "Seed card: words, not program codes; fix the system card in place"
      }
     ]
    },
@@ -2732,7 +2740,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 66,
+    "days_since_last_commit": 67,
     "commits_last_30_days": 0,
     "commits_total": 11,
     "loc": 253,
@@ -2762,7 +2770,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 66,
+    "days_since_last_commit": 67,
     "commits_last_30_days": 0,
     "commits_total": 11,
     "loc": 1545,
@@ -2793,7 +2801,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-08",
-    "days_since_last_commit": 62,
+    "days_since_last_commit": 63,
     "commits_last_30_days": 0,
     "commits_total": 4,
     "loc": 4906,
@@ -2867,8 +2875,8 @@
     "last_commit": "2026-12-10",
     "days_since_last_commit": 0,
     "commits_last_30_days": 0,
-    "commits_total": 72,
-    "loc": 7349,
+    "commits_total": 74,
+    "loc": 7456,
     "top_languages": [
      "Swift",
      "JavaScript",
@@ -2893,6 +2901,14 @@
    ],
    "recent_accomplishments": {
     "commits": [
+     {
+      "date": "2026-12-10",
+      "subject": "Present: ink follows the drawn curve and keeps the Pencil's pressure (#7)"
+     },
+     {
+      "date": "2026-12-10",
+      "subject": "Present: students see the iPad's own field of view, landscape or portrait (#6)"
+     },
      {
       "date": "2026-12-10",
       "subject": "Present to a Bridge Classroom class: page, ink, highlights and zoom (#5)"
@@ -2943,7 +2959,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-16",
-    "days_since_last_commit": 23,
+    "days_since_last_commit": 24,
     "commits_last_30_days": 2,
     "commits_total": 84,
     "loc": 5898,
@@ -3182,7 +3198,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-23",
-    "days_since_last_commit": 16,
+    "days_since_last_commit": 17,
     "commits_last_30_days": 11,
     "commits_total": 69,
     "loc": 6908,
@@ -3372,7 +3388,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-01-31",
-    "days_since_last_commit": 312,
+    "days_since_last_commit": 313,
     "commits_last_30_days": 0,
     "commits_total": 3,
     "loc": 0,
@@ -3396,7 +3412,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 66,
+    "days_since_last_commit": 67,
     "commits_last_30_days": 0,
     "commits_total": 34,
     "loc": 2391,
@@ -3441,10 +3457,10 @@
    "status_note": "Released (v2.3.0); browser app and claim checker live",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-09",
+    "last_commit": "2026-12-10",
     "days_since_last_commit": 0,
     "commits_last_30_days": 106,
-    "commits_total": 255,
+    "commits_total": 258,
     "loc": 21697,
     "top_languages": [
      "Rust",
@@ -3520,6 +3536,14 @@
     ],
     "commits": [
      {
+      "date": "2026-12-10",
+      "subject": "Offer the BC Solver shortcut as a one-tap iCloud install"
+     },
+     {
+      "date": "2026-12-10",
+      "subject": "Add a page on opening hands from BBO, including the BBO app on iOS"
+     },
+     {
       "date": "2026-12-09",
       "subject": "Open a board with no contract on the double-dummy par contract"
      },
@@ -3542,14 +3566,6 @@
      {
       "date": "2026-11-23",
       "subject": "--play-explicit, and leave contract parsing to bridge-types"
-     },
-     {
-      "date": "2026-11-23",
-      "subject": "Bring the wasm, ffi and python locks up to current bridge-encodings"
-     },
-     {
-      "date": "2026-11-23",
-      "subject": "Write [DoubleDummyPlay]: card-by-card analysis of a board's play"
      }
     ]
    },
@@ -3686,7 +3702,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-19",
-    "days_since_last_commit": 20,
+    "days_since_last_commit": 21,
     "commits_last_30_days": 0,
     "commits_total": 53,
     "loc": 1775,
@@ -4303,7 +4319,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-21",
-    "days_since_last_commit": 79,
+    "days_since_last_commit": 80,
     "commits_last_30_days": 0,
     "commits_total": 14,
     "loc": 2146,
@@ -4503,7 +4519,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-07-09",
-    "days_since_last_commit": 153,
+    "days_since_last_commit": 154,
     "commits_last_30_days": 0,
     "commits_total": 5,
     "loc": 382,
@@ -4661,7 +4677,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-28",
-    "days_since_last_commit": 42,
+    "days_since_last_commit": 43,
     "commits_last_30_days": 0,
     "commits_total": 2,
     "loc": 617,
@@ -4834,7 +4850,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-11",
-    "days_since_last_commit": 89,
+    "days_since_last_commit": 90,
     "commits_last_30_days": 0,
     "commits_total": 63,
     "loc": 0,
@@ -4924,7 +4940,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-08-17",
-    "days_since_last_commit": 114,
+    "days_since_last_commit": 115,
     "commits_last_30_days": 0,
     "commits_total": 1,
     "loc": 0,
@@ -4950,7 +4966,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-22",
-    "days_since_last_commit": 48,
+    "days_since_last_commit": 49,
     "commits_last_30_days": 0,
     "commits_total": 36,
     "loc": 837,
@@ -5006,7 +5022,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-22",
-    "days_since_last_commit": 17,
+    "days_since_last_commit": 18,
     "commits_last_30_days": 2,
     "commits_total": 22,
     "loc": 0,
