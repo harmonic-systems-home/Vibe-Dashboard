@@ -1,36 +1,7 @@
 {
-  "generated_at": "2026-12-10T10:07:53.759246+00:00",
+  "generated_at": "2026-12-10T19:34:12.100736+00:00",
   "count": 11,
   "apps": [
-    {
-      "name": "LessonStage",
-      "repo": "lesson-stage",
-      "full_name": "bridge-craftwork/lesson-stage",
-      "url": "https://github.com/bridge-craftwork/lesson-stage",
-      "last_commit": "2026-10-27T06:12:49-07:00",
-      "manifest": {},
-      "bundle_id": "com.popperbiz.LessonStage",
-      "version": "0.1.0",
-      "build": "1",
-      "platforms": [
-        "iOS"
-      ],
-      "icon": "app_icons/lesson-stage.png",
-      "xcodeproj": "app/LessonStage.xcodeproj",
-      "readiness": {
-        "icon": true,
-        "asc_registered": false,
-        "testflight": false,
-        "screenshots": false,
-        "metadata": false
-      },
-      "store": null,
-      "testflight": null,
-      "status": {
-        "label": "Development",
-        "category": "development"
-      }
-    },
     {
       "name": "ImuLogger",
       "repo": "celestron-workbench",
@@ -106,6 +77,35 @@
       ],
       "icon": "app_icons/bridge-viewer.png",
       "xcodeproj": "app/BridgeViewer.xcodeproj",
+      "readiness": {
+        "icon": true,
+        "asc_registered": false,
+        "testflight": false,
+        "screenshots": false,
+        "metadata": false
+      },
+      "store": null,
+      "testflight": null,
+      "status": {
+        "label": "Development",
+        "category": "development"
+      }
+    },
+    {
+      "name": "LessonStage",
+      "repo": "lesson-stage",
+      "full_name": "bridge-craftwork/lesson-stage",
+      "url": "https://github.com/bridge-craftwork/lesson-stage",
+      "last_commit": "2026-12-10T09:18:16-08:00",
+      "manifest": {},
+      "bundle_id": "com.popperbiz.LessonStage",
+      "version": "0.1.0",
+      "build": "1",
+      "platforms": [
+        "iOS"
+      ],
+      "icon": "app_icons/lesson-stage.png",
+      "xcodeproj": "app/LessonStage.xcodeproj",
       "readiness": {
         "icon": true,
         "asc_registered": false,
@@ -505,7 +505,7 @@
       "repo": "bridge-classroom-fetch",
       "full_name": "bridge-craftwork/bridge-classroom-fetch",
       "url": "https://github.com/bridge-craftwork/bridge-classroom-fetch",
-      "last_commit": "2026-12-09T16:54:18-08:00",
+      "last_commit": "2026-12-10T04:28:25-08:00",
       "manifest": {},
       "bundle_id": "org.bridge-classroom.bridge-classroom-fetch",
       "version": "1.1.0",
@@ -605,7 +605,7 @@
       "repo": "bridge-classroom-fetch",
       "full_name": "bridge-craftwork/bridge-classroom-fetch",
       "url": "https://github.com/bridge-craftwork/bridge-classroom-fetch",
-      "last_commit": "2026-12-09T16:54:18-08:00",
+      "last_commit": "2026-12-10T04:28:25-08:00",
       "manifest": {},
       "bundle_id": "org.bridge-classroom.bridge-craftwork-dd",
       "version": "1.1.0",
@@ -622,7 +622,7 @@
         "screenshots": true,
         "metadata": true
       },
-      "source_version": "1.1.0",
+      "source_version": "1.1.1",
       "store": {
         "state": "WAITING_FOR_REVIEW",
         "version": "1.1.0",
@@ -694,9 +694,12 @@
           "url": "https://addons.mozilla.org/en-US/firefox/addon/bridge-craftwork-dd/"
         },
         "edge": {
-          "state": "live",
+          "state": "update",
           "live": "1.1.0",
-          "pending": null,
+          "pending": {
+            "version": "1.1.1",
+            "label": "Pending"
+          },
           "url": "https://microsoftedge.microsoft.com/addons/detail/oehjjelleedfafdeffbcmnigmolhemem"
         }
       }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T18:12:29.805365+00:00",
+ "generated_at": "2026-12-10T19:34:45.060316+00:00",
  "about": "Lightweight overview of every repository in the portfolio: what each project is, how they relate, current status, recent work and planned next steps. No daily time series; see the files listed under 'related_files' for those. Curated fields (description, area, kind, depends_on, docs, next_steps, priority, status overrides) come from portfolio_notes.json; everything else is regenerated daily.",
  "field_guide": {
   "status": "active = commit in last 14 days; recent = last 60; dormant = last year; inactive = older. A curated value overrides this.",
@@ -27,13 +27,13 @@
  "totals": {
   "repos": 80,
   "by_status": {
-   "active": 23,
+   "active": 24,
    "dormant": 31,
-   "recent": 25,
+   "recent": 24,
    "inactive": 1
   },
-  "total_loc": 497843,
-  "open_issues_public": 141
+  "total_loc": 499640,
+  "open_issues_public": 148
  },
  "current_focus": [
   {
@@ -42,7 +42,7 @@
   },
   {
    "name": "rusty-bidding-bot",
-   "commits_last_30_days": 255
+   "commits_last_30_days": 256
   },
   {
    "name": "convention-card",
@@ -66,7 +66,7 @@
   },
   {
    "name": "bridge-classroom-fetch",
-   "commits_last_30_days": 55
+   "commits_last_30_days": 59
   },
   {
    "name": "Vibe-Dashboard",
@@ -442,7 +442,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-23",
-    "days_since_last_commit": 16,
+    "days_since_last_commit": 17,
     "commits_last_30_days": 32,
     "commits_total": 53,
     "loc": 8183,
@@ -485,7 +485,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-23",
-    "days_since_last_commit": 16,
+    "days_since_last_commit": 17,
     "commits_last_30_days": 1,
     "commits_total": 166,
     "loc": 11232,
@@ -624,7 +624,7 @@
    },
    "depends_on": [],
    "recent_accomplishments": {
-    "commit_count": 15
+    "commit_count": 2
    },
    "next_steps": []
   },
@@ -643,7 +643,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-23",
-    "days_since_last_commit": 16,
+    "days_since_last_commit": 17,
     "commits_last_30_days": 96,
     "commits_total": 167,
     "loc": 44817,
@@ -676,36 +676,36 @@
    "recent_accomplishments": {
     "commits": [
      {
-      "date": "2026-12-02",
-      "subject": "Moon Mosaic: each tile saves only its sharpest 40% of frames, written during the next move"
+      "date": "2026-11-23",
+      "subject": "Declare Moon Mosaic for the Vibe Dashboard's Apps tab"
      },
      {
-      "date": "2026-11-28",
-      "subject": "Moon Mosaic: capture checks the centre against the limb every 3 min; gentler Hold; disk-space help"
+      "date": "2026-11-22",
+      "subject": "Moon Mosaic: the Moon view from Find on, with the 'somewhere in here' circle until Orient Moon; Go to Centre; a crater near full Moon; the aim's altitude wraps"
      },
      {
-      "date": "2026-11-28",
-      "subject": "Moon Mosaic: Start finds a stale centre again; the run's log and record end with its capture; stitching leaves sky tiles out"
+      "date": "2026-11-22",
+      "subject": "Moon Mosaic: until Orient Moon, the Moon map makes room for the survey around Here"
      },
      {
-      "date": "2026-11-26",
-      "subject": "Moon Mosaic: each run finished as a folder with the mosaic, a JPEG, a report and a run log"
+      "date": "2026-11-22",
+      "subject": "Moon Mosaic: an edge of the Moon isn't 'in view already'; Orient Camera needs Moon in the frame and returns to its start after a failed drift"
      },
      {
-      "date": "2026-11-26",
-      "subject": "Moon Mosaic: names to the minute (2026-11-25_20-03), with the seconds only when that name is taken"
+      "date": "2026-11-22",
+      "subject": "Moon Mosaic: night mode reaches the pickers, switches, steppers and maps; the image clears the brightness panel"
      },
      {
-      "date": "2026-11-26",
-      "subject": "Moon Mosaic: run, setup and trace names in local time like the log's (2026-11-25_200313), not UTC"
+      "date": "2026-11-22",
+      "subject": "Moon Mosaic: the Moon map draws the Moon's axis with N at lunar north; the off-map arrow's label clears its head"
      },
      {
-      "date": "2026-11-25",
-      "subject": "Moon mosaic processing: enblend seams by the nearest-feature transform; the graph-cut default left a tile's share black"
+      "date": "2026-11-22",
+      "subject": "Moon Mosaic: while simulating, the Moon map shows the truth and the model's Moon dashed"
      },
      {
-      "date": "2026-11-25",
-      "subject": "Moon Mosaic: a new plan clears the tiles picked for Redo; picked tiles shaded, not bold like the camera's frame"
+      "date": "2026-11-22",
+      "subject": "Moon Mosaic: once the camera is oriented, the Moon map shows which way azimuth and altitude run"
      }
     ]
    },
@@ -780,7 +780,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-03-08",
-    "days_since_last_commit": 276,
+    "days_since_last_commit": 277,
     "commits_last_30_days": 0,
     "commits_total": 7,
     "loc": 1049,
@@ -946,6 +946,16 @@
      "date": "2026-10-14"
     }
    },
+   "open_issues": {
+    "count": 1,
+    "newest": [
+     {
+      "number": 7,
+      "title": "CLAUDE.md intro still says the repo is private",
+      "url": "https://github.com/bridge-craftwork/bidbase/issues/7"
+     }
+    ]
+   },
    "depends_on": [
     "bridge-craftwork/bridge-types",
     "bridge-craftwork/bridge-encodings",
@@ -1011,8 +1021,13 @@
     "latest_release": null
    },
    "open_issues": {
-    "count": 27,
+    "count": 28,
     "newest": [
+     {
+      "number": 180,
+      "title": "README status says 'being set up' but PLAN.md shows phases 0–6 done",
+      "url": "https://github.com/bridge-craftwork/bridge-common-conventions/issues/180"
+     },
      {
       "number": 137,
       "title": "Card settings for three ACBL Classic boxes: minor J/S forcing raise, forcing jump raise after overcall, Forcing Stayman",
@@ -1032,11 +1047,6 @@
       "number": 118,
       "title": "Designed test cards: 295 rules fire with a captured card and with no designed one",
       "url": "https://github.com/bridge-craftwork/bridge-common-conventions/issues/118"
-     },
-     {
-      "number": 102,
-      "title": "Measure a convention's match with another bidder apart from the judgement around it",
-      "url": "https://github.com/bridge-craftwork/bridge-common-conventions/issues/102"
      }
     ]
    },
@@ -1074,36 +1084,36 @@
     ],
     "commits": [
      {
-      "date": "2026-11-29",
-      "subject": "The 2♥ bust is its own convention; the Parrish relay is another, played after it"
+      "date": "2026-12-09",
+      "subject": "Pack CI engine: rusty-bidding-bot main 7135f0e (the engine of the v0.22.0 candidate)"
      },
      {
-      "date": "2026-11-28",
-      "subject": "option_labels: how an editor names an enum's options; Minor-suit transfers' styles by their bids"
+      "date": "2026-12-09",
+      "subject": "Queen ask rulings: the -38 split by trump length (DD and real play), tripwire, 100k +124.0 p-weighted"
      },
      {
-      "date": "2026-11-28",
-      "subject": "general.style is hidden: an editor doesn't offer the BBA A/B-test style"
+      "date": "2026-12-09",
+      "subject": "Queen ask: Rick's rulings (ten trumps as the queen, the next king up after a king answer, Kickback and Minorwood)"
      },
      {
-      "date": "2026-11-28",
-      "subject": "Rename major_openings.bergen_raises_notes to other_responses (card schema 3.1)"
+      "date": "2026-12-09",
+      "subject": "RKCB queen ask: measurements (slam scenarios, tripwire, 100k +78.0 p-weighted, halves agree)"
      },
      {
-      "date": "2026-11-20",
-      "subject": "alerts.toml: Stayman's entries name Stayman, not its forcing treatment"
+      "date": "2026-12-09",
+      "subject": "RKCB queen ask: notes, the card's queen_ask field (on when silent), Kantar cited"
      },
      {
-      "date": "2026-11-20",
-      "subject": "announced-names: Drury is Reverse Drury unless announced as original (Rick, 2026-11-20)"
+      "date": "2026-12-09",
+      "subject": "RKCB: the trump-queen ask after the 5C/5D answers (Rick 2026-12-09)"
      },
      {
-      "date": "2026-11-19",
-      "subject": "CI: report rule alert flags against alerts.toml (#132)"
+      "date": "2026-12-08",
+      "subject": "Over their 1H-4H: a strong six-five with spades bids 4S"
      },
      {
-      "date": "2026-11-19",
-      "subject": "announced-names.toml: what an opponent's announced name sets on their card (#133)"
+      "date": "2026-12-08",
+      "subject": "Weak two doubled: responder with a fit and 15+ bids game, not the Law's compete"
      }
     ]
    },
@@ -1204,7 +1214,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-01-31",
-    "days_since_last_commit": 312,
+    "days_since_last_commit": 313,
     "commits_last_30_days": 0,
     "commits_total": 4,
     "loc": 1295,
@@ -1257,9 +1267,6 @@
     "bridge-craftwork/convention-card",
     "bridge-craftwork/rusty-bidding-bot"
    ],
-   "recent_accomplishments": {
-    "commit_count": 1
-   },
    "next_steps": []
   },
   {
@@ -1541,11 +1548,11 @@
    "status_note": "v0.20.0; conventions-first 'practice my card' focus; no end users yet beyond the Brill robot.",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-09",
+    "last_commit": "2026-12-10",
     "days_since_last_commit": 0,
-    "commits_last_30_days": 255,
-    "commits_total": 920,
-    "loc": 71965,
+    "commits_last_30_days": 256,
+    "commits_total": 923,
+    "loc": 72055,
     "top_languages": [
      "Rust",
      "Python",
@@ -1623,36 +1630,36 @@
     ],
     "commits": [
      {
-      "date": "2026-12-05",
-      "subject": "Tests follow rules number 37: splinter 10-12, weak two shows side lengths, 1C X 2H is a weak jump shift on the Brill card"
+      "date": "2026-12-10",
+      "subject": "Results: BEN baseline on v0.22.0 (-1.163 a board, +0.030 paired against s8)"
      },
      {
-      "date": "2026-12-05",
-      "subject": "0.20.0: bottom review and rebalance, last_artificial, card JSON for robot cards; rules number 37 compiled in"
+      "date": "2026-12-09",
+      "subject": "Primitive: maximum / minimum, my place in my own shown range"
      },
      {
-      "date": "2026-12-05",
-      "subject": "Pack snapshot: rules number 37 (bottom review, rebalance, preempts setting, fourth seat, last_artificial)"
+      "date": "2026-12-09",
+      "subject": "Brill dashboard data through 2026-12-09"
      },
      {
-      "date": "2026-12-05",
-      "subject": "Doubling pilot reads the seats as Brill: --ew-card, Brill's notes as meanings, excluded_by; review 6b"
+      "date": "2026-12-09",
+      "subject": "Strength band: read partner at his top, or at a nominal floor the rule names"
      },
      {
-      "date": "2026-12-05",
-      "subject": "Review: BEN's card play doubled vs undoubled: no effect (-0.003 ± 0.086 tricks, 300 deals)"
+      "date": "2026-12-09",
+      "subject": "Strength band: the HCP form, strength(mine, his)"
      },
      {
-      "date": "2026-12-05",
-      "subject": "sim_script: deal from the shown conditions (--conditions shown|ranges); doubling pilot re-run"
+      "date": "2026-12-09",
+      "subject": "Strength band: measured against partner's likely range"
      },
      {
-      "date": "2026-12-05",
-      "subject": "ROADMAP 5.5: Phase A revised: existing fields first, a private tuning layer with per-robot files (Rick 2026-12-05)"
+      "date": "2026-12-09",
+      "subject": "Strength band: one slam value, `strength is <band>`, likely ranges counted"
      },
      {
-      "date": "2026-12-05",
-      "subject": "TOOLS 2.3: compare reads .bbsa cards, match/replay read JSON cards; set JSON-only settings explicitly"
+      "date": "2026-12-09",
+      "subject": "Opening meanings: `any` is not an auction pattern's name"
      }
     ]
    },
@@ -1740,11 +1747,11 @@
    "status": "active",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-09",
+    "last_commit": "2026-12-10",
     "days_since_last_commit": 0,
     "commits_last_30_days": 8,
-    "commits_total": 80,
-    "loc": 1921,
+    "commits_total": 84,
+    "loc": 1922,
     "top_languages": [
      "Shell",
      "Rust",
@@ -2045,11 +2052,11 @@
    "status_note": "In production behind Bridge Classroom; Rusty bidding replaced BBA in Dec 2026",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-09",
+    "last_commit": "2026-12-10",
     "days_since_last_commit": 0,
     "commits_last_30_days": 4,
-    "commits_total": 79,
-    "loc": 8107,
+    "commits_total": 84,
+    "loc": 8567,
     "top_languages": [
      "Rust",
      "Shell",
@@ -2083,6 +2090,14 @@
    ],
    "recent_accomplishments": {
     "commits": [
+     {
+      "date": "2026-12-10",
+      "subject": "The stage: a resent stroke id replaces its earlier copy (#24)"
+     },
+     {
+      "date": "2026-12-10",
+      "subject": "The stage: the presenter's zoom, mirrored to the class"
+     },
      {
       "date": "2026-12-10",
       "subject": "Bot seats bid with Rusty, and the table shows each bot call's explanation"
@@ -2132,10 +2147,10 @@
    "status_note": "In production since 2026-10, entered in the Brill dailies as 'Rusty'.",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-09",
+    "last_commit": "2026-12-10",
     "days_since_last_commit": 0,
     "commits_last_30_days": 32,
-    "commits_total": 52,
+    "commits_total": 54,
     "loc": 2570,
     "top_languages": [
      "Rust",
@@ -2143,8 +2158,8 @@
      "Shell"
     ],
     "latest_release": {
-     "tag": "v0.8.0",
-     "date": "2026-12-09"
+     "tag": "v0.8.1",
+     "date": "2026-12-10"
     }
    },
    "open_issues": {
@@ -2168,6 +2183,10 @@
     ],
     "releases": [
      {
+      "tag": "v0.8.1",
+      "date": "2026-12-10"
+     },
+     {
       "tag": "v0.8.0",
       "date": "2026-12-09"
      },
@@ -2182,44 +2201,40 @@
      {
       "tag": "v0.5.0",
       "date": "2026-12-03"
-     },
-     {
-      "tag": "v0.4.1",
-      "date": "2026-12-01"
      }
     ],
     "commits": [
      {
-      "date": "2026-12-05",
-      "subject": "rusty-bidding-bot v0.20.0: rules number 37 (bottom review, rebalance, preempt setting, last_artificial)"
+      "date": "2026-12-10",
+      "subject": "Service v0.8.1: the combined image on CardBot 0.9.0.8"
      },
      {
-      "date": "2026-12-03",
-      "subject": "DASHBOARD_SECRET is optional: unset, the dashboard and history are off"
+      "date": "2026-12-09",
+      "subject": "Pin rusty-bidding-bot tag v0.22.0"
      },
      {
-      "date": "2026-12-01",
-      "subject": "GET / asks for the players and names the build answering"
+      "date": "2026-12-09",
+      "subject": "rusty-bidding-bot v0.22.0 candidate (6d61e7c): rules number 39, RKCB queen ask, Stayman card fields, top work, passed forces"
      },
      {
-      "date": "2026-11-27",
-      "subject": "docs: BEN is ben-play:0.9.0.5; scoring per request, stricter requests"
+      "date": "2026-12-07",
+      "subject": "Pin rusty-bidding-bot tag v0.21.0"
      },
      {
-      "date": "2026-10-18",
-      "subject": "docs: BEN is ben-play:0.8.8.8; how it reads scoring now"
+      "date": "2026-12-07",
+      "subject": "docs/combined-image.md: 8085 in docker ps is CardBot's EXPOSE, loopback only"
      },
      {
-      "date": "2026-11-27",
-      "subject": "/version and a deployments history: service commit, image tag, rbb, convention-card, rule pack, card, BEN"
+      "date": "2026-12-07",
+      "subject": "v0.7.0: the combined image for hosting the Brill seat alone (docs/combined-image.md)"
      },
      {
-      "date": "2026-11-20",
-      "subject": "cargo fmt"
+      "date": "2026-12-07",
+      "subject": "rusty-bidding-bot v0.21.0 candidate (4c2fd5c): rules number 38, tuning layer, bridge-card v0.62.0"
      },
      {
-      "date": "2026-11-20",
-      "subject": "Alerts as the WBF has them; pin rusty-bidding-bot v0.19.0"
+      "date": "2026-12-07",
+      "subject": "CI builds the combined image: :main-combined, :vX.Y.Z-combined"
      }
     ]
    },
@@ -2402,9 +2417,6 @@
    "depends_on": [
     "bridge-craftwork/Bridge-Classroom"
    ],
-   "recent_accomplishments": {
-    "commit_count": 2
-   },
    "next_steps": []
   },
   {
@@ -2420,11 +2432,11 @@
    "status": "active",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-09",
+    "last_commit": "2026-12-10",
     "days_since_last_commit": 0,
     "commits_last_30_days": 81,
-    "commits_total": 1478,
-    "loc": 49017,
+    "commits_total": 1483,
+    "loc": 49136,
     "top_languages": [
      "JavaScript",
      "Rust",
@@ -2433,8 +2445,13 @@
     "latest_release": null
    },
    "open_issues": {
-    "count": 32,
+    "count": 33,
     "newest": [
+     {
+      "number": 579,
+      "title": "Remove droplet IP and service details from CLAUDE.md",
+      "url": "https://github.com/bridge-craftwork/Bridge-Classroom/issues/579"
+     },
      {
       "number": 539,
       "title": "Solo practice bid meanings display when playing own card",
@@ -2454,11 +2471,6 @@
       "number": 428,
       "title": "Served (\"distributed\") table: bidder choice, labels and meanings",
       "url": "https://github.com/bridge-craftwork/Bridge-Classroom/issues/428"
-     },
-     {
-      "number": 427,
-      "title": "Play my convention card, both ways, with coverage warnings and bidding reports",
-      "url": "https://github.com/bridge-craftwork/Bridge-Classroom/issues/427"
      }
     ]
    },
@@ -2474,6 +2486,42 @@
     "bridge-craftwork/bridge-common-conventions",
     "bridge-craftwork/bridge-craftwork-platform"
    ],
+   "recent_accomplishments": {
+    "commits": [
+     {
+      "date": "2026-12-10",
+      "subject": "The stage: a turned page keeps its own shape; the pairing code fits its box"
+     },
+     {
+      "date": "2026-12-10",
+      "subject": "The stage: zoom and pan while presenting; the class sees the same region"
+     },
+     {
+      "date": "2026-12-10",
+      "subject": "Server tables: hover a bot's call to read what it means"
+     },
+     {
+      "date": "2026-12-09",
+      "subject": "The stage, web side: present a PDF + ink to the class; students see it on their page"
+     },
+     {
+      "date": "2026-12-07",
+      "subject": "Rusty v0.21.0 (rules 38)"
+     },
+     {
+      "date": "2026-12-07",
+      "subject": "Name the card-play bot CardBot, not BEN"
+     },
+     {
+      "date": "2026-12-02",
+      "subject": "Ingest: don't let a second extension's not-found end the hand-off"
+     },
+     {
+      "date": "2026-11-30",
+      "subject": "Seed card: words, not program codes; fix the system card in place"
+     }
+    ]
+   },
    "next_steps": [
     "Table console: lesson collections (toc.json-driven) as a deal source",
     "Table console: ?lin= launch parameter and a game-analysis launch button",
@@ -2812,15 +2860,15 @@
    "area": "bridge-teaching",
    "kind": "app",
    "tech": "Swift/SwiftUI iPadOS (PDFKit, PencilKit) + Vue in WKWebView",
-   "status": "recent",
+   "status": "active",
    "status_note": "In use for classroom teaching; Phases 1, 2, 5 built, Contract 5 reader and class broadcast working; personal/TestFlight distribution.",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-10-27",
-    "days_since_last_commit": 44,
+    "last_commit": "2026-12-10",
+    "days_since_last_commit": 0,
     "commits_last_30_days": 0,
-    "commits_total": 71,
-    "loc": 6694,
+    "commits_total": 72,
+    "loc": 7349,
     "top_languages": [
      "Swift",
      "JavaScript",
@@ -2906,6 +2954,16 @@
     ],
     "latest_release": null
    },
+   "open_issues": {
+    "count": 1,
+    "newest": [
+     {
+      "number": 8,
+      "title": "README and CLAUDE.md disagree on Phase 1 status",
+      "url": "https://github.com/bridge-craftwork/lesson-studio/issues/8"
+     }
+    ]
+   },
    "depends_on": [
     "bridge-craftwork/Bridge-Classroom",
     "bridge-craftwork/bridge-common-conventions"
@@ -2976,6 +3034,16 @@
     ],
     "latest_release": null
    },
+   "open_issues": {
+    "count": 1,
+    "newest": [
+     {
+      "number": 1,
+      "title": "Remove account and Apps Script deployment ID from CLAUDE.md",
+      "url": "https://github.com/bridge-craftwork/acbl-proxy/issues/1"
+     }
+    ]
+   },
    "depends_on": [],
    "next_steps": [],
    "docs": [
@@ -3003,11 +3071,11 @@
    "status_note": "Published on Chrome Web Store, Edge Add-ons and Firefox Add-ons (Fetch 1.1.0, DD 1.1.1).",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-09",
+    "last_commit": "2026-12-10",
     "days_since_last_commit": 0,
-    "commits_last_30_days": 55,
-    "commits_total": 320,
-    "loc": 19588,
+    "commits_last_30_days": 59,
+    "commits_total": 326,
+    "loc": 19732,
     "top_languages": [
      "JavaScript",
      "Shell",
@@ -3452,14 +3520,6 @@
     ],
     "commits": [
      {
-      "date": "2026-12-10",
-      "subject": "Offer the BC Solver shortcut as a one-tap iCloud install"
-     },
-     {
-      "date": "2026-12-10",
-      "subject": "Add a page on opening hands from BBO, including the BBO app on iOS"
-     },
-     {
       "date": "2026-12-09",
       "subject": "Open a board with no contract on the double-dummy par contract"
      },
@@ -3482,6 +3542,14 @@
      {
       "date": "2026-11-23",
       "subject": "--play-explicit, and leave contract parsing to bridge-types"
+     },
+     {
+      "date": "2026-11-23",
+      "subject": "Bring the wasm, ffi and python locks up to current bridge-encodings"
+     },
+     {
+      "date": "2026-11-23",
+      "subject": "Write [DoubleDummyPlay]: card-by-card analysis of a board's play"
      }
     ]
    },
@@ -3807,7 +3875,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-09",
-    "days_since_last_commit": 0,
+    "days_since_last_commit": 1,
     "commits_last_30_days": 16,
     "commits_total": 388,
     "loc": 38599,
@@ -4131,6 +4199,14 @@
     }
    },
    "depends_on": [],
+   "recent_accomplishments": {
+    "commits": [
+     {
+      "date": "2026-11-18",
+      "subject": "Deploy with the organization's Cloudflare token"
+     }
+    ]
+   },
    "next_steps": [],
    "docs": [
     {
@@ -4186,6 +4262,14 @@
     "newest": []
    },
    "depends_on": [],
+   "recent_accomplishments": {
+    "commits": [
+     {
+      "date": "2026-11-18",
+      "subject": "Deploy with the organization's Cloudflare token"
+     }
+    ]
+   },
    "next_steps": [],
    "docs": [
     {
@@ -4286,8 +4370,13 @@
     "latest_release": null
    },
    "open_issues": {
-    "count": 3,
+    "count": 4,
     "newest": [
+     {
+      "number": 33,
+      "title": "README status says 'not built yet' but the site is live",
+      "url": "https://github.com/bridge-craftwork/bridge-craftwork-site/issues/33"
+     },
      {
       "number": 4,
       "title": "Write a succession plan for the org's accounts and infrastructure",
@@ -4456,17 +4545,31 @@
     "last_commit": "2026-12-10",
     "days_since_last_commit": 0,
     "commits_last_30_days": 37,
-    "commits_total": 320,
-    "loc": 2642,
+    "commits_total": 321,
+    "loc": 2970,
     "top_languages": [
      "Python",
      "Shell"
     ],
     "latest_release": null
    },
+   "open_issues": {
+    "count": 1,
+    "newest": [
+     {
+      "number": 1,
+      "title": "Track repo doc cleanups found while building portfolio_summary.json",
+      "url": "https://github.com/harmonic-systems-home/Vibe-Dashboard/issues/1"
+     }
+    ]
+   },
    "depends_on": [],
    "recent_accomplishments": {
     "commits": [
+     {
+      "date": "2026-12-10",
+      "subject": "Add portfolio_summary.json: a small per-repo overview for planning assistants"
+     },
      {
       "date": "2026-11-28",
       "subject": "Header: show the update time under the title at every width; Chrome: unpublished items read as not yet live"
@@ -4494,10 +4597,6 @@
      {
       "date": "2026-11-23",
       "subject": "Apps tab: per-platform grid for Apple apps; serialize dashboard runs"
-     },
-     {
-      "date": "2026-11-23",
-      "subject": "Apps tab: a Rejected tile when any app is rejected; fix live URL"
      }
     ]
    },
@@ -4667,7 +4766,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-19",
-    "days_since_last_commit": 20,
+    "days_since_last_commit": 21,
     "commits_last_30_days": 2,
     "commits_total": 49,
     "loc": 3257,
@@ -4681,6 +4780,14 @@
    "depends_on": [
     "harmonic-systems-home/Justin-s-Pool-data"
    ],
+   "recent_accomplishments": {
+    "commits": [
+     {
+      "date": "2026-11-19",
+      "subject": "Deploy to Cloudflare with the org's Pages token"
+     }
+    ]
+   },
    "next_steps": [
     "Add pool volume and turnover data to the pump-energy table",
     "Schedule editor: keep pump Speed 1 and Speed 2 windows as separate entries",

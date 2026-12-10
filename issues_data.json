@@ -1,19 +1,54 @@
 {
-  "generated_at": "2026-12-10T10:08:26.918188+00:00",
+  "generated_at": "2026-12-10T19:34:44.911719+00:00",
   "stats": {
-    "total": 675,
-    "open": 141,
+    "total": 682,
+    "open": 148,
     "closed": 534,
-    "close_rate": 79,
-    "opened_last_30": 98,
+    "close_rate": 78,
+    "opened_last_30": 105,
     "closed_last_30": 63,
-    "opened_last_90": 191,
-    "closed_last_90": 153,
+    "opened_last_90": 190,
+    "closed_last_90": 149,
     "median_days_to_close": 0.4,
-    "median_open_age_days": 89.3,
-    "oldest_open_days": 268.8,
-    "repo_count": 24,
+    "median_open_age_days": 86.4,
+    "oldest_open_days": 269.2,
+    "repo_count": 28,
     "by_repo": {
+      "Vibe-Dashboard": {
+        "open": 1,
+        "closed": 0,
+        "total": 1
+      },
+      "bidbase": {
+        "open": 1,
+        "closed": 0,
+        "total": 1
+      },
+      "lesson-studio": {
+        "open": 1,
+        "closed": 0,
+        "total": 1
+      },
+      "bridge-common-conventions": {
+        "open": 28,
+        "closed": 48,
+        "total": 76
+      },
+      "bridge-craftwork-site": {
+        "open": 4,
+        "closed": 1,
+        "total": 5
+      },
+      "Bridge-Classroom": {
+        "open": 33,
+        "closed": 56,
+        "total": 89
+      },
+      "acbl-proxy": {
+        "open": 1,
+        "closed": 0,
+        "total": 1
+      },
       "Dealer3": {
         "open": 10,
         "closed": 47,
@@ -34,11 +69,6 @@
         "closed": 13,
         "total": 17
       },
-      "bridge-common-conventions": {
-        "open": 27,
-        "closed": 48,
-        "total": 75
-      },
       "bridge-rulebot": {
         "open": 1,
         "closed": 0,
@@ -53,11 +83,6 @@
         "open": 15,
         "closed": 279,
         "total": 294
-      },
-      "Bridge-Classroom": {
-        "open": 32,
-        "closed": 56,
-        "total": 88
       },
       "Baker-Bridge": {
         "open": 19,
@@ -93,11 +118,6 @@
         "open": 0,
         "closed": 18,
         "total": 18
-      },
-      "bridge-craftwork-site": {
-        "open": 3,
-        "closed": 1,
-        "total": 4
       },
       "rpdd-reader": {
         "open": 0,
@@ -150,7 +170,7 @@
       "full_name": "bridge-craftwork/Bridge-Classroom",
       "url": "https://github.com/bridge-craftwork/Bridge-Classroom",
       "external": false,
-      "open": 32,
+      "open": 33,
       "closed": 56
     },
     {
@@ -158,7 +178,7 @@
       "full_name": "bridge-craftwork/bridge-common-conventions",
       "url": "https://github.com/bridge-craftwork/bridge-common-conventions",
       "external": false,
-      "open": 27,
+      "open": 28,
       "closed": 48
     },
     {
@@ -242,20 +262,20 @@
       "closed": 3
     },
     {
+      "repo": "bridge-craftwork-site",
+      "full_name": "bridge-craftwork/bridge-craftwork-site",
+      "url": "https://github.com/bridge-craftwork/bridge-craftwork-site",
+      "external": false,
+      "open": 4,
+      "closed": 1
+    },
+    {
       "repo": "rpdd-library",
       "full_name": "bridge-craftwork/rpdd-library",
       "url": "https://github.com/bridge-craftwork/rpdd-library",
       "external": false,
       "open": 0,
       "closed": 5
-    },
-    {
-      "repo": "bridge-craftwork-site",
-      "full_name": "bridge-craftwork/bridge-craftwork-site",
-      "url": "https://github.com/bridge-craftwork/bridge-craftwork-site",
-      "external": false,
-      "open": 3,
-      "closed": 1
     },
     {
       "repo": "bbo-pbs",
@@ -271,6 +291,22 @@
       "url": "https://github.com/bridge-craftwork/bridge-table-service",
       "external": false,
       "open": 2,
+      "closed": 0
+    },
+    {
+      "repo": "acbl-proxy",
+      "full_name": "bridge-craftwork/acbl-proxy",
+      "url": "https://github.com/bridge-craftwork/acbl-proxy",
+      "external": false,
+      "open": 1,
+      "closed": 0
+    },
+    {
+      "repo": "bidbase",
+      "full_name": "bridge-craftwork/bidbase",
+      "url": "https://github.com/bridge-craftwork/bidbase",
+      "external": false,
+      "open": 1,
       "closed": 0
     },
     {
@@ -314,6 +350,14 @@
       "closed": 1
     },
     {
+      "repo": "lesson-studio",
+      "full_name": "bridge-craftwork/lesson-studio",
+      "url": "https://github.com/bridge-craftwork/lesson-studio",
+      "external": false,
+      "open": 1,
+      "closed": 0
+    },
+    {
       "repo": "rpdd-reader",
       "full_name": "bridge-craftwork/rpdd-reader",
       "url": "https://github.com/bridge-craftwork/rpdd-reader",
@@ -328,9 +372,115 @@
       "external": false,
       "open": 0,
       "closed": 1
+    },
+    {
+      "repo": "Vibe-Dashboard",
+      "full_name": "harmonic-systems-home/Vibe-Dashboard",
+      "url": "https://github.com/harmonic-systems-home/Vibe-Dashboard",
+      "external": false,
+      "open": 1,
+      "closed": 0
     }
   ],
   "issues": [
+    {
+      "repo": "Vibe-Dashboard",
+      "full_name": "harmonic-systems-home/Vibe-Dashboard",
+      "external": false,
+      "number": 1,
+      "title": "Track repo doc cleanups found while building portfolio_summary.json",
+      "state": "open",
+      "created_at": "2026-12-10T18:12:06Z",
+      "closed_at": null,
+      "url": "https://github.com/harmonic-systems-home/Vibe-Dashboard/issues/1",
+      "labels": [],
+      "comments": 0,
+      "author": "Rick-Wilson"
+    },
+    {
+      "repo": "bidbase",
+      "full_name": "bridge-craftwork/bidbase",
+      "external": false,
+      "number": 7,
+      "title": "CLAUDE.md intro still says the repo is private",
+      "state": "open",
+      "created_at": "2026-12-10T18:11:59Z",
+      "closed_at": null,
+      "url": "https://github.com/bridge-craftwork/bidbase/issues/7",
+      "labels": [],
+      "comments": 0,
+      "author": "Rick-Wilson"
+    },
+    {
+      "repo": "lesson-studio",
+      "full_name": "bridge-craftwork/lesson-studio",
+      "external": false,
+      "number": 8,
+      "title": "README and CLAUDE.md disagree on Phase 1 status",
+      "state": "open",
+      "created_at": "2026-12-10T18:11:58Z",
+      "closed_at": null,
+      "url": "https://github.com/bridge-craftwork/lesson-studio/issues/8",
+      "labels": [],
+      "comments": 0,
+      "author": "Rick-Wilson"
+    },
+    {
+      "repo": "bridge-common-conventions",
+      "full_name": "bridge-craftwork/bridge-common-conventions",
+      "external": false,
+      "number": 180,
+      "title": "README status says 'being set up' but PLAN.md shows phases 0\u20136 done",
+      "state": "open",
+      "created_at": "2026-12-10T18:11:57Z",
+      "closed_at": null,
+      "url": "https://github.com/bridge-craftwork/bridge-common-conventions/issues/180",
+      "labels": [],
+      "comments": 0,
+      "author": "Rick-Wilson"
+    },
+    {
+      "repo": "bridge-craftwork-site",
+      "full_name": "bridge-craftwork/bridge-craftwork-site",
+      "external": false,
+      "number": 33,
+      "title": "README status says 'not built yet' but the site is live",
+      "state": "open",
+      "created_at": "2026-12-10T18:11:54Z",
+      "closed_at": null,
+      "url": "https://github.com/bridge-craftwork/bridge-craftwork-site/issues/33",
+      "labels": [],
+      "comments": 0,
+      "author": "Rick-Wilson"
+    },
+    {
+      "repo": "Bridge-Classroom",
+      "full_name": "bridge-craftwork/Bridge-Classroom",
+      "external": false,
+      "number": 579,
+      "title": "Remove droplet IP and service details from CLAUDE.md",
+      "state": "open",
+      "created_at": "2026-12-10T18:11:52Z",
+      "closed_at": null,
+      "url": "https://github.com/bridge-craftwork/Bridge-Classroom/issues/579",
+      "labels": [],
+      "comments": 0,
+      "author": "Rick-Wilson"
+    },
+    {
+      "repo": "acbl-proxy",
+      "full_name": "bridge-craftwork/acbl-proxy",
+      "external": false,
+      "number": 1,
+      "title": "Remove account and Apps Script deployment ID from CLAUDE.md",
+      "state": "open",
+      "created_at": "2026-12-10T18:11:51Z",
+      "closed_at": null,
+      "url": "https://github.com/bridge-craftwork/acbl-proxy/issues/1",
+      "labels": [],
+      "comments": 0,
+      "author": "Rick-Wilson"
+    },
     {
       "repo": "Dealer3",
       "full_name": "bridge-craftwork/Dealer3",
