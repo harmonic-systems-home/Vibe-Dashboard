@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "lastComputedDate": "2026-12-11",
-  "totalUserPrompts": 24114,
+  "lastComputedDate": "2026-12-12",
+  "totalUserPrompts": 24549,
   "totalSessions": 534,
-  "totalToolCalls": 145484,
+  "totalToolCalls": 146253,
   "totalMessages": 147332,
   "firstSessionDate": "2025-12-29",
   "modelUsage": {
@@ -32,10 +32,10 @@
       "cacheCreationInputTokens": 4304353
     },
     "claude-opus-5-5": {
-      "inputTokens": 135650,
-      "outputTokens": 39262865,
-      "cacheReadInputTokens": 13375606472,
-      "cacheCreationInputTokens": 393441637
+      "inputTokens": 140380,
+      "outputTokens": 40567702,
+      "cacheReadInputTokens": 13796117715,
+      "cacheCreationInputTokens": 416370781
     },
     "claude-haiku-4-5-20251001": {
       "inputTokens": 26,
@@ -50,16 +50,22 @@
       "cacheCreationInputTokens": 4757478
     },
     "claude-haiku-5-5": {
-      "inputTokens": 190,
-      "outputTokens": 104253,
-      "cacheReadInputTokens": 1883971,
-      "cacheCreationInputTokens": 799627
+      "inputTokens": 232,
+      "outputTokens": 118135,
+      "cacheReadInputTokens": 3058168,
+      "cacheCreationInputTokens": 1015770
     },
     "claude-fable-5-2": {
       "inputTokens": 4450,
       "outputTokens": 1955817,
       "cacheReadInputTokens": 757125736,
       "cacheCreationInputTokens": 5216479
+    },
+    "claude-sonnet-5-5": {
+      "inputTokens": 2838,
+      "outputTokens": 799835,
+      "cacheReadInputTokens": 275919669,
+      "cacheCreationInputTokens": 23540851
     }
   },
   "dailyModelTokens": [
@@ -1083,10 +1089,45 @@
       "date": "2026-12-11",
       "tokensByModel": {
         "claude-opus-5-5": {
-          "inputTokens": 156,
-          "outputTokens": 45758,
-          "cacheReadInputTokens": 13211946,
-          "cacheCreationInputTokens": 1215765
+          "inputTokens": 4756,
+          "outputTokens": 1333430,
+          "cacheReadInputTokens": 427334798,
+          "cacheCreationInputTokens": 24093837
+        },
+        "claude-haiku-5-5": {
+          "inputTokens": 20,
+          "outputTokens": 10213,
+          "cacheReadInputTokens": 641906,
+          "cacheCreationInputTokens": 77969
+        },
+        "claude-sonnet-5-5": {
+          "inputTokens": 2436,
+          "outputTokens": 696697,
+          "cacheReadInputTokens": 229062111,
+          "cacheCreationInputTokens": 18656869
+        }
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "tokensByModel": {
+        "claude-opus-5-5": {
+          "inputTokens": 130,
+          "outputTokens": 17165,
+          "cacheReadInputTokens": 6388391,
+          "cacheCreationInputTokens": 51072
+        },
+        "claude-sonnet-5-5": {
+          "inputTokens": 402,
+          "outputTokens": 103138,
+          "cacheReadInputTokens": 46857558,
+          "cacheCreationInputTokens": 4883982
+        },
+        "claude-haiku-5-5": {
+          "inputTokens": 22,
+          "outputTokens": 3669,
+          "cacheReadInputTokens": 532291,
+          "cacheCreationInputTokens": 138174
         }
       }
     }
@@ -3002,36 +3043,42 @@
     },
     {
       "date": "2026-12-11",
-      "userPrompts": 9,
+      "userPrompts": 414,
       "sessionCount": 0,
-      "toolCallCount": 18
+      "toolCallCount": 761
+    },
+    {
+      "date": "2026-12-12",
+      "userPrompts": 30,
+      "sessionCount": 0,
+      "toolCallCount": 26
     }
   ],
   "hourCounts": {
-    "17": 386,
-    "13": 344,
+    "17": 389,
+    "13": 350,
     "22": 229,
-    "23": 172,
+    "23": 179,
     "7": 444,
     "8": 393,
     "10": 548,
-    "11": 492,
-    "12": 439,
+    "11": 500,
+    "12": 451,
     "14": 276,
     "15": 401,
     "16": 403,
     "19": 314,
-    "18": 366,
+    "18": 402,
     "20": 303,
-    "21": 208,
-    "3": 62,
-    "4": 137,
+    "21": 215,
+    "3": 70,
+    "4": 187,
     "5": 224,
     "6": 332,
-    "9": 386,
-    "0": 84,
-    "2": 48,
-    "1": 43
+    "9": 419,
+    "0": 102,
+    "2": 51,
+    "1": 55
   },
   "longestSession": {
     "sessionId": "0d69771c-a005-40c6-8b90-c8d8408025c7",
