@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T00:13:47.294414+00:00",
+ "generated_at": "2026-12-12T10:07:27.289825+00:00",
  "about": "Lightweight overview of every repository in the portfolio: what each project is, how they relate, current status, recent work and planned next steps. No daily time series; see the files listed under 'related_files' for those. Curated fields (description, area, kind, depends_on, docs, next_steps, priority, status overrides) come from portfolio_notes.json; everything else is regenerated daily.",
  "field_guide": {
   "status": "active = commit in last 14 days; recent = last 60; dormant = last year; inactive = older. A curated value overrides this.",
@@ -25,14 +25,14 @@
  "overview": "One developer's portfolio across three GitHub owners. Most of it (bridge-craftwork) is a contract-bridge ecosystem: Bridge Classroom, a browser-based teaching and practice app, sits on top of self-hosted services (dealer, double-dummy solver, table, seat, event parser, card PDF) running on one droplet configured in bridge-craftwork-platform; rusty-bidding-bot and bridge-common-conventions supply bidding logic and the shared convention vocabulary; convention-card and its BBO extensions handle convention cards; and Rust libraries (bridge-types, Bridge-Parsers, bridge-solver, Dealer3, bridge-wrangler, pbn-to-pdf) plus lesson repos turn deals into classroom handouts. harmonic-systems-home holds home automation and house projects, Apple apps (Kennit, IceQueue, BT label printing), astronomy tools and personal projects; Rick-Wilson is the personal account.",
  "priorities": [],
  "totals": {
-  "repos": 81,
+  "repos": 82,
   "by_status": {
-   "active": 25,
+   "active": 26,
    "dormant": 32,
    "recent": 23,
    "inactive": 1
   },
-  "total_loc": 508010,
+  "total_loc": 509803,
   "open_issues_public": 148
  },
  "current_focus": [
@@ -42,7 +42,7 @@
   },
   {
    "name": "rusty-bidding-bot",
-   "commits_last_30_days": 292
+   "commits_last_30_days": 302
   },
   {
    "name": "convention-card",
@@ -53,12 +53,12 @@
    "commits_last_30_days": 109
   },
   {
-   "name": "celestron-workbench",
-   "commits_last_30_days": 93
+   "name": "Bridge-Classroom",
+   "commits_last_30_days": 94
   },
   {
-   "name": "Bridge-Classroom",
-   "commits_last_30_days": 90
+   "name": "celestron-workbench",
+   "commits_last_30_days": 93
   },
   {
    "name": "Better-BBO-Convention-Card",
@@ -66,7 +66,11 @@
   },
   {
    "name": "bridge-classroom-fetch",
-   "commits_last_30_days": 61
+   "commits_last_30_days": 65
+  },
+  {
+   "name": "bridge-craftwork-site",
+   "commits_last_30_days": 38
   },
   {
    "name": "Vibe-Dashboard",
@@ -75,10 +79,6 @@
   {
    "name": "family-computing",
    "commits_last_30_days": 37
-  },
-  {
-   "name": "bridge-craftwork-site",
-   "commits_last_30_days": 36
   },
   {
    "name": "ice-queue",
@@ -219,7 +219,8 @@
   "uncategorized": {
    "label": "uncategorized",
    "repos": [
-    "zoom-sdk-trial"
+    "zoom-sdk-trial",
+    "zoom-tokens"
    ]
   }
  },
@@ -539,7 +540,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-08-05",
-    "days_since_last_commit": 127,
+    "days_since_last_commit": 128,
     "commits_last_30_days": 0,
     "commits_total": 11,
     "loc": 1295,
@@ -1015,7 +1016,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-09",
-    "days_since_last_commit": 1,
+    "days_since_last_commit": 2,
     "commits_last_30_days": 516,
     "commits_total": 1062,
     "loc": 10546,
@@ -1171,7 +1172,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-02-13",
-    "days_since_last_commit": 300,
+    "days_since_last_commit": 301,
     "commits_last_30_days": 0,
     "commits_total": 7,
     "loc": 724,
@@ -1259,7 +1260,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-30",
-    "days_since_last_commit": 41,
+    "days_since_last_commit": 42,
     "commits_last_30_days": 0,
     "commits_total": 5,
     "loc": 1575,
@@ -1290,7 +1291,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-05",
-    "days_since_last_commit": 5,
+    "days_since_last_commit": 6,
     "commits_last_30_days": 159,
     "commits_total": 484,
     "loc": 26012,
@@ -1556,9 +1557,9 @@
    "activity": {
     "last_commit": "2026-12-11",
     "days_since_last_commit": 0,
-    "commits_last_30_days": 292,
-    "commits_total": 961,
-    "loc": 79570,
+    "commits_last_30_days": 302,
+    "commits_total": 971,
+    "loc": 80084,
     "top_languages": [
      "Rust",
      "Python",
@@ -1637,6 +1638,22 @@
     "commits": [
      {
       "date": "2026-12-11",
+      "subject": "rbb adopt screen: o1 must pass on every scoring target of the run"
+     },
+     {
+      "date": "2026-12-11",
+      "subject": "rbb adopt: a two-stage screen by default (--full skips it)"
+     },
+     {
+      "date": "2026-12-11",
+      "subject": "Oracle mode (test only): read partner's actual hand in place of the auction's, exact or within N"
+     },
+     {
+      "date": "2026-12-11",
+      "subject": "rbb adopt --override REASON: Rick's call over a failing mechanical verdict"
+     },
+     {
+      "date": "2026-12-11",
       "subject": "rbb rescore: paired rescoring under several yardsticks, replacing the audit scripts"
      },
      {
@@ -1650,22 +1667,6 @@
      {
       "date": "2026-12-11",
       "subject": "Remove RESUME.md"
-     },
-     {
-      "date": "2026-12-11",
-      "subject": "RESUME.md: we.compete pause note (remove before merge)"
-     },
-     {
-      "date": "2026-12-11",
-      "subject": "we.compete, stage 3: CONTRACT.md term reference, LANGUAGE.md on enforcement and the forcing pass"
-     },
-     {
-      "date": "2026-12-11",
-      "subject": "we.compete, stage 2: the enforced answer in choose_from (E3)"
-     },
-     {
-      "date": "2026-12-11",
-      "subject": "we.compete: shared model pieces in their own module, for we.game"
      }
     ]
    },
@@ -1721,7 +1722,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 67,
+    "days_since_last_commit": 68,
     "commits_last_30_days": 0,
     "commits_total": 12,
     "loc": 60,
@@ -1959,7 +1960,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-02",
-    "days_since_last_commit": 99,
+    "days_since_last_commit": 100,
     "commits_last_30_days": 0,
     "commits_total": 13,
     "loc": 1722,
@@ -2020,7 +2021,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 67,
+    "days_since_last_commit": 68,
     "commits_last_30_days": 0,
     "commits_total": 18,
     "loc": 1246,
@@ -2060,9 +2061,9 @@
    "activity": {
     "last_commit": "2026-12-11",
     "days_since_last_commit": 0,
-    "commits_last_30_days": 12,
-    "commits_total": 87,
-    "loc": 8705,
+    "commits_last_30_days": 13,
+    "commits_total": 88,
+    "loc": 8801,
     "top_languages": [
      "Rust",
      "Shell",
@@ -2098,6 +2099,10 @@
     "commits": [
      {
       "date": "2026-12-11",
+      "subject": "The stage: a Screen focus and the class video's join details (#28)"
+     },
+     {
+      "date": "2026-12-11",
       "subject": "The stage: a focus the console sets, Present or Tables (#27)"
      },
      {
@@ -2123,10 +2128,6 @@
      {
       "date": "2026-12-09",
       "subject": "Docker: always rebuild the service crate over the cached stub"
-     },
-     {
-      "date": "2026-12-09",
-      "subject": "The stage: mirror the teacher's lesson pages and ink to a class session"
      }
     ]
    },
@@ -2421,7 +2422,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-23",
-    "days_since_last_commit": 48,
+    "days_since_last_commit": 49,
     "commits_last_30_days": 0,
     "commits_total": 24,
     "loc": 5021,
@@ -2452,9 +2453,9 @@
    "activity": {
     "last_commit": "2026-12-11",
     "days_since_last_commit": 0,
-    "commits_last_30_days": 90,
-    "commits_total": 1490,
-    "loc": 49186,
+    "commits_last_30_days": 94,
+    "commits_total": 1494,
+    "loc": 50201,
     "top_languages": [
      "JavaScript",
      "Rust",
@@ -2508,6 +2509,22 @@
     "commits": [
      {
       "date": "2026-12-11",
+      "subject": "Video check: save the class link (steps for this browser), and a Bridge Classroom header (#591)"
+     },
+     {
+      "date": "2026-12-11",
+      "subject": "A video check page for students, before class (#590)"
+     },
+     {
+      "date": "2026-12-11",
+      "subject": "Class video: labelled Mute / Stop video / Background / Share, Hide, and a faster start (#589)"
+     },
+     {
+      "date": "2026-12-11",
+      "subject": "Class video: Zoom cameras and a shared window, with Screen in the console's switch (#587)"
+     },
+     {
+      "date": "2026-12-11",
       "subject": "Pin bridge-components to bridge-gallery main (console PR #1 merged) (#586)"
      },
      {
@@ -2521,22 +2538,6 @@
      {
       "date": "2026-12-10",
       "subject": "The stage: smooth edges on pressure ink (outline the stroke, smooth the width) (#583)"
-     },
-     {
-      "date": "2026-12-10",
-      "subject": "The stage: draw the presenter's pen pressure, thick to thin (#582)"
-     },
-     {
-      "date": "2026-12-10",
-      "subject": "The stage: a landscape view shows the page in its own shape, not squashed into the frame (#581)"
-     },
-     {
-      "date": "2026-12-10",
-      "subject": "The stage: viewers take the presenter's region, shaped like their screen (#580)"
-     },
-     {
-      "date": "2026-12-10",
-      "subject": "The stage: a turned page keeps its own shape; the pairing code fits its box"
      }
     ]
    },
@@ -2590,7 +2591,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-05",
-    "days_since_last_commit": 35,
+    "days_since_last_commit": 36,
     "commits_last_30_days": 0,
     "commits_total": 398,
     "loc": 0,
@@ -2650,7 +2651,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 67,
+    "days_since_last_commit": 68,
     "commits_last_30_days": 0,
     "commits_total": 35,
     "loc": 4371,
@@ -2842,7 +2843,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-14",
-    "days_since_last_commit": 87,
+    "days_since_last_commit": 88,
     "commits_last_30_days": 0,
     "commits_total": 14,
     "loc": 0,
@@ -2882,10 +2883,10 @@
    "status_note": "In use for classroom teaching; Phases 1, 2, 5 built, Contract 5 reader and class broadcast working; personal/TestFlight distribution.",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-10",
-    "days_since_last_commit": 1,
-    "commits_last_30_days": 3,
-    "commits_total": 74,
+    "last_commit": "2026-12-11",
+    "days_since_last_commit": 0,
+    "commits_last_30_days": 4,
+    "commits_total": 75,
     "loc": 7456,
     "top_languages": [
      "Swift",
@@ -2911,6 +2912,10 @@
    ],
    "recent_accomplishments": {
     "commits": [
+     {
+      "date": "2026-12-11",
+      "subject": "Pairing: point to the console's new 📱 Pair iPad… button (#8)"
+     },
      {
       "date": "2026-12-10",
       "subject": "Present: ink follows the drawn curve and keeps the Pencil's pressure (#7)"
@@ -3050,7 +3055,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 67,
+    "days_since_last_commit": 68,
     "commits_last_30_days": 0,
     "commits_total": 6,
     "loc": 975,
@@ -3097,10 +3102,10 @@
    "status_note": "Published on Chrome Web Store, Edge Add-ons and Firefox Add-ons (Fetch 1.1.0, DD 1.1.1).",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-10",
-    "days_since_last_commit": 1,
-    "commits_last_30_days": 61,
-    "commits_total": 326,
+    "last_commit": "2026-12-11",
+    "days_since_last_commit": 0,
+    "commits_last_30_days": 65,
+    "commits_total": 330,
     "loc": 19732,
     "top_languages": [
      "JavaScript",
@@ -3124,7 +3129,7 @@
      "platforms": [
       "macOS"
      ],
-     "version": "1.1.0",
+     "version": "1.1.1",
      "status": "Released · update pending"
     }
    ],
@@ -3134,6 +3139,18 @@
    ],
    "recent_accomplishments": {
     "commits": [
+     {
+      "date": "2026-12-11",
+      "subject": "Declare no non-exempt encryption in both Safari apps"
+     },
+     {
+      "date": "2026-12-11",
+      "subject": "DD: Mac 1.1.0 approved, 1.1.1 uploaded"
+     },
+     {
+      "date": "2026-12-11",
+      "subject": "DD 1.1.1 for the Mac App Store"
+     },
      {
       "date": "2026-12-10",
       "subject": "DD 1.1.1: published on Chrome and Firefox"
@@ -3153,18 +3170,6 @@
      {
       "date": "2026-12-09",
       "subject": "Bridge Craftwork DD 1.1.1 for Chrome, Edge and Firefox: click-to-trick in card-by-card mode"
-     },
-     {
-      "date": "2026-12-09",
-      "subject": "Revert the animation tip: jumps are quick with animation on"
-     },
-     {
-      "date": "2026-12-09",
-      "subject": "DD: a one-time tip to turn BBO's animation off, when it slows a jump"
-     },
-     {
-      "date": "2026-12-09",
-      "subject": "DD: click-to-trick works with BBO's Advance card by card"
      }
     ]
    },
@@ -3309,7 +3314,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-02",
-    "days_since_last_commit": 8,
+    "days_since_last_commit": 9,
     "commits_last_30_days": 5,
     "commits_total": 178,
     "loc": 1859,
@@ -3788,7 +3793,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-05",
-    "days_since_last_commit": 66,
+    "days_since_last_commit": 67,
     "commits_last_30_days": 0,
     "commits_total": 1,
     "loc": 45,
@@ -3814,7 +3819,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-30",
-    "days_since_last_commit": 10,
+    "days_since_last_commit": 11,
     "commits_last_30_days": 30,
     "commits_total": 35,
     "loc": 364,
@@ -3851,7 +3856,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 67,
+    "days_since_last_commit": 68,
     "commits_last_30_days": 0,
     "commits_total": 6,
     "loc": 2330,
@@ -4066,7 +4071,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-02",
-    "days_since_last_commit": 99,
+    "days_since_last_commit": 100,
     "commits_last_30_days": 0,
     "commits_total": 31,
     "loc": 13310,
@@ -4112,7 +4117,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-23",
-    "days_since_last_commit": 17,
+    "days_since_last_commit": 18,
     "commits_last_30_days": 8,
     "commits_total": 233,
     "loc": 20853,
@@ -4384,10 +4389,10 @@
    "status_note": "Live; PLAN phases 3-4 done (2026-09-01), documentation phases still open.",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-11-28",
-    "days_since_last_commit": 12,
-    "commits_last_30_days": 36,
-    "commits_total": 86,
+    "last_commit": "2026-12-11",
+    "days_since_last_commit": 0,
+    "commits_last_30_days": 38,
+    "commits_total": 88,
     "loc": 311,
     "top_languages": [
      "JavaScript",
@@ -4432,6 +4437,10 @@
    "recent_accomplishments": {
     "commits": [
      {
+      "date": "2026-12-11",
+      "subject": "DD: link the Mac App Store listing"
+     },
+     {
       "date": "2026-11-28",
       "subject": "BBO CC page: the formats the card editor exports; editor docs caught up"
      },
@@ -4458,10 +4467,6 @@
      {
       "date": "2026-11-28",
       "subject": "BBO CC: install button for Chrome, now live"
-     },
-     {
-      "date": "2026-11-28",
-      "subject": "BBO CC: install button for Edge, now live"
      }
     ]
    },
@@ -4502,7 +4507,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-07",
-    "days_since_last_commit": 3,
+    "days_since_last_commit": 4,
     "commits_last_30_days": 10,
     "commits_total": 10,
     "loc": 0,
@@ -4568,10 +4573,10 @@
    "status_note": "Live at harmonic-systems-home.github.io/Vibe-Dashboard, updated daily.",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-11",
+    "last_commit": "2026-12-12",
     "days_since_last_commit": 0,
     "commits_last_30_days": 38,
-    "commits_total": 322,
+    "commits_total": 323,
     "loc": 2970,
     "top_languages": [
      "Python",
@@ -4656,7 +4661,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-10",
-    "days_since_last_commit": 0,
+    "days_since_last_commit": 1,
     "commits_last_30_days": 37,
     "commits_total": 96,
     "loc": 1612,
@@ -4723,7 +4728,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-07",
-    "days_since_last_commit": 3,
+    "days_since_last_commit": 4,
     "commits_last_30_days": 15,
     "commits_total": 63,
     "loc": 1337,
@@ -4757,7 +4762,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-10",
-    "days_since_last_commit": 0,
+    "days_since_last_commit": 1,
     "commits_last_30_days": 12,
     "commits_total": 110,
     "loc": 10112,
@@ -5008,7 +5013,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-10",
-    "days_since_last_commit": 61,
+    "days_since_last_commit": 62,
     "commits_last_30_days": 0,
     "commits_total": 9,
     "loc": 0,
@@ -5100,7 +5105,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-08-24",
-    "days_since_last_commit": 108,
+    "days_since_last_commit": 109,
     "commits_last_30_days": 0,
     "commits_total": 30,
     "loc": 618,
@@ -5127,10 +5132,10 @@
    "status": "active",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-10",
+    "last_commit": "2026-12-11",
     "days_since_last_commit": 0,
-    "commits_last_30_days": 1,
-    "commits_total": 1,
+    "commits_last_30_days": 2,
+    "commits_total": 2,
     "loc": 461,
     "top_languages": [
      "JavaScript",
@@ -5141,7 +5146,34 @@
    },
    "depends_on": [],
    "recent_accomplishments": {
-    "commit_count": 1
+    "commit_count": 2
+   },
+   "next_steps": []
+  },
+  {
+   "name": "zoom-tokens",
+   "full_name": "bridge-craftwork/zoom-tokens",
+   "url": "https://github.com/bridge-craftwork/zoom-tokens",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "tech": "JavaScript",
+   "status": "active",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-12-11",
+    "days_since_last_commit": 0,
+    "commits_last_30_days": 2,
+    "commits_total": 2,
+    "loc": 168,
+    "top_languages": [
+     "JavaScript"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [],
+   "recent_accomplishments": {
+    "commit_count": 2
    },
    "next_steps": []
   }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:13:08.616611+00:00",
+  "generated_at": "2026-12-12T10:06:53.481767+00:00",
   "count": 11,
   "apps": [
     {
@@ -96,7 +96,7 @@
       "repo": "lesson-stage",
       "full_name": "bridge-craftwork/lesson-stage",
       "url": "https://github.com/bridge-craftwork/lesson-stage",
-      "last_commit": "2026-12-10T15:08:14-08:00",
+      "last_commit": "2026-12-11T16:31:24-08:00",
       "manifest": {},
       "bundle_id": "com.popperbiz.LessonStage",
       "version": "0.1.0",
@@ -505,7 +505,7 @@
       "repo": "bridge-classroom-fetch",
       "full_name": "bridge-craftwork/bridge-classroom-fetch",
       "url": "https://github.com/bridge-craftwork/bridge-classroom-fetch",
-      "last_commit": "2026-12-10T04:28:25-08:00",
+      "last_commit": "2026-12-11T20:43:30-08:00",
       "manifest": {},
       "bundle_id": "org.bridge-classroom.bridge-classroom-fetch",
       "version": "1.1.0",
@@ -605,10 +605,10 @@
       "repo": "bridge-classroom-fetch",
       "full_name": "bridge-craftwork/bridge-classroom-fetch",
       "url": "https://github.com/bridge-craftwork/bridge-classroom-fetch",
-      "last_commit": "2026-12-10T04:28:25-08:00",
+      "last_commit": "2026-12-11T20:43:30-08:00",
       "manifest": {},
       "bundle_id": "org.bridge-classroom.bridge-craftwork-dd",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "build": "1",
       "platforms": [
         "macOS"
@@ -632,11 +632,24 @@
             "macOS"
           ]
         },
-        "pending": null,
+        "pending": {
+          "version": "1.1.1",
+          "state": "WAITING_FOR_REVIEW",
+          "label": "Waiting for Review",
+          "category": "review",
+          "platforms": [
+            "macOS"
+          ]
+        },
         "by_platform": {
           "macOS": {
             "live": "1.1.0",
-            "pending": null
+            "pending": {
+              "version": "1.1.1",
+              "state": "WAITING_FOR_REVIEW",
+              "label": "Waiting for Review",
+              "category": "review"
+            }
           }
         },
         "url": "https://apps.apple.com/app/id6838192935"
@@ -647,9 +660,12 @@
       },
       "apple_platforms": {
         "macOS": {
-          "state": "live",
+          "state": "update",
           "live": "1.1.0",
-          "pending": null,
+          "pending": {
+            "version": "1.1.1",
+            "label": "Waiting for Review"
+          },
           "url": "https://apps.apple.com/app/id6838192935"
         }
       },
@@ -669,9 +685,12 @@
           "url": "https://chromewebstore.google.com/detail/afaopnjobibdnpfaplcfemliaoejpjgl"
         },
         "safari": {
-          "state": "live",
+          "state": "update",
           "live": "1.1.0",
-          "pending": null,
+          "pending": {
+            "version": "1.1.1",
+            "label": "Waiting for Review"
+          },
           "url": "https://apps.apple.com/app/id6838192935"
         },
         "firefox": {
