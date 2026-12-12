@@ -1,19 +1,29 @@
 {
-  "generated_at": "2026-12-12T10:07:27.166556+00:00",
+  "generated_at": "2026-12-12T23:01:47.096544+00:00",
   "stats": {
-    "total": 682,
-    "open": 148,
+    "total": 685,
+    "open": 151,
     "closed": 534,
     "close_rate": 78,
-    "opened_last_30": 105,
+    "opened_last_30": 108,
     "closed_last_30": 63,
-    "opened_last_90": 177,
+    "opened_last_90": 180,
     "closed_last_90": 129,
     "median_days_to_close": 0.4,
-    "median_open_age_days": 88.0,
-    "oldest_open_days": 270.8,
+    "median_open_age_days": 83.8,
+    "oldest_open_days": 271.4,
     "repo_count": 28,
     "by_repo": {
+      "Dealer3": {
+        "open": 11,
+        "closed": 47,
+        "total": 58
+      },
+      "Bridge-Classroom": {
+        "open": 35,
+        "closed": 56,
+        "total": 91
+      },
       "Vibe-Dashboard": {
         "open": 1,
         "closed": 0,
@@ -39,20 +49,10 @@
         "closed": 1,
         "total": 5
       },
-      "Bridge-Classroom": {
-        "open": 33,
-        "closed": 56,
-        "total": 89
-      },
       "acbl-proxy": {
         "open": 1,
         "closed": 0,
         "total": 1
-      },
-      "Dealer3": {
-        "open": 10,
-        "closed": 47,
-        "total": 57
       },
       "rusty-bidding-bot": {
         "open": 4,
@@ -170,7 +170,7 @@
       "full_name": "bridge-craftwork/Bridge-Classroom",
       "url": "https://github.com/bridge-craftwork/Bridge-Classroom",
       "external": false,
-      "open": 33,
+      "open": 35,
       "closed": 56
     },
     {
@@ -186,7 +186,7 @@
       "full_name": "bridge-craftwork/Dealer3",
       "url": "https://github.com/bridge-craftwork/Dealer3",
       "external": false,
-      "open": 10,
+      "open": 11,
       "closed": 47
     },
     {
@@ -383,6 +383,48 @@
     }
   ],
   "issues": [
+    {
+      "repo": "Dealer3",
+      "full_name": "bridge-craftwork/Dealer3",
+      "external": false,
+      "number": 147,
+      "title": "Frequency charts: cumulative ('n or more' / 'n or less') per axis",
+      "state": "open",
+      "created_at": "2026-12-12T17:34:52Z",
+      "closed_at": null,
+      "url": "https://github.com/bridge-craftwork/Dealer3/issues/147",
+      "labels": [],
+      "comments": 0,
+      "author": "Rick-Wilson"
+    },
+    {
+      "repo": "Bridge-Classroom",
+      "full_name": "bridge-craftwork/Bridge-Classroom",
+      "external": false,
+      "number": 595,
+      "title": "Class handouts: download the PDFs shown in class, and an option to get them automatically each week",
+      "state": "open",
+      "created_at": "2026-12-12T17:12:02Z",
+      "closed_at": null,
+      "url": "https://github.com/bridge-craftwork/Bridge-Classroom/issues/595",
+      "labels": [],
+      "comments": 0,
+      "author": "Rick-Wilson"
+    },
+    {
+      "repo": "Bridge-Classroom",
+      "full_name": "bridge-craftwork/Bridge-Classroom",
+      "external": false,
+      "number": 593,
+      "title": "Class video early room: a teacher setting for when it opens",
+      "state": "open",
+      "created_at": "2026-12-12T17:02:39Z",
+      "closed_at": null,
+      "url": "https://github.com/bridge-craftwork/Bridge-Classroom/issues/593",
+      "labels": [],
+      "comments": 0,
+      "author": "Rick-Wilson"
+    },
     {
       "repo": "Vibe-Dashboard",
       "full_name": "harmonic-systems-home/Vibe-Dashboard",
