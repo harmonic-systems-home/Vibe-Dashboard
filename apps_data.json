@@ -1,66 +1,7 @@
 {
-  "generated_at": "2026-12-12T23:01:10.443120+00:00",
+  "generated_at": "2026-12-13T10:08:51.212864+00:00",
   "count": 11,
   "apps": [
-    {
-      "name": "ImuLogger",
-      "repo": "celestron-workbench",
-      "full_name": "harmonic-systems-home/celestron-workbench",
-      "url": "https://github.com/harmonic-systems-home/celestron-workbench",
-      "last_commit": "2026-11-23T10:16:19-08:00",
-      "manifest": {},
-      "bundle_id": "com.popperbiz.ImuLogger",
-      "version": "0.1.0",
-      "build": "1",
-      "platforms": [
-        "iOS"
-      ],
-      "icon": null,
-      "xcodeproj": "ios/ImuLogger/ImuLogger.xcodeproj",
-      "readiness": {
-        "icon": false,
-        "asc_registered": false,
-        "testflight": false,
-        "screenshots": false,
-        "metadata": false
-      },
-      "store": null,
-      "testflight": null,
-      "status": {
-        "label": "Development",
-        "category": "development"
-      }
-    },
-    {
-      "name": "Moon Mosaic",
-      "repo": "celestron-workbench",
-      "full_name": "harmonic-systems-home/celestron-workbench",
-      "url": "https://github.com/harmonic-systems-home/celestron-workbench",
-      "last_commit": "2026-11-23T10:16:19-08:00",
-      "manifest": {},
-      "bundle_id": "com.popperbiz.MoonMosaic",
-      "version": "0.1.0",
-      "build": null,
-      "platforms": [
-        "macOS"
-      ],
-      "icon": "app_icons/celestron-workbench-Moon-Mosaic.png",
-      "xcodeproj": null,
-      "readiness": {
-        "icon": true,
-        "asc_registered": false,
-        "testflight": false,
-        "screenshots": false,
-        "metadata": false
-      },
-      "path": "macos/MoonMosaic",
-      "store": null,
-      "testflight": null,
-      "status": {
-        "label": "Development",
-        "category": "development"
-      }
-    },
     {
       "name": "BridgeViewer",
       "repo": "bridge-viewer",
@@ -113,6 +54,65 @@
         "screenshots": false,
         "metadata": false
       },
+      "store": null,
+      "testflight": null,
+      "status": {
+        "label": "Development",
+        "category": "development"
+      }
+    },
+    {
+      "name": "ImuLogger",
+      "repo": "celestron-workbench",
+      "full_name": "harmonic-systems-home/celestron-workbench",
+      "url": "https://github.com/harmonic-systems-home/celestron-workbench",
+      "last_commit": "2026-12-12T19:51:54-08:00",
+      "manifest": {},
+      "bundle_id": "com.popperbiz.ImuLogger",
+      "version": "0.1.0",
+      "build": "1",
+      "platforms": [
+        "iOS"
+      ],
+      "icon": null,
+      "xcodeproj": "ios/ImuLogger/ImuLogger.xcodeproj",
+      "readiness": {
+        "icon": false,
+        "asc_registered": false,
+        "testflight": false,
+        "screenshots": false,
+        "metadata": false
+      },
+      "store": null,
+      "testflight": null,
+      "status": {
+        "label": "Development",
+        "category": "development"
+      }
+    },
+    {
+      "name": "Moon Mosaic",
+      "repo": "celestron-workbench",
+      "full_name": "harmonic-systems-home/celestron-workbench",
+      "url": "https://github.com/harmonic-systems-home/celestron-workbench",
+      "last_commit": "2026-12-12T19:51:54-08:00",
+      "manifest": {},
+      "bundle_id": "com.popperbiz.MoonMosaic",
+      "version": "0.1.0",
+      "build": null,
+      "platforms": [
+        "macOS"
+      ],
+      "icon": "app_icons/celestron-workbench-Moon-Mosaic.png",
+      "xcodeproj": null,
+      "readiness": {
+        "icon": true,
+        "asc_registered": false,
+        "testflight": false,
+        "screenshots": false,
+        "metadata": false
+      },
+      "path": "macos/MoonMosaic",
       "store": null,
       "testflight": null,
       "status": {
