@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T10:09:26.889248+00:00",
+ "generated_at": "2026-12-13T22:39:02.514973+00:00",
  "about": "Lightweight overview of every repository in the portfolio: what each project is, how they relate, current status, recent work and planned next steps. No daily time series; see the files listed under 'related_files' for those. Curated fields (description, area, kind, depends_on, docs, next_steps, priority, status overrides) come from portfolio_notes.json; everything else is regenerated daily.",
  "field_guide": {
   "status": "active = commit in last 14 days; recent = last 60; dormant = last year; inactive = older. A curated value overrides this.",
@@ -27,22 +27,22 @@
  "totals": {
   "repos": 82,
   "by_status": {
-   "active": 27,
+   "recent": 24,
    "dormant": 32,
-   "recent": 22,
+   "active": 25,
    "inactive": 1
   },
-  "total_loc": 513939,
+  "total_loc": 520070,
   "open_issues_public": 152
  },
  "current_focus": [
   {
    "name": "bridge-common-conventions",
-   "commits_last_30_days": 653
+   "commits_last_30_days": 674
   },
   {
    "name": "rusty-bidding-bot",
-   "commits_last_30_days": 322
+   "commits_last_30_days": 328
   },
   {
    "name": "convention-card",
@@ -235,12 +235,12 @@
    "area": "apps",
    "kind": "browser-extension",
    "tech": "JavaScript (Manifest V3 Chrome extension)",
-   "status": "active",
+   "status": "recent",
    "status_note": "Early version (0.1.0).",
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-28",
-    "days_since_last_commit": 14,
+    "days_since_last_commit": 15,
     "commits_last_30_days": 3,
     "commits_total": 3,
     "loc": 898,
@@ -288,11 +288,11 @@
    "area": "apps",
    "kind": "app",
    "tech": "Swift/SwiftUI (iOS/iPadOS/macOS) + Rust FFI xcframework",
-   "status": "active",
+   "status": "recent",
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-28",
-    "days_since_last_commit": 14,
+    "days_since_last_commit": 15,
     "commits_last_30_days": 18,
     "commits_total": 38,
     "loc": 3204,
@@ -449,7 +449,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-23",
-    "days_since_last_commit": 19,
+    "days_since_last_commit": 20,
     "commits_last_30_days": 32,
     "commits_total": 53,
     "loc": 8183,
@@ -492,7 +492,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-23",
-    "days_since_last_commit": 19,
+    "days_since_last_commit": 20,
     "commits_last_30_days": 1,
     "commits_total": 166,
     "loc": 11232,
@@ -589,7 +589,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-26",
-    "days_since_last_commit": 47,
+    "days_since_last_commit": 48,
     "commits_last_30_days": 0,
     "commits_total": 70,
     "loc": 5531,
@@ -620,7 +620,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-16",
-    "days_since_last_commit": 26,
+    "days_since_last_commit": 27,
     "commits_last_30_days": 2,
     "commits_total": 2,
     "loc": 854,
@@ -787,7 +787,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-03-08",
-    "days_since_last_commit": 279,
+    "days_since_last_commit": 280,
     "commits_last_30_days": 0,
     "commits_total": 7,
     "loc": 1049,
@@ -939,7 +939,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-17",
-    "days_since_last_commit": 56,
+    "days_since_last_commit": 57,
     "commits_last_30_days": 0,
     "commits_total": 15,
     "loc": 10822,
@@ -1015,11 +1015,11 @@
    "status_note": "Phases 0-7 done (cut-over Nov 2026); pack is live and read by the card tools and engine. README still says 'being set up'.",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-12",
+    "last_commit": "2026-12-13",
     "days_since_last_commit": 0,
-    "commits_last_30_days": 653,
-    "commits_total": 1199,
-    "loc": 11025,
+    "commits_last_30_days": 674,
+    "commits_total": 1233,
+    "loc": 11062,
     "top_languages": [
      "TOML",
      "Python",
@@ -1091,36 +1091,36 @@
     ],
     "commits": [
      {
+      "date": "2026-12-13",
+      "subject": "Engine pin: rbb #156 merge (3ea0ce4), keycards_assume_high and the Brill-GIB-BBO card"
+     },
+     {
+      "date": "2026-12-13",
+      "subject": "Engine pin: rbb #154 merge (9003cc8), the slam primitive"
+     },
+     {
+      "date": "2026-12-13",
+      "subject": "RKCB: the asker's choice after an ambiguous answer is the engine's we.keycards_assume_high; the bar_* tuning keys and params removed; keycards-fit.txt (keycard odds on fit deals) and its builder"
+     },
+     {
+      "date": "2026-12-12",
+      "subject": "Family 1 slice 1: restore the two responder-rebids.test expectations (forced 2NT after the reverse)"
+     },
+     {
+      "date": "2026-12-12",
+      "subject": "Family 1 slice 1: keep points>=13 on the two responder rules that also apply after a reverse (strength>=game is 11 there)"
+     },
+     {
+      "date": "2026-12-12",
+      "subject": "RKCB: 1x P 1M P 4M asks on worth_yes only, not worth_ask (slam-site A/B: +99.9 IMPs)"
+     },
+     {
+      "date": "2026-12-12",
+      "subject": "gazzilli.test: 1H-1S with 19 support points now bids 4S (18+ support points with 15+ HCP, Rick 2026-12-12)"
+     },
+     {
       "date": "2026-12-12",
       "subject": "Precision responses test: restore dealer N for the natural section (lost with the Rowberg block)"
-     },
-     {
-      "date": "2026-12-12",
-      "subject": "Migration: notrump.stayman.slam_tries as stayman:slam_tries (the alerts name it; the card library could not resolve it)"
-     },
-     {
-      "date": "2026-12-12",
-      "subject": "Precision: leave the Rowberg material out of the release (kept on precision-rowberg)"
-     },
-     {
-      "date": "2026-12-12",
-      "subject": "RKCB: roman_keycard.self_correct (always | unless_strong | never) and self_correct_floor, with the old-card migration names (Rick 2026-12-12)"
-     },
-     {
-      "date": "2026-12-12",
-      "subject": "Precision: two_nt_opening field (smp default, smp_19_20, bba), notrump rebids after 1C-1D, tests, notes"
-     },
-     {
-      "date": "2026-12-12",
-      "subject": "Precision 2NT: tests and notes for a five-card major in the 20-21 balanced opening (Rick 2026-12-12; Neill p. 12, 90)"
-     },
-     {
-      "date": "2026-12-12",
-      "subject": "CRASH over a strong 1C (Bridge Bum, original version)"
-     },
-     {
-      "date": "2026-12-12",
-      "subject": "Mathe notes: the measurement"
      }
     ]
    },
@@ -1221,7 +1221,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-01-31",
-    "days_since_last_commit": 315,
+    "days_since_last_commit": 316,
     "commits_last_30_days": 0,
     "commits_total": 4,
     "loc": 1295,
@@ -1290,11 +1290,11 @@
    "status_note": "Phases 0-4 of the migration done; editor live at bridge-craftwork.com/card/ (v0.62.0)",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-12",
+    "last_commit": "2026-12-13",
     "days_since_last_commit": 0,
     "commits_last_30_days": 172,
-    "commits_total": 497,
-    "loc": 26039,
+    "commits_total": 499,
+    "loc": 26040,
     "top_languages": [
      "JavaScript",
      "Rust",
@@ -1380,6 +1380,10 @@
     ],
     "commits": [
      {
+      "date": "2026-12-13",
+      "subject": "bbsa map: a Precision card plays precision_2d:shapes = with_4315 (BBA opens 2D on 4315 and 3415; Rick 2026-12-13)"
+     },
+     {
       "date": "2026-12-12",
       "subject": "0.63.0: Precision card fields, roman_keycard.self_correct, the passed-hand and stayman:slam_tries migrations (pack rules number 41)"
      },
@@ -1406,10 +1410,6 @@
      {
       "date": "2026-12-12",
       "subject": "RKCB self_correct: migration case and schema-2 field, spec/pack.json synced from the pack's rkc-field-only (bottom-review e37967b plus the field)"
-     },
-     {
-      "date": "2026-12-12",
-      "subject": "bbsa map: a BBA Precision card plays two_nt_opening = bba"
      }
     ]
    },
@@ -1466,7 +1466,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-23",
-    "days_since_last_commit": 19,
+    "days_since_last_commit": 20,
     "commits_last_30_days": 4,
     "commits_total": 91,
     "loc": 9822,
@@ -1555,19 +1555,19 @@
    "status_note": "v0.20.0; conventions-first 'practice my card' focus; no end users yet beyond the Brill robot.",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-12",
+    "last_commit": "2026-12-13",
     "days_since_last_commit": 0,
-    "commits_last_30_days": 322,
-    "commits_total": 991,
-    "loc": 80594,
+    "commits_last_30_days": 328,
+    "commits_total": 1027,
+    "loc": 86629,
     "top_languages": [
      "Rust",
      "Python",
      "JavaScript"
     ],
     "latest_release": {
-     "tag": "v0.22.1",
-     "date": "2026-12-12"
+     "tag": "v0.24.0",
+     "date": "2026-12-13"
     }
    },
    "open_issues": {
@@ -1615,6 +1615,14 @@
     ],
     "releases": [
      {
+      "tag": "v0.24.0",
+      "date": "2026-12-13"
+     },
+     {
+      "tag": "v0.23.0",
+      "date": "2026-12-13"
+     },
+     {
       "tag": "v0.22.1",
       "date": "2026-12-12"
      },
@@ -1625,48 +1633,40 @@
      {
       "tag": "v0.21.0",
       "date": "2026-12-07"
-     },
-     {
-      "tag": "v0.20.0",
-      "date": "2026-12-05"
-     },
-     {
-      "tag": "v0.19.0",
-      "date": "2026-11-20"
      }
     ],
     "commits": [
      {
-      "date": "2026-12-12",
-      "subject": "Brill dashboard data through 2026-12-12"
+      "date": "2026-12-13",
+      "subject": "ROADMAP: releases A and B (rbb v0.23.0, v0.24.0), what waits for the next release, slam status"
      },
      {
-      "date": "2026-12-12",
-      "subject": "WORKFLOW 5: narrow changes on targeted deals, BEN no longer a gate, migrations judged no worse (Rick 2026-12-12)"
+      "date": "2026-12-13",
+      "subject": "Test cases: an ew-card line gives East-West a different card"
      },
      {
-      "date": "2026-12-12",
-      "subject": "bid_rules test: Stayman's 2C rule starts on line 43 in rules number 41"
+      "date": "2026-12-13",
+      "subject": "Engine: me.named(x) and me.opened are public history, not hand terms"
      },
      {
-      "date": "2026-12-12",
-      "subject": "Pin bridge-card v0.63.0 (tagged) and sync pack/pack.json to the published snapshot, rules number 41 (bridge-common-conventions dcf112a)"
+      "date": "2026-12-13",
+      "subject": "0.24.0: rules number 42 compiled in (slam-site, keycard asker, family 1 refactor); keycards_assume_high, the fit keycard table, the Brill-GIB-BBO card (#156)"
      },
      {
-      "date": "2026-12-12",
-      "subject": "Pin move (draft): bridge-card v0.63.0 (placeholder tag) and a pre-release pack sync from release-precision 054167e (rules number 216)"
+      "date": "2026-12-13",
+      "subject": "Standard-Modern-Precision card: general.min_hcp_open = 11 (Neill p. 128; Rick 2026-12-13)"
      },
      {
-      "date": "2026-12-12",
-      "subject": "SMP card: two_nt_opening = smp explicit (Neill pp. 12, 90)"
+      "date": "2026-12-13",
+      "subject": "self_ab.py: accept deals with no reference auction"
      },
      {
-      "date": "2026-12-12",
-      "subject": "Stock card Standard-Modern-Precision (Neill's SMP): BBA Precision-14-16 plus Kickback 0314, checkback, 2D with 4315, the strong club"
+      "date": "2026-12-13",
+      "subject": "control_round and the joined control reading, we.uncontrolled(round), we.control_round, we.quality (E1, E2)"
      },
      {
-      "date": "2026-12-12",
-      "subject": "step_skip test: the PBN spelling of 4NT"
+      "date": "2026-12-13",
+      "subject": "slam table: partner's settled trump queen and shortness class (E3)"
      }
     ]
    },
@@ -1754,10 +1754,10 @@
    "status": "active",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-10",
-    "days_since_last_commit": 2,
+    "last_commit": "2026-12-13",
+    "days_since_last_commit": 0,
     "commits_last_30_days": 12,
-    "commits_total": 84,
+    "commits_total": 86,
     "loc": 1922,
     "top_languages": [
      "Shell",
@@ -1776,7 +1776,7 @@
     "bridge-craftwork/ben-service"
    ],
    "recent_accomplishments": {
-    "commit_count": 6
+    "commit_count": 7
    },
    "next_steps": [],
    "used_by": [
@@ -1802,7 +1802,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-09",
-    "days_since_last_commit": 3,
+    "days_since_last_commit": 4,
     "commits_last_30_days": 3,
     "commits_total": 14,
     "loc": 537,
@@ -1882,11 +1882,11 @@
    "status_note": "v0.1.0; layout set decided 2026-12-09, recent work on the C1 teacher console scenes",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-12",
+    "last_commit": "2026-12-13",
     "days_since_last_commit": 0,
     "commits_last_30_days": 23,
-    "commits_total": 23,
-    "loc": 4428,
+    "commits_total": 25,
+    "loc": 4481,
     "top_languages": [
      "JavaScript",
      "CSS",
@@ -1897,6 +1897,10 @@
    "depends_on": [],
    "recent_accomplishments": {
     "commits": [
+     {
+      "date": "2026-12-13",
+      "subject": "Gallery: the C1 console as built, and the ideas still to come marked planned (dashed purple)"
+     },
      {
       "date": "2026-12-12",
       "subject": "A panel whose blocks don't fit scrolls (a tall review: auction and double dummy)"
@@ -1924,10 +1928,6 @@
      {
       "date": "2026-12-09",
       "subject": "Interaction check: keep diff images when it fails"
-     },
-     {
-      "date": "2026-12-09",
-      "subject": "Interaction check: settle a little longer between clicks (CI flake)"
      }
     ]
    },
@@ -2166,19 +2166,19 @@
    "status_note": "In production since 2026-10, entered in the Brill dailies as 'Rusty'.",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-12",
+    "last_commit": "2026-12-13",
     "days_since_last_commit": 0,
     "commits_last_30_days": 35,
-    "commits_total": 57,
-    "loc": 2570,
+    "commits_total": 63,
+    "loc": 2571,
     "top_languages": [
      "Rust",
      "Python",
      "Shell"
     ],
     "latest_release": {
-     "tag": "v0.8.2",
-     "date": "2026-12-12"
+     "tag": "v0.10.0",
+     "date": "2026-12-13"
     }
    },
    "open_issues": {
@@ -2202,6 +2202,14 @@
     ],
     "releases": [
      {
+      "tag": "v0.10.0",
+      "date": "2026-12-13"
+     },
+     {
+      "tag": "v0.9.0",
+      "date": "2026-12-13"
+     },
+     {
       "tag": "v0.8.2",
       "date": "2026-12-12"
      },
@@ -2212,17 +2220,21 @@
      {
       "tag": "v0.8.0",
       "date": "2026-12-09"
-     },
-     {
-      "tag": "v0.7.0",
-      "date": "2026-12-07"
-     },
-     {
-      "tag": "v0.6.0",
-      "date": "2026-12-05"
      }
     ],
     "commits": [
+     {
+      "date": "2026-12-13",
+      "subject": "v0.10.0: rusty-bidding-bot v0.24.0 (rules number 42, keycard asker); default card Brill-GIB-BBO"
+     },
+     {
+      "date": "2026-12-13",
+      "subject": "v0.9.0: rusty-bidding-bot v0.23.0 (rules number 41), convention-card v0.63.0"
+     },
+     {
+      "date": "2026-12-13",
+      "subject": "Default card Brill-GIB-BBO (Rick 2026-12-13: Brill's two systems are two cards)"
+     },
      {
       "date": "2026-12-12",
       "subject": "Cargo.lock: rbb v0.22.1"
@@ -2242,18 +2254,6 @@
      {
       "date": "2026-12-09",
       "subject": "rusty-bidding-bot v0.22.0 candidate (6d61e7c): rules number 39, RKCB queen ask, Stayman card fields, top work, passed forces"
-     },
-     {
-      "date": "2026-12-07",
-      "subject": "Pin rusty-bidding-bot tag v0.21.0"
-     },
-     {
-      "date": "2026-12-07",
-      "subject": "docs/combined-image.md: 8085 in docker ps is CardBot's EXPOSE, loopback only"
-     },
-     {
-      "date": "2026-12-07",
-      "subject": "v0.7.0: the combined image for hosting the Brill seat alone (docs/combined-image.md)"
      }
     ]
    },
@@ -2295,7 +2295,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-24",
-    "days_since_last_commit": 79,
+    "days_since_last_commit": 80,
     "commits_last_30_days": 0,
     "commits_total": 17,
     "loc": 42,
@@ -2325,7 +2325,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-16",
-    "days_since_last_commit": 26,
+    "days_since_last_commit": 27,
     "commits_last_30_days": 2,
     "commits_total": 148,
     "loc": 8474,
@@ -2451,11 +2451,11 @@
    "status": "active",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-12",
+    "last_commit": "2026-12-13",
     "days_since_last_commit": 0,
     "commits_last_30_days": 101,
-    "commits_total": 1501,
-    "loc": 50549,
+    "commits_total": 1503,
+    "loc": 50553,
     "top_languages": [
      "JavaScript",
      "Rust",
@@ -2508,6 +2508,10 @@
    "recent_accomplishments": {
     "commits": [
      {
+      "date": "2026-12-13",
+      "subject": "Console: the class named after its teacher, and a two-line bar"
+     },
+     {
       "date": "2026-12-12",
       "subject": "Claims: when the checker can't decide in time, double dummy decides"
      },
@@ -2534,10 +2538,6 @@
      {
       "date": "2026-12-11",
       "subject": "A video check page for students, before class (#590)"
-     },
-     {
-      "date": "2026-12-11",
-      "subject": "Class video: labelled Mute / Stop video / Background / Share, Hide, and a faster start (#589)"
      }
     ]
    },
@@ -2618,7 +2618,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2024-03-04",
-    "days_since_last_commit": 1013,
+    "days_since_last_commit": 1014,
     "commits_last_30_days": 0,
     "commits_total": 217,
     "loc": 122,
@@ -2717,7 +2717,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-02-23",
-    "days_since_last_commit": 292,
+    "days_since_last_commit": 293,
     "commits_last_30_days": 0,
     "commits_total": 1,
     "loc": 0,
@@ -2812,7 +2812,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-08",
-    "days_since_last_commit": 65,
+    "days_since_last_commit": 66,
     "commits_last_30_days": 0,
     "commits_total": 4,
     "loc": 4906,
@@ -2974,7 +2974,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-16",
-    "days_since_last_commit": 26,
+    "days_since_last_commit": 27,
     "commits_last_30_days": 2,
     "commits_total": 84,
     "loc": 5898,
@@ -3213,7 +3213,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-23",
-    "days_since_last_commit": 19,
+    "days_since_last_commit": 20,
     "commits_last_30_days": 11,
     "commits_total": 69,
     "loc": 6908,
@@ -3375,7 +3375,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-08-11",
-    "days_since_last_commit": 123,
+    "days_since_last_commit": 124,
     "commits_last_30_days": 0,
     "commits_total": 4,
     "loc": 1094,
@@ -3403,7 +3403,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-01-31",
-    "days_since_last_commit": 315,
+    "days_since_last_commit": 316,
     "commits_last_30_days": 0,
     "commits_total": 3,
     "loc": 0,
@@ -3473,7 +3473,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-10",
-    "days_since_last_commit": 2,
+    "days_since_last_commit": 3,
     "commits_last_30_days": 109,
     "commits_total": 258,
     "loc": 21697,
@@ -3639,7 +3639,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-23",
-    "days_since_last_commit": 19,
+    "days_since_last_commit": 20,
     "commits_last_30_days": 5,
     "commits_total": 44,
     "loc": 3127,
@@ -3717,7 +3717,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-19",
-    "days_since_last_commit": 23,
+    "days_since_last_commit": 24,
     "commits_last_30_days": 0,
     "commits_total": 53,
     "loc": 1775,
@@ -3906,7 +3906,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-09",
-    "days_since_last_commit": 3,
+    "days_since_last_commit": 4,
     "commits_last_30_days": 16,
     "commits_total": 388,
     "loc": 38599,
@@ -4215,7 +4215,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-19",
-    "days_since_last_commit": 23,
+    "days_since_last_commit": 24,
     "commits_last_30_days": 2,
     "commits_total": 46,
     "loc": 8436,
@@ -4279,7 +4279,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-19",
-    "days_since_last_commit": 23,
+    "days_since_last_commit": 24,
     "commits_last_30_days": 2,
     "commits_total": 14,
     "loc": 97,
@@ -4334,7 +4334,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-21",
-    "days_since_last_commit": 82,
+    "days_since_last_commit": 83,
     "commits_last_30_days": 0,
     "commits_total": 14,
     "loc": 2146,
@@ -4534,7 +4534,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-07-09",
-    "days_since_last_commit": 156,
+    "days_since_last_commit": 157,
     "commits_last_30_days": 0,
     "commits_total": 5,
     "loc": 382,
@@ -4692,7 +4692,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-28",
-    "days_since_last_commit": 45,
+    "days_since_last_commit": 46,
     "commits_last_30_days": 0,
     "commits_total": 2,
     "loc": 617,
@@ -4762,7 +4762,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-12",
-    "days_since_last_commit": 0,
+    "days_since_last_commit": 1,
     "commits_last_30_days": 13,
     "commits_total": 111,
     "loc": 10136,
@@ -4797,7 +4797,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-19",
-    "days_since_last_commit": 23,
+    "days_since_last_commit": 24,
     "commits_last_30_days": 2,
     "commits_total": 49,
     "loc": 3257,
@@ -4865,7 +4865,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-11",
-    "days_since_last_commit": 92,
+    "days_since_last_commit": 93,
     "commits_last_30_days": 0,
     "commits_total": 63,
     "loc": 0,
@@ -4892,7 +4892,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-18",
-    "days_since_last_commit": 85,
+    "days_since_last_commit": 86,
     "commits_last_30_days": 0,
     "commits_total": 47,
     "loc": 166,
@@ -4923,7 +4923,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-17",
-    "days_since_last_commit": 86,
+    "days_since_last_commit": 87,
     "commits_last_30_days": 0,
     "commits_total": 14,
     "loc": 0,
@@ -5037,7 +5037,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-22",
-    "days_since_last_commit": 20,
+    "days_since_last_commit": 21,
     "commits_last_30_days": 2,
     "commits_total": 22,
     "loc": 0,
@@ -5079,7 +5079,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-19",
-    "days_since_last_commit": 54,
+    "days_since_last_commit": 55,
     "commits_last_30_days": 0,
     "commits_total": 164,
     "loc": 1940,
@@ -5162,7 +5162,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-12",
-    "days_since_last_commit": 0,
+    "days_since_last_commit": 1,
     "commits_last_30_days": 3,
     "commits_total": 3,
     "loc": 209,
