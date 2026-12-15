@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "lastComputedDate": "2026-12-14",
-  "totalUserPrompts": 25381,
+  "lastComputedDate": "2026-12-15",
+  "totalUserPrompts": 26011,
   "totalSessions": 536,
-  "totalToolCalls": 148651,
+  "totalToolCalls": 149653,
   "totalMessages": 147332,
   "firstSessionDate": "2025-12-29",
   "modelUsage": {
@@ -32,10 +32,10 @@
       "cacheCreationInputTokens": 4304353
     },
     "claude-opus-5-5": {
-      "inputTokens": 148976,
-      "outputTokens": 42814761,
-      "cacheReadInputTokens": 14558182747,
-      "cacheCreationInputTokens": 424711091
+      "inputTokens": 157212,
+      "outputTokens": 45223015,
+      "cacheReadInputTokens": 15552954423,
+      "cacheCreationInputTokens": 460081819
     },
     "claude-haiku-4-5-20251001": {
       "inputTokens": 26,
@@ -50,10 +50,10 @@
       "cacheCreationInputTokens": 4757478
     },
     "claude-haiku-5-5": {
-      "inputTokens": 666,
-      "outputTokens": 303596,
-      "cacheReadInputTokens": 49468687,
-      "cacheCreationInputTokens": 2470723
+      "inputTokens": 776,
+      "outputTokens": 335387,
+      "cacheReadInputTokens": 53094403,
+      "cacheCreationInputTokens": 2720718
     },
     "claude-fable-5-2": {
       "inputTokens": 4450,
@@ -62,10 +62,10 @@
       "cacheCreationInputTokens": 5216479
     },
     "claude-sonnet-5-5": {
-      "inputTokens": 12180,
-      "outputTokens": 4074015,
-      "cacheReadInputTokens": 1527728545,
-      "cacheCreationInputTokens": 75134133
+      "inputTokens": 18536,
+      "outputTokens": 5741176,
+      "cacheReadInputTokens": 2121949511,
+      "cacheCreationInputTokens": 86375527
     }
   },
   "dailyModelTokens": [
@@ -1151,6 +1151,46 @@
           "outputTokens": 2782,
           "cacheReadInputTokens": 17238,
           "cacheCreationInputTokens": 16601
+        }
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "tokensByModel": {
+        "claude-opus-5-5": {
+          "inputTokens": 7952,
+          "outputTokens": 2344464,
+          "cacheReadInputTokens": 955298523,
+          "cacheCreationInputTokens": 35154705
+        },
+        "claude-sonnet-5-5": {
+          "inputTokens": 6186,
+          "outputTokens": 1638304,
+          "cacheReadInputTokens": 583784930,
+          "cacheCreationInputTokens": 10999859
+        },
+        "claude-haiku-5-5": {
+          "inputTokens": 110,
+          "outputTokens": 31791,
+          "cacheReadInputTokens": 3625716,
+          "cacheCreationInputTokens": 249995
+        }
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "tokensByModel": {
+        "claude-opus-5-5": {
+          "inputTokens": 284,
+          "outputTokens": 63790,
+          "cacheReadInputTokens": 39473153,
+          "cacheCreationInputTokens": 216023
+        },
+        "claude-sonnet-5-5": {
+          "inputTokens": 170,
+          "outputTokens": 28857,
+          "cacheReadInputTokens": 10436036,
+          "cacheCreationInputTokens": 241535
         }
       }
     }
@@ -3081,33 +3121,45 @@
       "userPrompts": 408,
       "sessionCount": 1,
       "toolCallCount": 1263
+    },
+    {
+      "date": "2026-12-14",
+      "userPrompts": 613,
+      "sessionCount": 0,
+      "toolCallCount": 967
+    },
+    {
+      "date": "2026-12-15",
+      "userPrompts": 17,
+      "sessionCount": 0,
+      "toolCallCount": 35
     }
   ],
   "hourCounts": {
-    "17": 408,
-    "13": 374,
-    "22": 276,
-    "23": 192,
-    "7": 444,
-    "8": 410,
-    "10": 585,
-    "11": 530,
-    "12": 493,
-    "14": 343,
-    "15": 419,
-    "16": 439,
-    "19": 348,
-    "18": 438,
-    "20": 326,
-    "21": 257,
+    "17": 436,
+    "13": 404,
+    "22": 287,
+    "23": 217,
+    "7": 478,
+    "8": 422,
+    "10": 655,
+    "11": 577,
+    "12": 530,
+    "14": 387,
+    "15": 428,
+    "16": 454,
+    "19": 376,
+    "18": 475,
+    "20": 340,
+    "21": 275,
     "3": 86,
     "4": 204,
-    "5": 233,
-    "6": 337,
-    "9": 486,
-    "0": 108,
+    "5": 304,
+    "6": 388,
+    "9": 511,
+    "0": 116,
     "2": 58,
-    "1": 58
+    "1": 67
   },
   "longestSession": {
     "sessionId": "0d69771c-a005-40c6-8b90-c8d8408025c7",
