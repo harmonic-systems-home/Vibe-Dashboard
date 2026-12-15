@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:08:53.179132+00:00",
+  "generated_at": "2026-12-15T03:15:05.221579+00:00",
   "count": 11,
   "apps": [
     {
@@ -339,8 +339,8 @@
         "url": "https://apps.apple.com/app/id6780239795"
       },
       "testflight": {
-        "external": "READY_FOR_BETA_SUBMISSION",
-        "internal": "IN_BETA_TESTING"
+        "external": "EXPIRED",
+        "internal": "EXPIRED"
       },
       "apple_platforms": {
         "iOS": {
@@ -505,7 +505,7 @@
       "repo": "bridge-classroom-fetch",
       "full_name": "bridge-craftwork/bridge-classroom-fetch",
       "url": "https://github.com/bridge-craftwork/bridge-classroom-fetch",
-      "last_commit": "2026-12-11T20:43:30-08:00",
+      "last_commit": "2026-12-14T18:31:43-08:00",
       "manifest": {},
       "bundle_id": "org.bridge-classroom.bridge-classroom-fetch",
       "version": "1.1.0",
@@ -605,7 +605,7 @@
       "repo": "bridge-classroom-fetch",
       "full_name": "bridge-craftwork/bridge-classroom-fetch",
       "url": "https://github.com/bridge-craftwork/bridge-classroom-fetch",
-      "last_commit": "2026-12-11T20:43:30-08:00",
+      "last_commit": "2026-12-14T18:31:43-08:00",
       "manifest": {},
       "bundle_id": "org.bridge-classroom.bridge-craftwork-dd",
       "version": "1.1.1",
@@ -654,7 +654,7 @@
         }
       },
       "status": {
-        "label": "Released \u00b7 update pending",
+        "label": "Released",
         "category": "released",
         "safari": {
           "label": "Released",
@@ -681,12 +681,9 @@
           "url": "https://addons.mozilla.org/en-US/firefox/addon/bridge-craftwork-dd/"
         },
         "edge": {
-          "state": "update",
-          "live": "1.1.0",
-          "pending": {
-            "version": "1.1.1",
-            "label": "Pending"
-          },
+          "state": "live",
+          "live": "1.1.1",
+          "pending": null,
           "url": "https://microsoftedge.microsoft.com/addons/detail/oehjjelleedfafdeffbcmnigmolhemem"
         }
       }
