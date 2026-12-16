@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T10:07:33.577490+00:00",
+  "generated_at": "2026-12-16T02:51:59.395777+00:00",
   "stats": {
-    "total_loc": 528870,
-    "total_commits": 9862,
+    "total_loc": 533206,
+    "total_commits": 9904,
     "avg_progress": 62,
-    "this_week_commits": 989,
-    "last_week_commits": 405,
-    "week_trend": 584,
+    "this_week_commits": 1009,
+    "last_week_commits": 433,
+    "week_trend": 576,
     "project_count": 82,
     "fork_count": 0
   },
@@ -15,7 +15,7 @@
     "JavaScript": 110431,
     "CSS": 4591,
     "INI": 78,
-    "Python": 68670,
+    "Python": 69577,
     "TOML": 15149,
     "C": 572,
     "MSBuild": 144,
@@ -25,7 +25,7 @@
     "YAML": 8324,
     "Swift": 49006,
     "XML": 697,
-    "Rust": 235154,
+    "Rust": 238583,
     "SQL": 637,
     "TypeScript": 6645,
     "Vue": 5956,
@@ -44,12 +44,6 @@
     "JSX": 3000
   },
   "commit_history": [
-    {
-      "date": "2025-12-15",
-      "commits": 0,
-      "additions": 0,
-      "deletions": 0
-    },
     {
       "date": "2025-12-16",
       "commits": 0,
@@ -2224,13 +2218,19 @@
     },
     {
       "date": "2026-12-13",
-      "commits": 250,
+      "commits": 252,
       "additions": 0,
       "deletions": 0
     },
     {
       "date": "2026-12-14",
       "commits": 281,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-12-15",
+      "commits": 51,
       "additions": 0,
       "deletions": 0
     }
@@ -2282,7 +2282,7 @@
     },
     {
       "month": "Dec",
-      "loc": 528870
+      "loc": 533206
     }
   ],
   "loc_history_by_repo": {
@@ -2766,24 +2766,6 @@
           60,
           60,
           60
-        ],
-        "created_at": "2026-10-04T17:34:06-07:00"
-      },
-      {
-        "name": "bridge-solver-service",
-        "data": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1040,
-          1040,
-          1246,
-          1246,
-          1246,
-          1246
         ],
         "created_at": "2026-10-04T17:34:06-07:00"
       },
@@ -3454,24 +3436,6 @@
         "created_at": "2026-12-09T11:53:46-08:00"
       },
       {
-        "name": "bridge-solver",
-        "data": [
-          5058,
-          5058,
-          5058,
-          5058,
-          5058,
-          5058,
-          8095,
-          11695,
-          14665,
-          19178,
-          21594,
-          21697
-        ],
-        "created_at": "2026-12-10T12:55:51-08:00"
-      },
-      {
         "name": "zoom-sdk-trial",
         "data": [
           0,
@@ -3652,24 +3616,6 @@
         "created_at": "2026-12-14T12:03:27-08:00"
       },
       {
-        "name": "rusty-seat-service",
-        "data": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1789,
-          2305,
-          2575
-        ],
-        "created_at": "2026-12-14T13:09:37-08:00"
-      },
-      {
         "name": "bridge-classroom-fetch",
         "data": [
           0,
@@ -3724,24 +3670,6 @@
         "created_at": "2026-12-14T23:27:08-08:00"
       },
       {
-        "name": "rusty-bidding-bot",
-        "data": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          25646,
-          36916,
-          50906,
-          92071
-        ],
-        "created_at": "2026-12-14T23:34:03-08:00"
-      },
-      {
         "name": "bridge-common-conventions",
         "data": [
           0,
@@ -3757,7 +3685,25 @@
           9531,
           11320
         ],
-        "created_at": "2026-12-15T00:58:23-08:00"
+        "created_at": "2026-12-15T02:46:18-08:00"
+      },
+      {
+        "name": "rusty-seat-service",
+        "data": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1789,
+          2305,
+          2760
+        ],
+        "created_at": "2026-12-15T09:50:03-08:00"
       },
       {
         "name": "Vibe-Dashboard",
@@ -3775,13 +3721,67 @@
           2642,
           2970
         ],
-        "created_at": "2026-12-15T02:00:15-08:00"
+        "created_at": "2026-12-15T10:10:02Z"
+      },
+      {
+        "name": "bridge-solver",
+        "data": [
+          5058,
+          5058,
+          5058,
+          5058,
+          5058,
+          5058,
+          8095,
+          11695,
+          14665,
+          19178,
+          21594,
+          21697
+        ],
+        "created_at": "2026-12-15T15:40:49-08:00"
+      },
+      {
+        "name": "bridge-solver-service",
+        "data": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1040,
+          1040,
+          1246,
+          1246,
+          1246,
+          1244
+        ],
+        "created_at": "2026-12-15T18:16:57-08:00"
+      },
+      {
+        "name": "rusty-bidding-bot",
+        "data": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          25646,
+          36916,
+          50906,
+          96224
+        ],
+        "created_at": "2026-12-15T18:17:35-08:00"
       }
     ]
   },
   "projects": [
     {
-      "id": 3988388334,
+      "id": 1547662271,
       "name": "ABS-Lessons",
       "full_name": "bridge-craftwork/ABS-Lessons",
       "description": "ABS-Lessons",
@@ -3868,62 +3868,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 92820,
           "deletions": 93234
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -4021,7 +4021,7 @@
       "is_fork": false
     },
     {
-      "id": 485837493,
+      "id": 2925266444,
       "name": "acbl-proxy",
       "full_name": "bridge-craftwork/acbl-proxy",
       "description": "acbl-proxy",
@@ -4067,62 +4067,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 67,
           "deletions": 9
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -4220,7 +4220,7 @@
       "is_fork": false
     },
     {
-      "id": 3169501641,
+      "id": 2949936721,
       "name": "Baker-Bridge",
       "full_name": "bridge-craftwork/Baker-Bridge",
       "description": "Baker Bridge",
@@ -4485,62 +4485,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 24947,
           "deletions": 13108
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 21,
           "deletions": 17
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 8241,
           "deletions": 3480
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 465,
           "deletions": 2
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -4598,9 +4598,9 @@
         {
           "month": "Aug 2026",
           "month_short": "Aug",
-          "additions": 73281,
-          "deletions": 46973,
-          "net": 26308
+          "additions": 22027,
+          "deletions": 33,
+          "net": 21994
         },
         {
           "month": "Sep 2026",
@@ -4638,7 +4638,7 @@
       "is_fork": false
     },
     {
-      "id": 3680900494,
+      "id": 3114661879,
       "name": "bba-mac-private",
       "full_name": "bridge-craftwork/bba-mac-private",
       "description": "EPBotWrapper \u2014 Native macOS Bridge Bidding Engine",
@@ -4681,62 +4681,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 17,
           "deletions": 17
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -4834,7 +4834,7 @@
       "is_fork": false
     },
     {
-      "id": 3496761360,
+      "id": 4181608700,
       "name": "bba-native-libraries",
       "full_name": "bridge-craftwork/bba-native-libraries",
       "description": "BBA Native Libraries",
@@ -4864,62 +4864,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -5024,7 +5024,7 @@
       "is_fork": false
     },
     {
-      "id": 3688616756,
+      "id": 2608511945,
       "name": "ben-service",
       "full_name": "bridge-craftwork/ben-service",
       "description": "Repository: ben-service",
@@ -5075,62 +5075,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 3,
           "deletions": 3
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -5228,7 +5228,7 @@
       "is_fork": false
     },
     {
-      "id": 2061986927,
+      "id": 2757839343,
       "name": "Better-BBO-Convention-Card",
       "full_name": "bridge-craftwork/Better-BBO-Convention-Card",
       "description": "Better BBO Convention Card",
@@ -5301,62 +5301,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 6796,
           "deletions": 78
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 4,
           "deletions": 4
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 25067,
           "deletions": 1552
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -5461,7 +5461,7 @@
       "is_fork": false
     },
     {
-      "id": 4173230752,
+      "id": 4250226329,
       "name": "Better-Gmail-Search",
       "full_name": "harmonic-systems-home/Better-Gmail-Search",
       "description": "Better Gmail Search",
@@ -5494,62 +5494,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 1362,
           "deletions": 60
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -5647,7 +5647,7 @@
       "is_fork": false
     },
     {
-      "id": 4124690769,
+      "id": 594165124,
       "name": "bidbase",
       "full_name": "bridge-craftwork/bidbase",
       "description": "bidbase",
@@ -5716,62 +5716,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
-          "additions": 174955,
-          "deletions": 310
+          "date": "2026-10-07",
+          "additions": 185268,
+          "deletions": 565
         },
         {
-          "date": "2026-10-13",
-          "additions": 10533,
-          "deletions": 282
+          "date": "2026-10-14",
+          "additions": 220,
+          "deletions": 27
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -5882,7 +5882,7 @@
       "is_fork": false
     },
     {
-      "id": 1958309700,
+      "id": 3013380431,
       "name": "Bridge-Attendance",
       "full_name": "bridge-craftwork/Bridge-Attendance",
       "description": "Bridge Class Attendance System",
@@ -5986,62 +5986,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 164,
           "deletions": 6
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 22,
           "deletions": 4
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -6139,7 +6139,7 @@
       "is_fork": false
     },
     {
-      "id": 3407848887,
+      "id": 235317669,
       "name": "Bridge-Classroom",
       "full_name": "bridge-craftwork/Bridge-Classroom",
       "description": "Repository: Bridge-Classroom",
@@ -7002,62 +7002,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 2020,
           "deletions": 78
         },
         {
-          "date": "2026-09-29",
-          "additions": 5626,
-          "deletions": 31801
+          "date": "2026-09-30",
+          "additions": 6115,
+          "deletions": 31812
         },
         {
-          "date": "2026-10-06",
-          "additions": 489,
-          "deletions": 11
+          "date": "2026-10-07",
+          "additions": 0,
+          "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 51,
           "deletions": 23
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 20,
           "deletions": 20
         },
         {
-          "date": "2026-10-27",
-          "additions": 7123,
-          "deletions": 852
+          "date": "2026-10-28",
+          "additions": 7212,
+          "deletions": 873
         },
         {
-          "date": "2026-11-03",
-          "additions": 611,
-          "deletions": 34
+          "date": "2026-11-04",
+          "additions": 649,
+          "deletions": 164
         },
         {
-          "date": "2026-11-10",
-          "additions": 606,
-          "deletions": 210
+          "date": "2026-11-11",
+          "additions": 479,
+          "deletions": 59
         },
         {
-          "date": "2026-11-17",
-          "additions": 162,
-          "deletions": 70
+          "date": "2026-11-18",
+          "additions": 403,
+          "deletions": 72
         },
         {
-          "date": "2026-11-24",
-          "additions": 431,
-          "deletions": 81
+          "date": "2026-11-25",
+          "additions": 190,
+          "deletions": 79
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 87,
           "deletions": 65
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 7924,
           "deletions": 1011
         }
@@ -7080,9 +7080,9 @@
         {
           "month": "Mar 2026",
           "month_short": "Mar",
-          "additions": 1287,
-          "deletions": 2976,
-          "net": -1689
+          "additions": 1359,
+          "deletions": 3041,
+          "net": -1682
         },
         {
           "month": "Apr 2026",
@@ -7122,23 +7122,23 @@
         {
           "month": "Sep 2026",
           "month_short": "Sep",
-          "additions": 2463,
-          "deletions": 192,
-          "net": 2271
+          "additions": 2309,
+          "deletions": 169,
+          "net": 2140
         },
         {
           "month": "Oct 2026",
           "month_short": "Oct",
-          "additions": 6414,
-          "deletions": 5756,
+          "additions": 6410,
+          "deletions": 5752,
           "net": 658
         },
         {
           "month": "Nov 2026",
           "month_short": "Nov",
-          "additions": 3272,
-          "deletions": 477,
-          "net": 2795
+          "additions": 3403,
+          "deletions": 496,
+          "net": 2907
         },
         {
           "month": "Dec 2026",
@@ -7155,7 +7155,7 @@
       "is_fork": false
     },
     {
-      "id": 2151081629,
+      "id": 2743766606,
       "name": "bridge-classroom-bug-artifacts",
       "full_name": "bridge-craftwork/bridge-classroom-bug-artifacts",
       "description": "bridge-classroom-bug-artifacts",
@@ -7324,62 +7324,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 1048,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 9769,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -7430,9 +7430,9 @@
         {
           "month": "Jul 2026",
           "month_short": "Jul",
-          "additions": 26529,
+          "additions": 25465,
           "deletions": 148,
-          "net": 26381
+          "net": 25317
         },
         {
           "month": "Aug 2026",
@@ -7477,7 +7477,7 @@
       "is_fork": false
     },
     {
-      "id": 3515353985,
+      "id": 76306656,
       "name": "bridge-classroom-fetch",
       "full_name": "bridge-craftwork/bridge-classroom-fetch",
       "description": "Bridge Classroom Fetch",
@@ -7754,62 +7754,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 1,
           "deletions": 1
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 7264,
           "deletions": 725
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 2722,
           "deletions": 282
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
-          "additions": 3397,
-          "deletions": 614
+          "date": "2026-11-18",
+          "additions": 3398,
+          "deletions": 615
         },
         {
-          "date": "2026-11-24",
-          "additions": 29,
-          "deletions": 13
+          "date": "2026-11-25",
+          "additions": 28,
+          "deletions": 12
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 24,
           "deletions": 1
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 445,
           "deletions": 176
         }
@@ -7907,7 +7907,7 @@
       "is_fork": false
     },
     {
-      "id": 1453386308,
+      "id": 350447344,
       "name": "bridge-common-conventions",
       "full_name": "bridge-craftwork/bridge-common-conventions",
       "description": "bridge-common-conventions",
@@ -7920,11 +7920,11 @@
         "Python": 2586,
         "TOML": 8361
       },
-      "commits": 1593,
-      "recent_commits": 1583,
-      "last_commit": "2026-12-15T00:58:23-08:00",
-      "created_at": "2026-12-15T00:58:23-08:00",
-      "updated_at": "2026-12-15T00:58:23-08:00",
+      "commits": 1598,
+      "recent_commits": 1598,
+      "last_commit": "2026-12-15T02:46:18-08:00",
+      "created_at": "2026-12-15T02:46:18-08:00",
+      "updated_at": "2026-12-15T02:46:18-08:00",
       "url": "https://github.com/bridge-craftwork/bridge-common-conventions",
       "commit_history": [
         {
@@ -8310,68 +8310,74 @@
           "commits": 211,
           "additions": 0,
           "deletions": 0
+        },
+        {
+          "date": "2026-12-15",
+          "commits": 15,
+          "additions": 0,
+          "deletions": 0
         }
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
-          "additions": 21132,
-          "deletions": 1405
+          "date": "2026-09-23",
+          "additions": 18166,
+          "deletions": 1295
         },
         {
-          "date": "2026-09-29",
-          "additions": 23887,
-          "deletions": 4301
+          "date": "2026-09-30",
+          "additions": 23894,
+          "deletions": 4305
         },
         {
-          "date": "2026-10-06",
-          "additions": 2515,
-          "deletions": 213
+          "date": "2026-10-07",
+          "additions": 2741,
+          "deletions": 258
         },
         {
-          "date": "2026-10-13",
-          "additions": 1987,
-          "deletions": 215
+          "date": "2026-10-14",
+          "additions": 1754,
+          "deletions": 166
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 435,
           "deletions": 27
         },
         {
-          "date": "2026-10-27",
-          "additions": 3802,
-          "deletions": 1464
+          "date": "2026-10-28",
+          "additions": 3818,
+          "deletions": 1467
         },
         {
-          "date": "2026-11-03",
-          "additions": 4315,
-          "deletions": 437
+          "date": "2026-11-04",
+          "additions": 4299,
+          "deletions": 434
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 47523,
           "deletions": 4050
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 771,
           "deletions": 14
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 6995,
           "deletions": 916
         },
         {
-          "date": "2026-12-01",
-          "additions": 10719,
-          "deletions": 4379
+          "date": "2026-12-02",
+          "additions": 11604,
+          "deletions": 4451
         },
         {
-          "date": "2026-12-08",
-          "additions": 26281,
-          "deletions": 7855
+          "date": "2026-12-09",
+          "additions": 25477,
+          "deletions": 7789
         }
       ],
       "monthly_loc_changes": [
@@ -8441,23 +8447,23 @@
         {
           "month": "Oct 2026",
           "month_short": "Oct",
-          "additions": 25565,
-          "deletions": 2528,
-          "net": 23037
+          "additions": 25663,
+          "deletions": 2521,
+          "net": 23142
         },
         {
           "month": "Nov 2026",
           "month_short": "Nov",
-          "additions": 59076,
+          "additions": 59084,
           "deletions": 5345,
-          "net": 53731
+          "net": 53739
         },
         {
           "month": "Dec 2026",
           "month_short": "Dec",
-          "additions": 37000,
-          "deletions": 12234,
-          "net": 24766
+          "additions": 37316,
+          "deletions": 12254,
+          "net": 25062
         }
       ],
       "releases": [],
@@ -8467,7 +8473,7 @@
       "is_fork": false
     },
     {
-      "id": 2544482662,
+      "id": 698027347,
       "name": "bridge-craftwork-platform",
       "full_name": "bridge-craftwork/bridge-craftwork-platform",
       "description": "bridge-craftwork-platform",
@@ -8661,62 +8667,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
-          "additions": 207,
-          "deletions": 2
+          "date": "2026-09-23",
+          "additions": 188,
+          "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 35,
           "deletions": 64
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 85,
           "deletions": 1
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 1,
           "deletions": 1
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 51,
           "deletions": 13
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 125,
           "deletions": 12
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 143,
           "deletions": 65
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 8,
           "deletions": 2
         }
@@ -8746,9 +8752,9 @@
         {
           "month": "Apr 2026",
           "month_short": "Apr",
-          "additions": 4849,
-          "deletions": 343,
-          "net": 4506
+          "additions": 4588,
+          "deletions": 337,
+          "net": 4251
         },
         {
           "month": "May 2026",
@@ -8814,7 +8820,7 @@
       "is_fork": false
     },
     {
-      "id": 2579767934,
+      "id": 4134458291,
       "name": "bridge-craftwork-site",
       "full_name": "bridge-craftwork/bridge-craftwork-site",
       "description": "bridge-craftwork-site",
@@ -8968,62 +8974,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 61,
           "deletions": 3
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 248,
           "deletions": 7
         },
         {
-          "date": "2026-10-06",
-          "additions": 3,
+          "date": "2026-10-07",
+          "additions": 45,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
-          "additions": 56,
+          "date": "2026-10-14",
+          "additions": 14,
           "deletions": 6
         },
         {
-          "date": "2026-10-20",
-          "additions": 0,
-          "deletions": 0
+          "date": "2026-10-21",
+          "additions": 10,
+          "deletions": 3
         },
         {
-          "date": "2026-10-27",
-          "additions": 333,
-          "deletions": 23
+          "date": "2026-10-28",
+          "additions": 323,
+          "deletions": 20
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 86,
           "deletions": 71
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
-          "additions": 157,
+          "date": "2026-11-18",
+          "additions": 329,
           "deletions": 42
         },
         {
-          "date": "2026-11-24",
-          "additions": 634,
+          "date": "2026-11-25",
+          "additions": 462,
           "deletions": 72
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 1,
           "deletions": 1
         }
@@ -9088,9 +9094,9 @@
         {
           "month": "Sep 2026",
           "month_short": "Sep",
-          "additions": 135,
-          "deletions": 16,
-          "net": 119
+          "additions": 851,
+          "deletions": 304,
+          "net": 547
         },
         {
           "month": "Oct 2026",
@@ -9121,7 +9127,7 @@
       "is_fork": false
     },
     {
-      "id": 1317429663,
+      "id": 3095568999,
       "name": "Bridge-Dealer-Scripts",
       "full_name": "bridge-craftwork/Bridge-Dealer-Scripts",
       "description": "Bridge-Dealer-Scripts",
@@ -9141,62 +9147,62 @@
       "commit_history": [],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -9294,7 +9300,7 @@
       "is_fork": false
     },
     {
-      "id": 1922054817,
+      "id": 4249825898,
       "name": "Bridge-Dealer-Service",
       "full_name": "bridge-craftwork/Bridge-Dealer-Service",
       "description": "bridge-dealer-service",
@@ -9347,62 +9353,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 21,
           "deletions": 17
         }
@@ -9500,7 +9506,7 @@
       "is_fork": false
     },
     {
-      "id": 1140607648,
+      "id": 3218185010,
       "name": "bridge-encodings",
       "full_name": "bridge-craftwork/bridge-encodings",
       "description": "bridge-encodings",
@@ -9649,62 +9655,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
-          "additions": 941,
-          "deletions": 43
+          "date": "2026-09-23",
+          "additions": 0,
+          "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 1,
           "deletions": 1
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
-          "additions": 0,
-          "deletions": 0
-        },
-        {
-          "date": "2026-10-27",
+          "date": "2026-10-21",
           "additions": 40,
           "deletions": 6
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-11",
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "date": "2026-11-18",
           "additions": 1152,
           "deletions": 58
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -9802,7 +9808,7 @@
       "is_fork": false
     },
     {
-      "id": 2145911883,
+      "id": 3130122514,
       "name": "Bridge-Event-Parser-Service",
       "full_name": "bridge-craftwork/Bridge-Event-Parser-Service",
       "description": "Repository: Bridge-Event-Parser-Service",
@@ -9868,62 +9874,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 1,
           "deletions": 1
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -10021,7 +10027,7 @@
       "is_fork": false
     },
     {
-      "id": 1943582234,
+      "id": 1455958519,
       "name": "bridge-gallery",
       "full_name": "bridge-craftwork/bridge-gallery",
       "description": "bridge-gallery",
@@ -10080,62 +10086,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 10888,
           "deletions": 1256
         }
@@ -10233,7 +10239,7 @@
       "is_fork": false
     },
     {
-      "id": 395429584,
+      "id": 4216458352,
       "name": "Bridge-Game-Analysis",
       "full_name": "bridge-craftwork/Bridge-Game-Analysis",
       "description": "Repository: Bridge-Game-Analysis",
@@ -10471,62 +10477,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 1,
           "deletions": 1
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
-          "additions": 48,
-          "deletions": 13
+          "date": "2026-11-18",
+          "additions": 315,
+          "deletions": 60
         },
         {
-          "date": "2026-11-24",
-          "additions": 267,
-          "deletions": 47
+          "date": "2026-11-25",
+          "additions": 0,
+          "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 121,
           "deletions": 2
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -10556,16 +10562,16 @@
         {
           "month": "Apr 2026",
           "month_short": "Apr",
-          "additions": 10162,
-          "deletions": 2135,
-          "net": 8027
+          "additions": 10156,
+          "deletions": 2130,
+          "net": 8026
         },
         {
           "month": "May 2026",
           "month_short": "May",
-          "additions": 1253,
-          "deletions": 6750,
-          "net": -5497
+          "additions": 1280,
+          "deletions": 6772,
+          "net": -5492
         },
         {
           "month": "Jun 2026",
@@ -10624,7 +10630,7 @@
       "is_fork": false
     },
     {
-      "id": 3738971103,
+      "id": 1538767341,
       "name": "bridge-lesson-packaging",
       "full_name": "bridge-craftwork/bridge-lesson-packaging",
       "description": "bridge-lesson-packaging",
@@ -10684,62 +10690,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 599,
           "deletions": 111
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 24,
           "deletions": 5
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -10797,9 +10803,9 @@
         {
           "month": "Aug 2026",
           "month_short": "Aug",
-          "additions": 675,
+          "additions": 367,
           "deletions": 82,
-          "net": 593
+          "net": 285
         },
         {
           "month": "Sep 2026",
@@ -10837,7 +10843,7 @@
       "is_fork": false
     },
     {
-      "id": 3478094952,
+      "id": 4107645535,
       "name": "Bridge-Lessons-Advanced",
       "full_name": "bridge-craftwork/Bridge-Lessons-Advanced",
       "description": "Repository: Bridge-Lessons-Advanced",
@@ -10862,62 +10868,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -11015,7 +11021,7 @@
       "is_fork": false
     },
     {
-      "id": 4035728896,
+      "id": 682524445,
       "name": "Bridge-Lessons-by-Andrew-Rowberg",
       "full_name": "bridge-craftwork/Bridge-Lessons-by-Andrew-Rowberg",
       "description": "Repository: Bridge-Lessons-by-Andrew-Rowberg",
@@ -11054,62 +11060,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -11207,7 +11213,7 @@
       "is_fork": false
     },
     {
-      "id": 2881542558,
+      "id": 277214693,
       "name": "Bridge-Lessons-by-Eddie-Kantar",
       "full_name": "bridge-craftwork/Bridge-Lessons-by-Eddie-Kantar",
       "description": "Bridge-Lessons-by-Eddie-Kantar",
@@ -11241,62 +11247,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 2,
           "deletions": 2
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -11394,7 +11400,7 @@
       "is_fork": false
     },
     {
-      "id": 2655643761,
+      "id": 2656478477,
       "name": "Bridge-Lessons-by-Grant-Robinson",
       "full_name": "bridge-craftwork/Bridge-Lessons-by-Grant-Robinson",
       "description": "Repository: Bridge-Lessons-by-Grant-Robinson",
@@ -11447,62 +11453,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 4,
           "deletions": 4
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -11600,7 +11606,7 @@
       "is_fork": false
     },
     {
-      "id": 1842041920,
+      "id": 667049007,
       "name": "bridge-master",
       "full_name": "bridge-craftwork/bridge-master",
       "description": "bridge-master",
@@ -11634,62 +11640,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -11787,7 +11793,7 @@
       "is_fork": false
     },
     {
-      "id": 3152150448,
+      "id": 3597540695,
       "name": "Bridge-OCR",
       "full_name": "bridge-craftwork/Bridge-OCR",
       "description": "Repository: Bridge-OCR",
@@ -11818,62 +11824,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -11971,7 +11977,7 @@
       "is_fork": false
     },
     {
-      "id": 3087817129,
+      "id": 2539518283,
       "name": "Bridge-Offline-Practice",
       "full_name": "bridge-craftwork/Bridge-Offline-Practice",
       "description": "Bridge Bidding Practice",
@@ -12011,62 +12017,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -12164,7 +12170,7 @@
       "is_fork": false
     },
     {
-      "id": 2637174716,
+      "id": 694186385,
       "name": "Bridge-Parsers",
       "full_name": "bridge-craftwork/Bridge-Parsers",
       "description": "Bridge-Parsers",
@@ -12289,62 +12295,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 1,
           "deletions": 1
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -12442,7 +12448,7 @@
       "is_fork": false
     },
     {
-      "id": 1825727557,
+      "id": 660213165,
       "name": "bridge-rulebot",
       "full_name": "bridge-craftwork/bridge-rulebot",
       "description": "bridge-rulebot",
@@ -12489,62 +12495,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -12642,7 +12648,7 @@
       "is_fork": false
     },
     {
-      "id": 144491300,
+      "id": 1807071867,
       "name": "bridge-solver",
       "full_name": "bridge-craftwork/bridge-solver",
       "description": "bridge-solver",
@@ -12663,11 +12669,11 @@
         "TypeScript": 315,
         "Vue": 333
       },
-      "commits": 258,
-      "recent_commits": 140,
-      "last_commit": "2026-12-10T12:55:51-08:00",
-      "created_at": "2026-12-10T12:55:51-08:00",
-      "updated_at": "2026-12-10T12:55:51-08:00",
+      "commits": 260,
+      "recent_commits": 142,
+      "last_commit": "2026-12-15T15:40:49-08:00",
+      "created_at": "2026-12-15T15:40:49-08:00",
+      "updated_at": "2026-12-15T15:40:49-08:00",
       "url": "https://github.com/bridge-craftwork/bridge-solver",
       "commit_history": [
         {
@@ -12867,68 +12873,74 @@
           "commits": 3,
           "additions": 0,
           "deletions": 0
+        },
+        {
+          "date": "2026-12-15",
+          "commits": 2,
+          "additions": 0,
+          "deletions": 0
         }
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
-          "additions": 5,
-          "deletions": 5
+          "date": "2026-09-23",
+          "additions": 0,
+          "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 1,
           "deletions": 1
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
-          "additions": 1691,
-          "deletions": 68
+          "date": "2026-10-21",
+          "additions": 10906,
+          "deletions": 1044
         },
         {
-          "date": "2026-10-27",
-          "additions": 9215,
-          "deletions": 976
-        },
-        {
-          "date": "2026-11-03",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-04",
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "date": "2026-11-11",
           "additions": 3939,
           "deletions": 1460
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 1470,
           "deletions": 126
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 1813,
           "deletions": 1455
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
-          "additions": 461,
-          "deletions": 82
+          "date": "2026-12-09",
+          "additions": 472,
+          "deletions": 93
         }
       ],
       "monthly_loc_changes": [
@@ -12984,16 +12996,16 @@
         {
           "month": "Aug 2026",
           "month_short": "Aug",
-          "additions": 1905,
-          "deletions": 592,
-          "net": 1313
+          "additions": 4485,
+          "deletions": 839,
+          "net": 3646
         },
         {
           "month": "Sep 2026",
           "month_short": "Sep",
-          "additions": 16010,
-          "deletions": 2464,
-          "net": 13546
+          "additions": 16036,
+          "deletions": 2468,
+          "net": 13568
         },
         {
           "month": "Oct 2026",
@@ -13012,12 +13024,18 @@
         {
           "month": "Dec 2026",
           "month_short": "Dec",
-          "additions": 461,
-          "deletions": 82,
+          "additions": 472,
+          "deletions": 93,
           "net": 379
         }
       ],
       "releases": [
+        {
+          "tag": "v2.4.0",
+          "date": "2026-12-15T15:40:56-08:00",
+          "message": "bridge-solver 2.4.0",
+          "repo": "bridge-solver"
+        },
         {
           "tag": "v2.3.0",
           "date": "2026-11-22T12:01:22-08:00",
@@ -13073,7 +13091,7 @@
       "is_fork": false
     },
     {
-      "id": 3046392351,
+      "id": 3620719980,
       "name": "bridge-solver-service",
       "full_name": "bridge-craftwork/bridge-solver-service",
       "description": "bridge-solver-service",
@@ -13083,15 +13101,15 @@
       "open_issues": 0,
       "loc": {
         "Dockerfile": 26,
-        "Rust": 1071,
+        "Rust": 1069,
         "Shell": 123,
         "TOML": 26
       },
-      "commits": 18,
-      "recent_commits": 2,
-      "last_commit": "2026-10-04T17:34:06-07:00",
-      "created_at": "2026-10-04T17:34:06-07:00",
-      "updated_at": "2026-10-04T17:34:06-07:00",
+      "commits": 20,
+      "recent_commits": 4,
+      "last_commit": "2026-12-15T18:16:57-08:00",
+      "created_at": "2026-12-15T18:16:57-08:00",
+      "updated_at": "2026-12-15T18:16:57-08:00",
       "url": "https://github.com/bridge-craftwork/bridge-solver-service",
       "commit_history": [
         {
@@ -13129,68 +13147,74 @@
           "commits": 2,
           "additions": 0,
           "deletions": 0
+        },
+        {
+          "date": "2026-12-15",
+          "commits": 2,
+          "additions": 0,
+          "deletions": 0
         }
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 4,
           "deletions": 4
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
-          "additions": 0,
-          "deletions": 0
+          "date": "2026-12-09",
+          "additions": 10,
+          "deletions": 9
         }
       ],
       "monthly_loc_changes": [
@@ -13274,9 +13298,9 @@
         {
           "month": "Dec 2026",
           "month_short": "Dec",
-          "additions": 0,
-          "deletions": 0,
-          "net": 0
+          "additions": 10,
+          "deletions": 9,
+          "net": 1
         }
       ],
       "releases": [],
@@ -13286,7 +13310,7 @@
       "is_fork": false
     },
     {
-      "id": 2875696348,
+      "id": 1791712566,
       "name": "bridge-table-service",
       "full_name": "bridge-craftwork/bridge-table-service",
       "description": "bridge-table-service",
@@ -13437,62 +13461,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 1,
           "deletions": 1
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 727,
           "deletions": 9
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 2928,
           "deletions": 127
         }
@@ -13590,7 +13614,7 @@
       "is_fork": false
     },
     {
-      "id": 2801271037,
+      "id": 210366993,
       "name": "bridge-tools",
       "full_name": "harmonic-systems-home/bridge-tools",
       "description": "Bridge Tools",
@@ -13637,62 +13661,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 43,
           "deletions": 13
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 39,
           "deletions": 7
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -13790,7 +13814,7 @@
       "is_fork": false
     },
     {
-      "id": 365515889,
+      "id": 2616756332,
       "name": "bridge-types",
       "full_name": "bridge-craftwork/bridge-types",
       "description": "bridge-types",
@@ -13908,62 +13932,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 1,
           "deletions": 1
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 102,
           "deletions": 6
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -14061,7 +14085,7 @@
       "is_fork": false
     },
     {
-      "id": 3240544778,
+      "id": 391286252,
       "name": "bridge-viewer",
       "full_name": "bridge-craftwork/bridge-viewer",
       "description": "Bridge Viewer",
@@ -14134,62 +14158,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
-          "additions": 53654,
-          "deletions": 417
+          "date": "2026-10-21",
+          "additions": 54048,
+          "deletions": 451
         },
         {
-          "date": "2026-10-27",
-          "additions": 425,
-          "deletions": 34
+          "date": "2026-10-28",
+          "additions": 31,
+          "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 1153,
           "deletions": 114
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 1104,
           "deletions": 10
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -14287,7 +14311,7 @@
       "is_fork": false
     },
     {
-      "id": 560293138,
+      "id": 1052076469,
       "name": "bridge-wrangler",
       "full_name": "bridge-craftwork/bridge-wrangler",
       "description": "bridge-wrangler",
@@ -14442,62 +14466,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
-          "additions": 407,
-          "deletions": 664
+          "date": "2026-09-23",
+          "additions": 0,
+          "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 1,
           "deletions": 1
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -14656,7 +14680,7 @@
       "is_fork": false
     },
     {
-      "id": 20867719,
+      "id": 2077661193,
       "name": "bridgemate-companion",
       "full_name": "bridge-craftwork/bridgemate-companion",
       "description": "Bridgemate Companion",
@@ -14683,62 +14707,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 187,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -14836,7 +14860,7 @@
       "is_fork": false
     },
     {
-      "id": 78606785,
+      "id": 3445435147,
       "name": "brill-data",
       "full_name": "bridge-craftwork/brill-data",
       "description": "brill-data",
@@ -14864,62 +14888,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 2823911,
           "deletions": 498
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -14991,9 +15015,9 @@
         {
           "month": "Oct 2026",
           "month_short": "Oct",
-          "additions": 2823911,
-          "deletions": 498,
-          "net": 2823413
+          "additions": 2823905,
+          "deletions": 493,
+          "net": 2823412
         },
         {
           "month": "Nov 2026",
@@ -15017,7 +15041,7 @@
       "is_fork": false
     },
     {
-      "id": 1469389994,
+      "id": 2332079935,
       "name": "BT-Label-Printing-App",
       "full_name": "harmonic-systems-home/BT-Label-Printing-App",
       "description": "BTLabel",
@@ -15112,62 +15136,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 1,
           "deletions": 1
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -15272,7 +15296,7 @@
       "is_fork": false
     },
     {
-      "id": 4060695331,
+      "id": 1299479509,
       "name": "card-pdf-service",
       "full_name": "bridge-craftwork/card-pdf-service",
       "description": "card-pdf-service",
@@ -15354,62 +15378,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 1100,
           "deletions": 20
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 20,
           "deletions": 5
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 34,
           "deletions": 15
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 87,
           "deletions": 67
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -15481,8 +15505,8 @@
         {
           "month": "Oct 2026",
           "month_short": "Oct",
-          "additions": 1082,
-          "deletions": 4,
+          "additions": 1078,
+          "deletions": 0,
           "net": 1078
         },
         {
@@ -15507,7 +15531,7 @@
       "is_fork": false
     },
     {
-      "id": 1910083055,
+      "id": 1862440378,
       "name": "celestron-starsense-controller",
       "full_name": "harmonic-systems-home/celestron-starsense-controller",
       "description": "celestron-starsense-controller",
@@ -15534,62 +15558,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 362,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -15687,7 +15711,7 @@
       "is_fork": false
     },
     {
-      "id": 3585344834,
+      "id": 1848016744,
       "name": "celestron-workbench",
       "full_name": "harmonic-systems-home/celestron-workbench",
       "description": "Celestron Workbench",
@@ -15853,62 +15877,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 45791,
           "deletions": 1677
         },
         {
-          "date": "2026-11-03",
-          "additions": 710,
-          "deletions": 23
+          "date": "2026-11-04",
+          "additions": 1599,
+          "deletions": 31
         },
         {
-          "date": "2026-11-10",
-          "additions": 2996,
-          "deletions": 58
+          "date": "2026-11-11",
+          "additions": 3659,
+          "deletions": 137
         },
         {
-          "date": "2026-11-17",
-          "additions": 15240,
-          "deletions": 1861
+          "date": "2026-11-18",
+          "additions": 13984,
+          "deletions": 1848
         },
         {
-          "date": "2026-11-24",
-          "additions": 1941,
-          "deletions": 197
+          "date": "2026-11-25",
+          "additions": 1645,
+          "deletions": 123
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 196,
           "deletions": 28
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 63,
           "deletions": 10
         }
@@ -16006,7 +16030,7 @@
       "is_fork": false
     },
     {
-      "id": 2044570180,
+      "id": 3425978595,
       "name": "claude-bridge-plugins",
       "full_name": "bridge-craftwork/claude-bridge-plugins",
       "description": "bridge-craftwork Claude Code plugins",
@@ -16033,62 +16057,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -16186,7 +16210,7 @@
       "is_fork": false
     },
     {
-      "id": 2351898373,
+      "id": 2735239933,
       "name": "convention-card",
       "full_name": "bridge-craftwork/convention-card",
       "description": "convention-card",
@@ -16531,64 +16555,64 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
-          "additions": 1566,
-          "deletions": 254
+          "date": "2026-09-23",
+          "additions": 1543,
+          "deletions": 247
         },
         {
-          "date": "2026-09-29",
-          "additions": 46798,
-          "deletions": 5564
+          "date": "2026-09-30",
+          "additions": 48725,
+          "deletions": 6122
         },
         {
-          "date": "2026-10-06",
-          "additions": 1927,
-          "deletions": 558
+          "date": "2026-10-07",
+          "additions": 0,
+          "deletions": 0
         },
         {
-          "date": "2026-10-13",
-          "additions": 948,
-          "deletions": 121
+          "date": "2026-10-14",
+          "additions": 1386,
+          "deletions": 122
         },
         {
-          "date": "2026-10-20",
-          "additions": 1583,
-          "deletions": 172
+          "date": "2026-10-21",
+          "additions": 1145,
+          "deletions": 171
         },
         {
-          "date": "2026-10-27",
-          "additions": 12416,
-          "deletions": 2404
+          "date": "2026-10-28",
+          "additions": 12615,
+          "deletions": 2445
         },
         {
-          "date": "2026-11-03",
-          "additions": 208,
-          "deletions": 42
+          "date": "2026-11-04",
+          "additions": 9,
+          "deletions": 1
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 19150,
           "deletions": 17019
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 3443,
           "deletions": 792
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 50884,
           "deletions": 1282
         },
         {
-          "date": "2026-12-01",
-          "additions": 2072,
-          "deletions": 181
+          "date": "2026-12-02",
+          "additions": 2092,
+          "deletions": 200
         },
         {
-          "date": "2026-12-08",
-          "additions": 6265,
-          "deletions": 105
+          "date": "2026-12-09",
+          "additions": 6245,
+          "deletions": 86
         }
       ],
       "monthly_loc_changes": [
@@ -16658,16 +16682,16 @@
         {
           "month": "Oct 2026",
           "month_short": "Oct",
-          "additions": 24293,
-          "deletions": 5324,
-          "net": 18969
+          "additions": 24302,
+          "deletions": 5331,
+          "net": 18971
         },
         {
           "month": "Nov 2026",
           "month_short": "Nov",
-          "additions": 29871,
-          "deletions": 18665,
-          "net": 11206
+          "additions": 32786,
+          "deletions": 18747,
+          "net": 14039
         },
         {
           "month": "Dec 2026",
@@ -16745,7 +16769,7 @@
       "is_fork": false
     },
     {
-      "id": 3308104045,
+      "id": 2863195927,
       "name": "dealer-legacy-shuffle",
       "full_name": "bridge-craftwork/dealer-legacy-shuffle",
       "description": "dealer-legacy-shuffle",
@@ -16789,62 +16813,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 279,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -16949,7 +16973,7 @@
       "is_fork": false
     },
     {
-      "id": 2245728476,
+      "id": 2319081614,
       "name": "Dealer3",
       "full_name": "bridge-craftwork/Dealer3",
       "description": "dealer3",
@@ -17278,62 +17302,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 2,
           "deletions": 2
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 384,
           "deletions": 18
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 4,
           "deletions": 2
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 2032,
           "deletions": 179
         }
@@ -17398,9 +17422,9 @@
         {
           "month": "Sep 2026",
           "month_short": "Sep",
-          "additions": 32203,
-          "deletions": 4033,
-          "net": 28170
+          "additions": 38098,
+          "deletions": 4224,
+          "net": 33874
         },
         {
           "month": "Oct 2026",
@@ -17474,7 +17498,7 @@
       "is_fork": false
     },
     {
-      "id": 2014125690,
+      "id": 185621127,
       "name": "EDGAR-Defense-Toolkit",
       "full_name": "bridge-craftwork/EDGAR-Defense-Toolkit",
       "description": "EDGAR Defense Toolkit",
@@ -17588,62 +17612,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -17754,7 +17778,7 @@
       "is_fork": false
     },
     {
-      "id": 3119772543,
+      "id": 1291044874,
       "name": "family-computing",
       "full_name": "harmonic-systems-home/family-computing",
       "description": "Family Computing",
@@ -17942,62 +17966,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
-          "additions": 364,
-          "deletions": 0
+          "date": "2026-09-23",
+          "additions": 679,
+          "deletions": 36
         },
         {
-          "date": "2026-09-29",
-          "additions": 11009,
-          "deletions": 123
+          "date": "2026-09-30",
+          "additions": 10782,
+          "deletions": 87
         },
         {
-          "date": "2026-10-06",
-          "additions": 88,
-          "deletions": 0
-        },
-        {
-          "date": "2026-10-13",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
-          "additions": 72,
-          "deletions": 8
+          "date": "2026-10-14",
+          "additions": 0,
+          "deletions": 0
         },
         {
-          "date": "2026-10-27",
-          "additions": 555,
-          "deletions": 31
+          "date": "2026-10-21",
+          "additions": 137,
+          "deletions": 24
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-10-28",
+          "additions": 490,
+          "deletions": 15
+        },
+        {
+          "date": "2026-11-04",
           "additions": 21,
           "deletions": 1
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 182,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
-          "additions": 2433,
+          "date": "2026-11-18",
+          "additions": 2458,
           "deletions": 451
         },
         {
-          "date": "2026-11-24",
-          "additions": 25,
+          "date": "2026-11-25",
+          "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 13,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 17,
           "deletions": 1
         }
@@ -18062,9 +18086,9 @@
         {
           "month": "Sep 2026",
           "month_short": "Sep",
-          "additions": 825,
-          "deletions": 47,
-          "net": 778
+          "additions": 679,
+          "deletions": 36,
+          "net": 643
         },
         {
           "month": "Oct 2026",
@@ -18095,7 +18119,7 @@
       "is_fork": false
     },
     {
-      "id": 2783288287,
+      "id": 2907766875,
       "name": "frameo-ha-panel",
       "full_name": "Rick-Wilson/frameo-ha-panel",
       "description": "Frameo \u2192 Home Assistant hybrid",
@@ -18130,62 +18154,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 824,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 23,
           "deletions": 9
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -18283,7 +18307,7 @@
       "is_fork": false
     },
     {
-      "id": 1497420648,
+      "id": 3373538262,
       "name": "harmonic-systems-private",
       "full_name": "harmonic-systems-home/harmonic-systems-private",
       "description": "harmonic-systems-private",
@@ -18308,62 +18332,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 281,
           "deletions": 43
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -18461,7 +18485,7 @@
       "is_fork": false
     },
     {
-      "id": 592020204,
+      "id": 249553410,
       "name": "harmonic-systems-site",
       "full_name": "harmonic-systems-home/harmonic-systems-site",
       "description": "harmonic-systems-site",
@@ -18528,62 +18552,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 37714,
           "deletions": 873
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 99,
           "deletions": 24
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 166,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -18681,7 +18705,7 @@
       "is_fork": false
     },
     {
-      "id": 2310090371,
+      "id": 2890888664,
       "name": "Holiday-Lights",
       "full_name": "harmonic-systems-home/Holiday-Lights",
       "description": "Holiday Lights",
@@ -18783,62 +18807,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 2193,
           "deletions": 298
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 174,
           "deletions": 38
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 148,
           "deletions": 31
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 89,
           "deletions": 8
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 771,
           "deletions": 138
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 97,
           "deletions": 54
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -18936,7 +18960,7 @@
       "is_fork": false
     },
     {
-      "id": 2547052829,
+      "id": 2370236648,
       "name": "Home-Assistant",
       "full_name": "harmonic-systems-home/Home-Assistant",
       "description": "Home Assistant Configuration",
@@ -19218,62 +19242,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 713,
           "deletions": 41
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 140,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 856,
           "deletions": 180
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 68,
           "deletions": 11
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 134,
           "deletions": 1185
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 187,
           "deletions": 45
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 609,
           "deletions": 11
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 221,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 141,
           "deletions": 12
         }
@@ -19371,7 +19395,7 @@
       "is_fork": false
     },
     {
-      "id": 2975223607,
+      "id": 3592276517,
       "name": "ice-queue",
       "full_name": "harmonic-systems-home/ice-queue",
       "description": "Repository: ice-queue",
@@ -19455,62 +19479,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 35,
           "deletions": 4
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 267,
           "deletions": 96
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 5913,
           "deletions": 1178
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -19608,7 +19632,7 @@
       "is_fork": false
     },
     {
-      "id": 1390367594,
+      "id": 1549628369,
       "name": "Justin-s-Pool",
       "full_name": "harmonic-systems-home/Justin-s-Pool",
       "description": "Justin's Pool \u2014 System Map",
@@ -19704,62 +19728,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 9,
           "deletions": 4
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -19857,7 +19881,7 @@
       "is_fork": false
     },
     {
-      "id": 3900689761,
+      "id": 3830036513,
       "name": "Justin-s-Pool-data",
       "full_name": "harmonic-systems-home/Justin-s-Pool-data",
       "description": "Justin-s-Pool-data",
@@ -19930,62 +19954,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -20083,7 +20107,7 @@
       "is_fork": false
     },
     {
-      "id": 480427577,
+      "id": 471662599,
       "name": "Kennit-App",
       "full_name": "harmonic-systems-home/Kennit-App",
       "description": "Repository: Kennit-App",
@@ -20204,62 +20228,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 1,
           "deletions": 2
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -20296,9 +20320,9 @@
         {
           "month": "May 2026",
           "month_short": "May",
-          "additions": 17751,
-          "deletions": 6199,
-          "net": 11552
+          "additions": 16610,
+          "deletions": 5271,
+          "net": 11339
         },
         {
           "month": "Jun 2026",
@@ -20357,7 +20381,7 @@
       "is_fork": false
     },
     {
-      "id": 4240705528,
+      "id": 4111434855,
       "name": "kennit-decks",
       "full_name": "harmonic-systems-home/kennit-decks",
       "description": "Kennit decks",
@@ -20390,62 +20414,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -20580,7 +20604,7 @@
       "is_fork": false
     },
     {
-      "id": 1421069265,
+      "id": 1082391357,
       "name": "lesson-library",
       "full_name": "bridge-craftwork/lesson-library",
       "description": "lesson-library",
@@ -20623,62 +20647,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -20776,7 +20800,7 @@
       "is_fork": false
     },
     {
-      "id": 3790203861,
+      "id": 2012447486,
       "name": "lesson-stage",
       "full_name": "bridge-craftwork/lesson-stage",
       "description": "lesson-stage",
@@ -20868,62 +20892,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 228,
           "deletions": 4
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
-          "additions": 0,
-          "deletions": 0
-        },
-        {
-          "date": "2026-10-27",
+          "date": "2026-10-21",
           "additions": 795,
           "deletions": 56
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-02",
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "date": "2026-12-09",
           "additions": 976,
           "deletions": 37
         }
@@ -21021,7 +21045,7 @@
       "is_fork": false
     },
     {
-      "id": 3684061429,
+      "id": 1163139910,
       "name": "lesson-studio",
       "full_name": "bridge-craftwork/lesson-studio",
       "description": "lesson-studio",
@@ -21117,62 +21141,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
-          "additions": 0,
-          "deletions": 0
-        },
-        {
-          "date": "2026-10-27",
+          "date": "2026-10-21",
           "additions": 30,
           "deletions": 335
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-04",
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "date": "2026-11-11",
           "additions": 244,
           "deletions": 3
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -21270,7 +21294,7 @@
       "is_fork": false
     },
     {
-      "id": 3942373147,
+      "id": 3673228065,
       "name": "lillian-shed-design",
       "full_name": "harmonic-systems-home/lillian-shed-design",
       "description": "Lillian Drive Backyard Shed",
@@ -21283,7 +21307,7 @@
         "Shell": 53
       },
       "commits": 47,
-      "recent_commits": 4,
+      "recent_commits": 2,
       "last_commit": "2026-09-18T07:17:18-07:00",
       "created_at": "2026-09-18T07:17:18-07:00",
       "updated_at": "2026-09-18T07:17:18-07:00",
@@ -21334,62 +21358,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -21487,7 +21511,7 @@
       "is_fork": false
     },
     {
-      "id": 3112726500,
+      "id": 1788266712,
       "name": "lillian-shed-model",
       "full_name": "harmonic-systems-home/lillian-shed-model",
       "description": "Lillian Drive Shed \u2014 interactive model",
@@ -21497,7 +21521,7 @@
       "open_issues": 0,
       "loc": {},
       "commits": 14,
-      "recent_commits": 3,
+      "recent_commits": 1,
       "last_commit": "2026-09-17T10:17:50-07:00",
       "created_at": "2026-09-17T10:17:50-07:00",
       "updated_at": "2026-09-17T10:17:50-07:00",
@@ -21530,62 +21554,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -21683,7 +21707,7 @@
       "is_fork": false
     },
     {
-      "id": 4064106014,
+      "id": 1824171164,
       "name": "Livermore-Bridge-Club",
       "full_name": "harmonic-systems-home/Livermore-Bridge-Club",
       "description": "Livermore Bridge Club website",
@@ -21708,62 +21732,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 645,
           "deletions": 114
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -21861,7 +21885,7 @@
       "is_fork": false
     },
     {
-      "id": 3020176315,
+      "id": 3756577410,
       "name": "map-generation-toolset",
       "full_name": "harmonic-systems-home/map-generation-toolset",
       "description": "maptool",
@@ -21934,62 +21958,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 1,
           "deletions": 1
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 288,
           "deletions": 73
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -22026,9 +22050,9 @@
         {
           "month": "May 2026",
           "month_short": "May",
-          "additions": 3816,
-          "deletions": 342,
-          "net": 3474
+          "additions": 3626,
+          "deletions": 286,
+          "net": 3340
         },
         {
           "month": "Jun 2026",
@@ -22087,7 +22111,7 @@
       "is_fork": false
     },
     {
-      "id": 2484688364,
+      "id": 436394620,
       "name": "pbn-to-pdf",
       "full_name": "bridge-craftwork/pbn-to-pdf",
       "description": "pbn-to-pdf",
@@ -22360,62 +22384,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
-          "additions": 174,
-          "deletions": 16
+          "date": "2026-10-21",
+          "additions": 1430,
+          "deletions": 194
         },
         {
-          "date": "2026-10-27",
-          "additions": 1256,
-          "deletions": 178
-        },
-        {
-          "date": "2026-11-03",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-11",
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "date": "2026-11-18",
           "additions": 1497,
           "deletions": 54
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -22473,16 +22497,16 @@
         {
           "month": "Aug 2026",
           "month_short": "Aug",
-          "additions": 11366,
-          "deletions": 2058,
-          "net": 9308
+          "additions": 11210,
+          "deletions": 2054,
+          "net": 9156
         },
         {
           "month": "Sep 2026",
           "month_short": "Sep",
-          "additions": 5301,
-          "deletions": 20566,
-          "net": -15265
+          "additions": 5315,
+          "deletions": 20568,
+          "net": -15253
         },
         {
           "month": "Oct 2026",
@@ -22574,7 +22598,7 @@
       "is_fork": false
     },
     {
-      "id": 4253922641,
+      "id": 2518061472,
       "name": "pbs-bbo-extension",
       "full_name": "bridge-craftwork/pbs-bbo-extension",
       "description": "PBS for BBO - Browser Extension",
@@ -22706,62 +22730,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 292,
           "deletions": 17
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 14,
           "deletions": 5
         },
         {
-          "date": "2026-10-06",
-          "additions": 0,
-          "deletions": 0
-        },
-        {
-          "date": "2026-10-13",
+          "date": "2026-10-07",
           "additions": 22,
           "deletions": 11
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-21",
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "date": "2026-10-28",
           "additions": 26,
           "deletions": 1
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 95,
           "deletions": 14
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -22859,7 +22883,7 @@
       "is_fork": false
     },
     {
-      "id": 3912439400,
+      "id": 3314473193,
       "name": "pdf-handouts",
       "full_name": "bridge-craftwork/pdf-handouts",
       "description": "PDF Handouts",
@@ -22979,62 +23003,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 1,
           "deletions": 1
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 4,
           "deletions": 2
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -23099,9 +23123,9 @@
         {
           "month": "Sep 2026",
           "month_short": "Sep",
-          "additions": 596,
-          "deletions": 12,
-          "net": 584
+          "additions": 843,
+          "deletions": 66,
+          "net": 777
         },
         {
           "month": "Oct 2026",
@@ -23157,7 +23181,7 @@
       "is_fork": false
     },
     {
-      "id": 2099375409,
+      "id": 3670680865,
       "name": "photo-library",
       "full_name": "harmonic-systems-home/photo-library",
       "description": "Photo library",
@@ -23232,62 +23256,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 6574,
           "deletions": 719
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 62189,
           "deletions": 3395
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 287,
           "deletions": 47
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -23385,7 +23409,7 @@
       "is_fork": false
     },
     {
-      "id": 939045546,
+      "id": 3171225028,
       "name": "pool-pad-controller",
       "full_name": "harmonic-systems-home/pool-pad-controller",
       "description": "Pool Pad Controller (PPC)",
@@ -23410,62 +23434,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -23563,7 +23587,7 @@
       "is_fork": false
     },
     {
-      "id": 2368261920,
+      "id": 1152659491,
       "name": "rpdd-library",
       "full_name": "bridge-craftwork/rpdd-library",
       "description": "rpdd-library",
@@ -23614,62 +23638,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 4,
           "deletions": 2
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -23767,7 +23791,7 @@
       "is_fork": false
     },
     {
-      "id": 2127150927,
+      "id": 4231594643,
       "name": "rpdd-reader",
       "full_name": "bridge-craftwork/rpdd-reader",
       "description": "rpdd-reader",
@@ -23815,62 +23839,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -23975,7 +23999,7 @@
       "is_fork": false
     },
     {
-      "id": 1701411483,
+      "id": 2100383658,
       "name": "rusty-bidding-bot",
       "full_name": "bridge-craftwork/rusty-bidding-bot",
       "description": "rusty-bidding-bot",
@@ -23986,16 +24010,16 @@
       "loc": {
         "CSS": 512,
         "JavaScript": 4689,
-        "Python": 26803,
-        "Rust": 59432,
+        "Python": 27710,
+        "Rust": 62678,
         "Shell": 465,
         "TOML": 170
       },
-      "commits": 1111,
-      "recent_commits": 1111,
-      "last_commit": "2026-12-14T23:34:03-08:00",
-      "created_at": "2026-12-14T23:34:03-08:00",
-      "updated_at": "2026-12-14T23:34:03-08:00",
+      "commits": 1137,
+      "recent_commits": 1137,
+      "last_commit": "2026-12-15T18:17:35-08:00",
+      "created_at": "2026-12-15T18:17:35-08:00",
+      "updated_at": "2026-12-15T18:17:35-08:00",
       "url": "https://github.com/bridge-craftwork/rusty-bidding-bot",
       "commit_history": [
         {
@@ -24351,68 +24375,74 @@
           "commits": 46,
           "additions": 0,
           "deletions": 0
+        },
+        {
+          "date": "2026-12-15",
+          "commits": 26,
+          "additions": 0,
+          "deletions": 0
         }
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
-          "additions": 177531,
-          "deletions": 3601
+          "date": "2026-09-23",
+          "additions": 173981,
+          "deletions": 3424
         },
         {
-          "date": "2026-09-29",
-          "additions": 46955,
-          "deletions": 5529
+          "date": "2026-09-30",
+          "additions": 64307,
+          "deletions": 5660
         },
         {
-          "date": "2026-10-06",
-          "additions": 28730,
-          "deletions": 2261
+          "date": "2026-10-07",
+          "additions": 11620,
+          "deletions": 2188
         },
         {
-          "date": "2026-10-13",
-          "additions": 13591,
-          "deletions": 305
+          "date": "2026-10-14",
+          "additions": 13349,
+          "deletions": 247
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 366,
           "deletions": 12
         },
         {
-          "date": "2026-10-27",
-          "additions": 6179,
-          "deletions": 1640
+          "date": "2026-10-28",
+          "additions": 6210,
+          "deletions": 1655
         },
         {
-          "date": "2026-11-03",
-          "additions": 19609,
-          "deletions": 649
+          "date": "2026-11-04",
+          "additions": 19587,
+          "deletions": 643
         },
         {
-          "date": "2026-11-10",
-          "additions": 14065,
-          "deletions": 48056
+          "date": "2026-11-11",
+          "additions": 14056,
+          "deletions": 48047
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 8431,
           "deletions": 776
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 21043,
           "deletions": 362
         },
         {
-          "date": "2026-12-01",
-          "additions": 35240,
-          "deletions": 1038
+          "date": "2026-12-02",
+          "additions": 68608,
+          "deletions": 1079
         },
         {
-          "date": "2026-12-08",
-          "additions": 86596,
-          "deletions": 4912
+          "date": "2026-12-09",
+          "additions": 58968,
+          "deletions": 5142
         }
       ],
       "monthly_loc_changes": [
@@ -24475,16 +24505,16 @@
         {
           "month": "Sep 2026",
           "month_short": "Sep",
-          "additions": 204022,
-          "deletions": 4967,
-          "net": 199055
+          "additions": 203406,
+          "deletions": 4966,
+          "net": 198440
         },
         {
           "month": "Oct 2026",
           "month_short": "Oct",
-          "additions": 74457,
-          "deletions": 5504,
-          "net": 68953
+          "additions": 88874,
+          "deletions": 5495,
+          "net": 83379
         },
         {
           "month": "Nov 2026",
@@ -24496,12 +24526,18 @@
         {
           "month": "Dec 2026",
           "month_short": "Dec",
-          "additions": 121836,
-          "deletions": 5950,
-          "net": 115886
+          "additions": 127576,
+          "deletions": 6221,
+          "net": 121355
         }
       ],
       "releases": [
+        {
+          "tag": "v0.27.0",
+          "date": "2026-12-15T03:16:58-08:00",
+          "message": "Merge pull request #195 from bridge-craftwork/release-0.27.0",
+          "repo": "rusty-bidding-bot"
+        },
         {
           "tag": "v0.26.0",
           "date": "2026-12-14T23:03:01-08:00",
@@ -24555,12 +24591,6 @@
           "date": "2026-11-20T15:52:47-08:00",
           "message": "Merge pull request #100 from bridge-craftwork/release/0.19.0",
           "repo": "rusty-bidding-bot"
-        },
-        {
-          "tag": "v0.18.0",
-          "date": "2026-11-20T15:02:29-08:00",
-          "message": "Merge pull request #99 from bridge-craftwork/release/0.18.0",
-          "repo": "rusty-bidding-bot"
         }
       ],
       "progress": 100,
@@ -24569,7 +24599,7 @@
       "is_fork": false
     },
     {
-      "id": 264848549,
+      "id": 3660134767,
       "name": "rusty-seat-service",
       "full_name": "bridge-craftwork/rusty-seat-service",
       "description": "rusty-seat-service",
@@ -24580,15 +24610,15 @@
       "loc": {
         "Dockerfile": 35,
         "Python": 238,
-        "Rust": 2122,
+        "Rust": 2307,
         "Shell": 149,
         "TOML": 31
       },
-      "commits": 67,
-      "recent_commits": 67,
-      "last_commit": "2026-12-14T13:09:37-08:00",
-      "created_at": "2026-12-14T13:09:37-08:00",
-      "updated_at": "2026-12-14T13:09:37-08:00",
+      "commits": 74,
+      "recent_commits": 74,
+      "last_commit": "2026-12-15T09:50:03-08:00",
+      "created_at": "2026-12-15T09:50:03-08:00",
+      "updated_at": "2026-12-15T09:50:03-08:00",
       "url": "https://github.com/bridge-craftwork/rusty-seat-service",
       "commit_history": [
         {
@@ -24707,7 +24737,7 @@
         },
         {
           "date": "2026-12-13",
-          "commits": 8,
+          "commits": 10,
           "additions": 0,
           "deletions": 0
         },
@@ -24716,68 +24746,74 @@
           "commits": 2,
           "additions": 0,
           "deletions": 0
+        },
+        {
+          "date": "2026-12-15",
+          "commits": 5,
+          "additions": 0,
+          "deletions": 0
         }
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
-          "additions": 0,
-          "deletions": 0
+          "date": "2026-09-30",
+          "additions": 4785,
+          "deletions": 38
         },
         {
-          "date": "2026-10-06",
-          "additions": 6818,
-          "deletions": 113
+          "date": "2026-10-07",
+          "additions": 2042,
+          "deletions": 84
         },
         {
-          "date": "2026-10-13",
-          "additions": 32,
-          "deletions": 21
+          "date": "2026-10-14",
+          "additions": 23,
+          "deletions": 12
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 11,
           "deletions": 11
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 40,
           "deletions": 336
         },
         {
-          "date": "2026-11-03",
-          "additions": 0,
-          "deletions": 0
-        },
-        {
-          "date": "2026-11-10",
+          "date": "2026-11-04",
           "additions": 11,
           "deletions": 11
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-11",
+          "additions": 0,
+          "deletions": 0
+        },
+        {
+          "date": "2026-11-18",
           "additions": 174,
           "deletions": 89
         },
         {
-          "date": "2026-11-24",
-          "additions": 658,
-          "deletions": 27
+          "date": "2026-11-25",
+          "additions": 791,
+          "deletions": 28
         },
         {
-          "date": "2026-12-01",
-          "additions": 670,
-          "deletions": 77
+          "date": "2026-12-02",
+          "additions": 537,
+          "deletions": 76
         },
         {
-          "date": "2026-12-08",
-          "additions": 103,
-          "deletions": 73
+          "date": "2026-12-09",
+          "additions": 404,
+          "deletions": 125
         }
       ],
       "monthly_loc_changes": [
@@ -24861,12 +24897,24 @@
         {
           "month": "Dec 2026",
           "month_short": "Dec",
-          "additions": 773,
-          "deletions": 150,
-          "net": 623
+          "additions": 1074,
+          "deletions": 202,
+          "net": 872
         }
       ],
       "releases": [
+        {
+          "tag": "v0.12.1",
+          "date": "2026-12-15T09:50:07-08:00",
+          "message": "v0.12.1: explanation-standard switch (RUSTY_EXPLANATIONS, default brill: no change); rbb v0.27.0",
+          "repo": "rusty-seat-service"
+        },
+        {
+          "tag": "v0.12.0",
+          "date": "2026-12-15T03:25:36-08:00",
+          "message": "v0.12.0: rusty-bidding-bot v0.27.0 (rules 46), convention-card v0.65.0. Rollback: v0.11.0.",
+          "repo": "rusty-seat-service"
+        },
         {
           "tag": "v0.11.0",
           "date": "2026-12-13T17:01:07-08:00",
@@ -24914,18 +24962,6 @@
           "date": "2026-12-05T13:24:16-08:00",
           "message": "v0.6.0: rusty-bidding-bot v0.20.0 (rules number 37)",
           "repo": "rusty-seat-service"
-        },
-        {
-          "tag": "v0.5.0",
-          "date": "2026-12-03T10:01:37-08:00",
-          "message": "v0.5.0: DASHBOARD_SECRET optional (#12); players in GET / (#11)",
-          "repo": "rusty-seat-service"
-        },
-        {
-          "tag": "v0.4.1",
-          "date": "2026-12-01T07:40:16-08:00",
-          "message": "Rollback point: the build live before the players change (2026-12-01)",
-          "repo": "rusty-seat-service"
         }
       ],
       "progress": 80,
@@ -24934,7 +24970,7 @@
       "is_fork": false
     },
     {
-      "id": 372941457,
+      "id": 320233847,
       "name": "Synology-NAS",
       "full_name": "harmonic-systems-home/Synology-NAS",
       "description": "Synology NAS",
@@ -24987,62 +25023,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 61,
           "deletions": 1
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -25140,7 +25176,7 @@
       "is_fork": false
     },
     {
-      "id": 1467553508,
+      "id": 3336890028,
       "name": "Vibe-Dashboard",
       "full_name": "harmonic-systems-home/Vibe-Dashboard",
       "description": "Vibe Dashboard",
@@ -25154,9 +25190,9 @@
       },
       "commits": 326,
       "recent_commits": 101,
-      "last_commit": "2026-12-15T02:00:15-08:00",
-      "created_at": "2026-12-15T02:00:15-08:00",
-      "updated_at": "2026-12-15T02:00:15-08:00",
+      "last_commit": "2026-12-15T10:10:02Z",
+      "created_at": "2026-12-15T10:10:02Z",
+      "updated_at": "2026-12-15T10:10:02Z",
       "url": "https://github.com/harmonic-systems-home/Vibe-Dashboard",
       "commit_history": [
         {
@@ -26628,66 +26664,72 @@
           "commits": 1,
           "additions": 0,
           "deletions": 0
+        },
+        {
+          "date": "2026-12-15",
+          "commits": 1,
+          "additions": 0,
+          "deletions": 0
         }
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 83,
           "deletions": 41
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 340,
           "deletions": 147
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 77,
           "deletions": 35
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 69,
           "deletions": 27
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 72,
           "deletions": 30
         },
         {
-          "date": "2026-10-27",
-          "additions": 83,
-          "deletions": 41
+          "date": "2026-10-28",
+          "additions": 1017,
+          "deletions": 1335
         },
         {
-          "date": "2026-11-03",
-          "additions": 997,
-          "deletions": 1321
+          "date": "2026-11-04",
+          "additions": 63,
+          "deletions": 27
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 73,
           "deletions": 31
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 1990,
           "deletions": 231
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 335,
           "deletions": 143
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 349,
           "deletions": 218
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 6993,
           "deletions": 227
         }
@@ -26731,15 +26773,15 @@
         {
           "month": "Jun 2026",
           "month_short": "Jun",
-          "additions": 807,
-          "deletions": 336,
+          "additions": 800,
+          "deletions": 329,
           "net": 471
         },
         {
           "month": "Jul 2026",
           "month_short": "Jul",
-          "additions": 1127,
-          "deletions": 236,
+          "additions": 1123,
+          "deletions": 232,
           "net": 891
         },
         {
@@ -26752,30 +26794,30 @@
         {
           "month": "Sep 2026",
           "month_short": "Sep",
-          "additions": 8562,
-          "deletions": 193,
-          "net": 8369
+          "additions": 8570,
+          "deletions": 195,
+          "net": 8375
         },
         {
           "month": "Oct 2026",
           "month_short": "Oct",
-          "additions": 584,
-          "deletions": 253,
+          "additions": 582,
+          "deletions": 251,
           "net": 331
         },
         {
           "month": "Nov 2026",
           "month_short": "Nov",
-          "additions": 3387,
-          "deletions": 1717,
-          "net": 1670
+          "additions": 3346,
+          "deletions": 1693,
+          "net": 1653
         },
         {
           "month": "Dec 2026",
           "month_short": "Dec",
-          "additions": 7342,
-          "deletions": 445,
-          "net": 6897
+          "additions": 7385,
+          "deletions": 471,
+          "net": 6914
         }
       ],
       "releases": [],
@@ -26785,7 +26827,7 @@
       "is_fork": false
     },
     {
-      "id": 2097036959,
+      "id": 2649938783,
       "name": "wellness-center",
       "full_name": "harmonic-systems-home/wellness-center",
       "description": "Wellness Center",
@@ -26820,62 +26862,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 0,
           "deletions": 0
         }
@@ -26973,7 +27015,7 @@
       "is_fork": false
     },
     {
-      "id": 94375679,
+      "id": 1301254869,
       "name": "zoom-sdk-trial",
       "full_name": "bridge-craftwork/zoom-sdk-trial",
       "description": "zoom-sdk-trial",
@@ -27008,62 +27050,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 2580,
           "deletions": 2
         }
@@ -27161,7 +27203,7 @@
       "is_fork": false
     },
     {
-      "id": 908360251,
+      "id": 1729973069,
       "name": "zoom-tokens",
       "full_name": "bridge-craftwork/zoom-tokens",
       "description": "zoom-tokens",
@@ -27194,62 +27236,62 @@
       ],
       "code_changes": [
         {
-          "date": "2026-09-22",
+          "date": "2026-09-23",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-09-30",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-06",
+          "date": "2026-10-07",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-13",
+          "date": "2026-10-14",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-10-21",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-10-27",
+          "date": "2026-10-28",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-03",
+          "date": "2026-11-04",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-10",
+          "date": "2026-11-11",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-18",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "additions": 0,
           "deletions": 0
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "additions": 377,
           "deletions": 2
         }
@@ -27348,6 +27390,30 @@
     }
   ],
   "releases": [
+    {
+      "tag": "v2.4.0",
+      "date": "2026-12-15T15:40:56-08:00",
+      "message": "bridge-solver 2.4.0",
+      "repo": "bridge-solver"
+    },
+    {
+      "tag": "v0.12.1",
+      "date": "2026-12-15T09:50:07-08:00",
+      "message": "v0.12.1: explanation-standard switch (RUSTY_EXPLANATIONS, default brill: no change); rbb v0.27.0",
+      "repo": "rusty-seat-service"
+    },
+    {
+      "tag": "v0.12.0",
+      "date": "2026-12-15T03:25:36-08:00",
+      "message": "v0.12.0: rusty-bidding-bot v0.27.0 (rules 46), convention-card v0.65.0. Rollback: v0.11.0.",
+      "repo": "rusty-seat-service"
+    },
+    {
+      "tag": "v0.27.0",
+      "date": "2026-12-15T03:16:58-08:00",
+      "message": "Merge pull request #195 from bridge-craftwork/release-0.27.0",
+      "repo": "rusty-bidding-bot"
+    },
     {
       "tag": "v0.65.0",
       "date": "2026-12-14T23:27:08-08:00",
@@ -27475,22 +27541,10 @@
       "repo": "rusty-bidding-bot"
     },
     {
-      "tag": "v0.5.0",
-      "date": "2026-12-03T10:01:37-08:00",
-      "message": "v0.5.0: DASHBOARD_SECRET optional (#12); players in GET / (#11)",
-      "repo": "rusty-seat-service"
-    },
-    {
       "tag": "v0.61.0",
       "date": "2026-12-01T22:41:50-08:00",
       "message": "Merge pull request #171 from bridge-craftwork/field-types-bot-reads",
       "repo": "convention-card"
-    },
-    {
-      "tag": "v0.4.1",
-      "date": "2026-12-01T07:40:16-08:00",
-      "message": "Rollback point: the build live before the players change (2026-12-01)",
-      "repo": "rusty-seat-service"
     },
     {
       "tag": "v0.60.1",
@@ -27538,12 +27592,6 @@
       "tag": "v0.19.0",
       "date": "2026-11-20T15:52:47-08:00",
       "message": "Merge pull request #100 from bridge-craftwork/release/0.19.0",
-      "repo": "rusty-bidding-bot"
-    },
-    {
-      "tag": "v0.18.0",
-      "date": "2026-11-20T15:02:29-08:00",
-      "message": "Merge pull request #99 from bridge-craftwork/release/0.18.0",
       "repo": "rusty-bidding-bot"
     },
     {
