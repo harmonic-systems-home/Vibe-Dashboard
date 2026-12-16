@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T02:52:55.022087+00:00",
+ "generated_at": "2026-12-16T10:11:44.079656+00:00",
  "about": "Lightweight overview of every repository in the portfolio: what each project is, how they relate, current status, recent work and planned next steps. No daily time series; see the files listed under 'related_files' for those. Curated fields (description, area, kind, depends_on, docs, next_steps, priority, status overrides) come from portfolio_notes.json; everything else is regenerated daily.",
  "field_guide": {
   "status": "active = commit in last 14 days; recent = last 60; dormant = last year; inactive = older. A curated value overrides this.",
@@ -32,7 +32,7 @@
    "active": 24,
    "inactive": 1
   },
-  "total_loc": 533206,
+  "total_loc": 534686,
   "open_issues_public": 152
  },
  "current_focus": [
@@ -42,19 +42,19 @@
   },
   {
    "name": "rusty-bidding-bot",
-   "commits_last_30_days": 444
+   "commits_last_30_days": 452
   },
   {
    "name": "convention-card",
    "commits_last_30_days": 128
   },
   {
-   "name": "Bridge-Classroom",
-   "commits_last_30_days": 117
+   "name": "celestron-workbench",
+   "commits_last_30_days": 120
   },
   {
-   "name": "celestron-workbench",
-   "commits_last_30_days": 115
+   "name": "Bridge-Classroom",
+   "commits_last_30_days": 117
   },
   {
    "name": "Better-BBO-Convention-Card",
@@ -540,7 +540,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-08-05",
-    "days_since_last_commit": 131,
+    "days_since_last_commit": 132,
     "commits_last_30_days": 0,
     "commits_total": 11,
     "loc": 1295,
@@ -649,11 +649,11 @@
    "status_note": "M3 in progress (per README)",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-12",
-    "days_since_last_commit": 2,
-    "commits_last_30_days": 115,
-    "commits_total": 189,
-    "loc": 47249,
+    "last_commit": "2026-12-15",
+    "days_since_last_commit": 0,
+    "commits_last_30_days": 120,
+    "commits_total": 194,
+    "loc": 47402,
     "top_languages": [
      "Rust",
      "Swift",
@@ -683,6 +683,26 @@
    "recent_accomplishments": {
     "commits": [
      {
+      "date": "2026-12-15",
+      "subject": "Moon mosaic finishing: a brightened greyscale JPEG, an opaque TIFF, and the telescope in the report"
+     },
+     {
+      "date": "2026-12-15",
+      "subject": "Moon mosaic JPEG: the sky filled with the real sky's level, not grey round a black outline"
+     },
+     {
+      "date": "2026-12-15",
+      "subject": "Moon mosaic processing: tile matches only near the log's shift; the report survives a stale Earth-rotation table"
+     },
+     {
+      "date": "2026-12-15",
+      "subject": "Moon Mosaic: converge steps aim where the Moon has moved to; quarter-turned images are tried too"
+     },
+     {
+      "date": "2026-12-15",
+      "subject": "Moon Mosaic: on a crescent, the search stops once well onto the lit part instead of giving up"
+     },
+     {
       "date": "2026-12-12",
       "subject": "Moon Mosaic: Stop also stops a search; a dim, defocused Moon counts on a clear night; sweep rows keep their brightest frame"
      },
@@ -693,26 +713,6 @@
      {
       "date": "2026-11-28",
       "subject": "Moon Mosaic: capture checks the centre against the limb every 3 min; gentler Hold; disk-space help"
-     },
-     {
-      "date": "2026-11-28",
-      "subject": "Moon Mosaic: Start finds a stale centre again; the run's log and record end with its capture; stitching leaves sky tiles out"
-     },
-     {
-      "date": "2026-11-26",
-      "subject": "Moon Mosaic: each run finished as a folder with the mosaic, a JPEG, a report and a run log"
-     },
-     {
-      "date": "2026-11-26",
-      "subject": "Moon Mosaic: names to the minute (2026-11-25_20-03), with the seconds only when that name is taken"
-     },
-     {
-      "date": "2026-11-26",
-      "subject": "Moon Mosaic: run, setup and trace names in local time like the log's (2026-11-25_200313), not UTC"
-     },
-     {
-      "date": "2026-11-25",
-      "subject": "Moon mosaic processing: enblend seams by the nearest-feature transform; the graph-cut default left a tile's share black"
      }
     ]
    },
@@ -1172,7 +1172,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-02-13",
-    "days_since_last_commit": 304,
+    "days_since_last_commit": 305,
     "commits_last_30_days": 0,
     "commits_total": 7,
     "loc": 724,
@@ -1260,7 +1260,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-30",
-    "days_since_last_commit": 45,
+    "days_since_last_commit": 46,
     "commits_last_30_days": 0,
     "commits_total": 5,
     "loc": 1575,
@@ -1291,7 +1291,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-14",
-    "days_since_last_commit": 0,
+    "days_since_last_commit": 1,
     "commits_last_30_days": 128,
     "commits_total": 506,
     "loc": 26112,
@@ -1557,9 +1557,9 @@
    "activity": {
     "last_commit": "2026-12-15",
     "days_since_last_commit": 0,
-    "commits_last_30_days": 444,
-    "commits_total": 1137,
-    "loc": 96224,
+    "commits_last_30_days": 452,
+    "commits_total": 1145,
+    "loc": 97545,
     "top_languages": [
      "Rust",
      "Python",
@@ -1638,35 +1638,35 @@
     "commits": [
      {
       "date": "2026-12-15",
+      "subject": "Brill dashboard data through 2026-12-15"
+     },
+     {
+      "date": "2026-12-15",
+      "subject": "slam-bench: regret against grey (grey Phase B)"
+     },
+     {
+      "date": "2026-12-15",
+      "subject": "sim_trigger: read q_pre (the decision before the call), refuse logs without it; whole grey from seat"
+     },
+     {
+      "date": "2026-12-15",
+      "subject": "sim_trigger: read the partner's HCP from the leading condition lines; --types; measured timings in the doc"
+     },
+     {
+      "date": "2026-12-15",
+      "subject": "SIM-TRIGGER-PROOF: Rick's rulings and the cheaper plan; probes/tools/sim_trigger.py"
+     },
+     {
+      "date": "2026-12-15",
+      "subject": "docs: SIM-TRIGGER-PROOF.md, design for proving the grey_q sim trigger"
+     },
+     {
+      "date": "2026-12-15",
       "subject": "grey primitive (G1 library): rbb_engine::grey"
      },
      {
       "date": "2026-12-15",
       "subject": "Move the bridge-solver pin to v2.4.0 (3bfc7017)"
-     },
-     {
-      "date": "2026-12-15",
-      "subject": "slam: partner's side-suit lengths as ranges in PartnerView (read_lengths off: identity)"
-     },
-     {
-      "date": "2026-12-15",
-      "subject": "slam-bench score --external: other entrants' trick distributions as arms; slam_bench_ben.py: BEN's single-dummy estimator at L6 as an entrant"
-     },
-     {
-      "date": "2026-12-15",
-      "subject": "slam-bench deals: the accepted E/W reshuffles as deals (for other entrants); truth shares the loop; slam_bench_perturb.py for the paired sensitivity calibration"
-     },
-     {
-      "date": "2026-12-15",
-      "subject": "slam-bench score --sensitivity: Shapley value of each clue, function sensitivity; truth shuffle_id for paired re-solves"
-     },
-     {
-      "date": "2026-12-15",
-      "subject": "slam_bench.py truth: pass --solver through"
-     },
-     {
-      "date": "2026-12-15",
-      "subject": "slam-bench truth: --solver records the DD solver's revision on every truth line"
      }
     ]
    },
@@ -2022,9 +2022,9 @@
    "activity": {
     "last_commit": "2026-12-15",
     "days_since_last_commit": 0,
-    "commits_last_30_days": 2,
-    "commits_total": 20,
-    "loc": 1244,
+    "commits_last_30_days": 4,
+    "commits_total": 22,
+    "loc": 1250,
     "top_languages": [
      "Rust",
      "Shell",
@@ -2039,7 +2039,7 @@
     "bridge-craftwork/bridge-craftwork-platform"
    ],
    "recent_accomplishments": {
-    "commit_count": 1
+    "commit_count": 2
    },
    "next_steps": [],
    "used_by": [
@@ -2063,7 +2063,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-13",
-    "days_since_last_commit": 1,
+    "days_since_last_commit": 2,
     "commits_last_30_days": 19,
     "commits_total": 94,
     "loc": 9705,
@@ -2425,7 +2425,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-23",
-    "days_since_last_commit": 52,
+    "days_since_last_commit": 53,
     "commits_last_30_days": 0,
     "commits_total": 24,
     "loc": 5021,
@@ -3317,7 +3317,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-02",
-    "days_since_last_commit": 12,
+    "days_since_last_commit": 13,
     "commits_last_30_days": 5,
     "commits_total": 178,
     "loc": 1859,
@@ -4124,7 +4124,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-23",
-    "days_since_last_commit": 21,
+    "days_since_last_commit": 22,
     "commits_last_30_days": 8,
     "commits_total": 233,
     "loc": 20853,
@@ -4397,7 +4397,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-11",
-    "days_since_last_commit": 3,
+    "days_since_last_commit": 4,
     "commits_last_30_days": 38,
     "commits_total": 88,
     "loc": 311,
@@ -4580,10 +4580,10 @@
    "status_note": "Live at harmonic-systems-home.github.io/Vibe-Dashboard, updated daily.",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-15",
+    "last_commit": "2026-12-16",
     "days_since_last_commit": 0,
     "commits_last_30_days": 38,
-    "commits_total": 326,
+    "commits_total": 327,
     "loc": 2970,
     "top_languages": [
      "Python",
@@ -4735,7 +4735,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-07",
-    "days_since_last_commit": 7,
+    "days_since_last_commit": 8,
     "commits_last_30_days": 15,
     "commits_total": 63,
     "loc": 1337,
@@ -5020,7 +5020,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-10",
-    "days_since_last_commit": 65,
+    "days_since_last_commit": 66,
     "commits_last_30_days": 0,
     "commits_total": 9,
     "loc": 0,
