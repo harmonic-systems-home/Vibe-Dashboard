@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:53:30.448867+00:00",
+ "generated_at": "2026-12-17T10:08:57.331056+00:00",
  "about": "Lightweight overview of every repository in the portfolio: what each project is, how they relate, current status, recent work and planned next steps. No daily time series; see the files listed under 'related_files' for those. Curated fields (description, area, kind, depends_on, docs, next_steps, priority, status overrides) come from portfolio_notes.json; everything else is regenerated daily.",
  "field_guide": {
   "status": "active = commit in last 14 days; recent = last 60; dormant = last year; inactive = older. A curated value overrides this.",
@@ -25,52 +25,48 @@
  "overview": "One developer's portfolio across three GitHub owners. Most of it (bridge-craftwork) is a contract-bridge ecosystem: Bridge Classroom, a browser-based teaching and practice app, sits on top of self-hosted services (dealer, double-dummy solver, table, seat, event parser, card PDF) running on one droplet configured in bridge-craftwork-platform; rusty-bidding-bot and bridge-common-conventions supply bidding logic and the shared convention vocabulary; convention-card and its BBO extensions handle convention cards; and Rust libraries (bridge-types, Bridge-Parsers, bridge-solver, Dealer3, bridge-wrangler, pbn-to-pdf) plus lesson repos turn deals into classroom handouts. harmonic-systems-home holds home automation and house projects, Apple apps (Kennit, IceQueue, BT label printing), astronomy tools and personal projects; Rick-Wilson is the personal account.",
  "priorities": [],
  "totals": {
-  "repos": 82,
+  "repos": 84,
   "by_status": {
    "recent": 26,
-   "dormant": 31,
-   "active": 24,
+   "dormant": 30,
+   "active": 27,
    "inactive": 1
   },
-  "total_loc": 538352,
-  "open_issues_public": 152
+  "total_loc": 546580,
+  "open_issues_public": 153
  },
  "current_focus": [
   {
    "name": "bridge-common-conventions",
-   "commits_last_30_days": 946
+   "commits_last_30_days": 903
   },
   {
    "name": "rusty-bidding-bot",
-   "commits_last_30_days": 456
-  },
-  {
-   "name": "convention-card",
-   "commits_last_30_days": 128
+   "commits_last_30_days": 483
   },
   {
    "name": "celestron-workbench",
-   "commits_last_30_days": 120
+   "commits_last_30_days": 123
+  },
+  {
+   "name": "convention-card",
+   "commits_last_30_days": 119
   },
   {
    "name": "Bridge-Classroom",
-   "commits_last_30_days": 117
+   "commits_last_30_days": 111
   },
   {
    "name": "Better-BBO-Convention-Card",
-   "commits_last_30_days": 74
+   "commits_last_30_days": 72
   },
   {
    "name": "bridge-classroom-fetch",
    "commits_last_30_days": 67
   },
   {
-   "name": "bridge-solver",
-   "commits_last_30_days": 54
-  },
-  {
    "name": "rusty-seat-service",
-   "commits_last_30_days": 52
+   "commits_last_30_days": 54
   },
   {
    "name": "family-computing",
@@ -83,6 +79,10 @@
   {
    "name": "Vibe-Dashboard",
    "commits_last_30_days": 38
+  },
+  {
+   "name": "bridge-gallery",
+   "commits_last_30_days": 35
   }
  ],
  "areas": {
@@ -219,6 +219,8 @@
   "uncategorized": {
    "label": "uncategorized",
    "repos": [
+    "lunar-observer",
+    "lunar-observer-data",
     "zoom-sdk-trial",
     "zoom-tokens"
    ]
@@ -386,7 +388,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 72,
+    "days_since_last_commit": 73,
     "commits_last_30_days": 0,
     "commits_total": 105,
     "loc": 3437,
@@ -449,8 +451,8 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-23",
-    "days_since_last_commit": 22,
-    "commits_last_30_days": 32,
+    "days_since_last_commit": 23,
+    "commits_last_30_days": 28,
     "commits_total": 53,
     "loc": 8183,
     "top_languages": [
@@ -474,7 +476,7 @@
    ],
    "depends_on": [],
    "recent_accomplishments": {
-    "commit_count": 26
+    "commit_count": 22
    },
    "next_steps": []
   },
@@ -492,7 +494,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-23",
-    "days_since_last_commit": 22,
+    "days_since_last_commit": 23,
     "commits_last_30_days": 1,
     "commits_total": 166,
     "loc": 11232,
@@ -535,15 +537,15 @@
    "area": "apps",
    "kind": "content",
    "tech": "Python build/validate scripts, WebP images",
-   "status": "dormant",
+   "status": "active",
    "status_note": "Import-only decks; built .kennitdeck files are published as releases, not tracked in git.",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-08-05",
-    "days_since_last_commit": 132,
-    "commits_last_30_days": 0,
-    "commits_total": 11,
-    "loc": 1295,
+    "last_commit": "2026-12-16",
+    "days_since_last_commit": 0,
+    "commits_last_30_days": 1,
+    "commits_total": 12,
+    "loc": 1529,
     "top_languages": [
      "Python"
     ],
@@ -556,6 +558,14 @@
     "harmonic-systems-home/Kennit-App",
     "harmonic-systems-home/map-generation-toolset"
    ],
+   "recent_accomplishments": {
+    "commits": [
+     {
+      "date": "2026-12-16",
+      "subject": "Moon: Lunar Program Features deck (90 features, image-reveal)"
+     }
+    ]
+   },
    "next_steps": [],
    "docs": [
     {
@@ -620,8 +630,8 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-16",
-    "days_since_last_commit": 29,
-    "commits_last_30_days": 2,
+    "days_since_last_commit": 30,
+    "commits_last_30_days": 0,
     "commits_total": 2,
     "loc": 854,
     "top_languages": [
@@ -630,9 +640,6 @@
     "latest_release": null
    },
    "depends_on": [],
-   "recent_accomplishments": {
-    "commit_count": 2
-   },
    "next_steps": []
   },
   {
@@ -649,11 +656,11 @@
    "status_note": "M3 in progress (per README)",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-15",
+    "last_commit": "2026-12-16",
     "days_since_last_commit": 0,
-    "commits_last_30_days": 120,
-    "commits_total": 194,
-    "loc": 47402,
+    "commits_last_30_days": 123,
+    "commits_total": 199,
+    "loc": 47815,
     "top_languages": [
      "Rust",
      "Swift",
@@ -683,6 +690,26 @@
    "recent_accomplishments": {
     "commits": [
      {
+      "date": "2026-12-16",
+      "subject": "Moon Mosaic: the pan arrows and click-to-recentre go the way they point once oriented"
+     },
+     {
+      "date": "2026-12-16",
+      "subject": "Moon mosaic TIFF on a black sky: the sky's level taken off, no grey with a black ring"
+     },
+     {
+      "date": "2026-12-16",
+      "subject": "Moon mosaic stitching: a tile enblend refuses as wholly overlapped is left out and the blend retried"
+     },
+     {
+      "date": "2026-12-16",
+      "subject": "Moon Mosaic camera at full speed: USB bandwidth 100 and high-speed mode"
+     },
+     {
+      "date": "2026-12-16",
+      "subject": "Moon Mosaic Find: track first, search only if needed, then the brightest of nine"
+     },
+     {
       "date": "2026-12-15",
       "subject": "Moon mosaic finishing: a brightened greyscale JPEG, an opaque TIFF, and the telescope in the report"
      },
@@ -693,26 +720,6 @@
      {
       "date": "2026-12-15",
       "subject": "Moon mosaic processing: tile matches only near the log's shift; the report survives a stale Earth-rotation table"
-     },
-     {
-      "date": "2026-12-15",
-      "subject": "Moon Mosaic: converge steps aim where the Moon has moved to; quarter-turned images are tried too"
-     },
-     {
-      "date": "2026-12-15",
-      "subject": "Moon Mosaic: on a crescent, the search stops once well onto the lit part instead of giving up"
-     },
-     {
-      "date": "2026-12-12",
-      "subject": "Moon Mosaic: Stop also stops a search; a dim, defocused Moon counts on a clear night; sweep rows keep their brightest frame"
-     },
-     {
-      "date": "2026-12-02",
-      "subject": "Moon Mosaic: each tile saves only its sharpest 40% of frames, written during the next move"
-     },
-     {
-      "date": "2026-11-28",
-      "subject": "Moon Mosaic: capture checks the centre against the limb every 3 min; gentler Hold; disk-space help"
      }
     ]
    },
@@ -759,7 +766,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 72,
+    "days_since_last_commit": 73,
     "commits_last_30_days": 0,
     "commits_total": 4,
     "loc": 2270,
@@ -787,7 +794,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-03-08",
-    "days_since_last_commit": 282,
+    "days_since_last_commit": 283,
     "commits_last_30_days": 0,
     "commits_total": 7,
     "loc": 1049,
@@ -833,8 +840,8 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-30",
-    "days_since_last_commit": 15,
-    "commits_last_30_days": 74,
+    "days_since_last_commit": 16,
+    "commits_last_30_days": 72,
     "commits_total": 83,
     "loc": 4216,
     "top_languages": [
@@ -1017,7 +1024,7 @@
    "activity": {
     "last_commit": "2026-12-15",
     "days_since_last_commit": 1,
-    "commits_last_30_days": 946,
+    "commits_last_30_days": 903,
     "commits_total": 1598,
     "loc": 11320,
     "top_languages": [
@@ -1067,21 +1074,6 @@
       "date": "2026-11-20",
       "title": "Announced convention names: a table from what opponents say to our card fields",
       "url": "https://github.com/bridge-craftwork/bridge-common-conventions/issues/133"
-     },
-     {
-      "date": "2026-11-16",
-      "title": "Record what cannot share a card: Reverse Flannery with invitational jump shifts, Lebensohl with Rubensohl",
-      "url": "https://github.com/bridge-craftwork/bridge-common-conventions/issues/117"
-     },
-     {
-      "date": "2026-11-16",
-      "title": "Pin bumps in Bridge Classroom and Better BBO Convention Card",
-      "url": "https://github.com/bridge-craftwork/bridge-common-conventions/issues/38"
-     },
-     {
-      "date": "2026-11-16",
-      "title": "Practice-Bidding-Scenarios and lesson-studio validate against the snapshot",
-      "url": "https://github.com/bridge-craftwork/bridge-common-conventions/issues/40"
      }
     ],
     "commits": [
@@ -1167,7 +1159,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-02-13",
-    "days_since_last_commit": 305,
+    "days_since_last_commit": 306,
     "commits_last_30_days": 0,
     "commits_total": 7,
     "loc": 724,
@@ -1216,7 +1208,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-01-31",
-    "days_since_last_commit": 318,
+    "days_since_last_commit": 319,
     "commits_last_30_days": 0,
     "commits_total": 4,
     "loc": 1295,
@@ -1255,7 +1247,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-30",
-    "days_since_last_commit": 46,
+    "days_since_last_commit": 47,
     "commits_last_30_days": 0,
     "commits_total": 5,
     "loc": 1575,
@@ -1286,8 +1278,8 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-14",
-    "days_since_last_commit": 1,
-    "commits_last_30_days": 128,
+    "days_since_last_commit": 2,
+    "commits_last_30_days": 119,
     "commits_total": 506,
     "loc": 26112,
     "top_languages": [
@@ -1552,9 +1544,9 @@
    "activity": {
     "last_commit": "2026-12-16",
     "days_since_last_commit": 0,
-    "commits_last_30_days": 456,
-    "commits_total": 1155,
-    "loc": 101079,
+    "commits_last_30_days": 483,
+    "commits_total": 1190,
+    "loc": 105496,
     "top_languages": [
      "Rust",
      "Python",
@@ -1601,11 +1593,6 @@
       "date": "2026-11-20",
       "title": "Announcement audiences: human and brill",
       "url": "https://github.com/bridge-craftwork/rusty-bidding-bot/issues/98"
-     },
-     {
-      "date": "2026-11-16",
-      "title": "bid check tests skill lines against the built-in definitions, not the pack it is checking",
-      "url": "https://github.com/bridge-craftwork/rusty-bidding-bot/issues/93"
      }
     ],
     "releases": [
@@ -1633,35 +1620,35 @@
     "commits": [
      {
       "date": "2026-12-16",
-      "subject": "Trick counter, stage 1: suit solver and table, layout sampler, plan interface, benchmark arms"
+      "subject": "Brill dashboard data through 2026-12-16"
      },
      {
       "date": "2026-12-16",
-      "subject": "slam-bench entry (b): BEN's bidding, ours from its auctions"
+      "subject": "TRICK-COUNTER 14.2: the menu gate measured (identity, A/B, reading check, speed)"
      },
      {
-      "date": "2026-12-15",
-      "subject": "Brill dashboard data through 2026-12-15"
+      "date": "2026-12-16",
+      "subject": "slam.worth = menu: the menu's expected value in the worth gate, behind a switch"
      },
      {
-      "date": "2026-12-15",
-      "subject": "docs: TRICK-COUNTER.md, design of a declarer-play trick counter for slam odds"
+      "date": "2026-12-16",
+      "subject": "KK Relay E5: relay.room(<call>), room for the worst answer (the Death Response check)"
      },
      {
-      "date": "2026-12-15",
-      "subject": "slam-bench: regret against grey (grey Phase B)"
+      "date": "2026-12-16",
+      "subject": "KK Relay E6: step(n skip long6), the asker's relay steps over a game bid in the teller's 6+ suit"
      },
      {
-      "date": "2026-12-15",
-      "subject": "grey logging: q_pre, the decision the bidder faced before his call"
+      "date": "2026-12-16",
+      "subject": "KK Relay E4: sets captain=me, captaincy by agreement (rule language 10)"
      },
      {
-      "date": "2026-12-15",
-      "subject": "sim_trigger: read q_pre (the decision before the call), refuse logs without it; whole grey from seat"
+      "date": "2026-12-16",
+      "subject": "Ordering a seat's last call that does not exist yet is false, not an error"
      },
      {
-      "date": "2026-12-15",
-      "subject": "sim_trigger: read the partner's HCP from the leading condition lines; --types; measured timings in the doc"
+      "date": "2026-12-16",
+      "subject": "KK Relay E1: the singleton-king scan is its own ask (q5 settled by Ch. 14 p. 254)"
      }
     ]
    },
@@ -1717,7 +1704,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 72,
+    "days_since_last_commit": 73,
     "commits_last_30_days": 0,
     "commits_total": 12,
     "loc": 60,
@@ -1749,11 +1736,11 @@
    "status": "active",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-13",
-    "days_since_last_commit": 2,
-    "commits_last_30_days": 14,
-    "commits_total": 86,
-    "loc": 1922,
+    "last_commit": "2026-12-16",
+    "days_since_last_commit": 0,
+    "commits_last_30_days": 16,
+    "commits_total": 88,
+    "loc": 1923,
     "top_languages": [
      "Shell",
      "Rust",
@@ -1771,7 +1758,7 @@
     "bridge-craftwork/ben-service"
    ],
    "recent_accomplishments": {
-    "commit_count": 7
+    "commit_count": 8
    },
    "next_steps": [],
    "used_by": [
@@ -1797,7 +1784,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-09",
-    "days_since_last_commit": 6,
+    "days_since_last_commit": 7,
     "commits_last_30_days": 3,
     "commits_total": 14,
     "loc": 537,
@@ -1834,7 +1821,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 72,
+    "days_since_last_commit": 73,
     "commits_last_30_days": 0,
     "commits_total": 12,
     "loc": 2060,
@@ -1879,7 +1866,7 @@
    "activity": {
     "last_commit": "2026-12-16",
     "days_since_last_commit": 0,
-    "commits_last_30_days": 33,
+    "commits_last_30_days": 35,
     "commits_total": 35,
     "loc": 5626,
     "top_languages": [
@@ -1955,7 +1942,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-02",
-    "days_since_last_commit": 104,
+    "days_since_last_commit": 105,
     "commits_last_30_days": 0,
     "commits_total": 13,
     "loc": 1722,
@@ -2016,7 +2003,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-15",
-    "days_since_last_commit": 0,
+    "days_since_last_commit": 1,
     "commits_last_30_days": 4,
     "commits_total": 22,
     "loc": 1250,
@@ -2057,11 +2044,11 @@
    "status_note": "In production behind Bridge Classroom; Rusty bidding replaced BBA in Dec 2026",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-13",
-    "days_since_last_commit": 2,
-    "commits_last_30_days": 19,
-    "commits_total": 94,
-    "loc": 9705,
+    "last_commit": "2026-12-16",
+    "days_since_last_commit": 0,
+    "commits_last_30_days": 21,
+    "commits_total": 96,
+    "loc": 9762,
     "top_languages": [
      "Rust",
      "Shell",
@@ -2096,6 +2083,10 @@
    "recent_accomplishments": {
     "commits": [
      {
+      "date": "2026-12-16",
+      "subject": "The teacher can bid or play for the seat on turn at a table"
+     },
+     {
       "date": "2026-12-13",
       "subject": "The board script: the file's auction and opening lead"
      },
@@ -2122,10 +2113,6 @@
      {
       "date": "2026-12-10",
       "subject": "The stage: a view can be a region of any shape (a turned iPad) (#25)"
-     },
-     {
-      "date": "2026-12-10",
-      "subject": "The stage: a resent stroke id replaces its earlier copy (#24)"
      }
     ]
    },
@@ -2164,10 +2151,10 @@
    "status_note": "In production since 2026-10, entered in the Brill dailies as 'Rusty'.",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-15",
-    "days_since_last_commit": 1,
-    "commits_last_30_days": 52,
-    "commits_total": 74,
+    "last_commit": "2026-12-16",
+    "days_since_last_commit": 0,
+    "commits_last_30_days": 54,
+    "commits_total": 76,
     "loc": 2760,
     "top_languages": [
      "Rust",
@@ -2175,8 +2162,8 @@
      "Shell"
     ],
     "latest_release": {
-     "tag": "v0.12.1",
-     "date": "2026-12-15"
+     "tag": "v0.12.2",
+     "date": "2026-12-16"
     }
    },
    "open_issues": {
@@ -2200,6 +2187,10 @@
     ],
     "releases": [
      {
+      "tag": "v0.12.2",
+      "date": "2026-12-16"
+     },
+     {
       "tag": "v0.12.1",
       "date": "2026-12-15"
      },
@@ -2214,13 +2205,13 @@
      {
       "tag": "v0.10.0",
       "date": "2026-12-13"
-     },
-     {
-      "tag": "v0.9.0",
-      "date": "2026-12-13"
      }
     ],
     "commits": [
+     {
+      "date": "2026-12-16",
+      "subject": "v0.12.2: RUSTY_EXPLANATIONS defaults to standard"
+     },
      {
       "date": "2026-12-15",
       "subject": "v0.12.1: robot explanation standard behind RUSTY_EXPLANATIONS, on rbb v0.27.0"
@@ -2248,10 +2239,6 @@
      {
       "date": "2026-12-13",
       "subject": "v0.11.0: rusty-bidding-bot v0.25.0 (rules number 43, bridge-card v0.64.0)"
-     },
-     {
-      "date": "2026-12-13",
-      "subject": "v0.10.0: rusty-bidding-bot v0.24.0 (rules number 42, keycard asker); default card Brill-GIB-BBO"
      }
     ]
    },
@@ -2293,7 +2280,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-24",
-    "days_since_last_commit": 82,
+    "days_since_last_commit": 83,
     "commits_last_30_days": 0,
     "commits_total": 17,
     "loc": 42,
@@ -2323,8 +2310,8 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-16",
-    "days_since_last_commit": 29,
-    "commits_last_30_days": 2,
+    "days_since_last_commit": 30,
+    "commits_last_30_days": 0,
     "commits_total": 148,
     "loc": 8474,
     "top_languages": [
@@ -2369,14 +2356,6 @@
     "bridge-craftwork/Dealer3",
     "bridge-craftwork/pbn-to-pdf"
    ],
-   "recent_accomplishments": {
-    "commits": [
-     {
-      "date": "2026-11-16",
-      "subject": "The manifest says what each lesson covers"
-     }
-    ]
-   },
    "next_steps": [
     "Retire the frozen Package/ folder once the Bridge Classroom cutover to bridge-classroom/ is complete"
    ],
@@ -2420,7 +2399,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-23",
-    "days_since_last_commit": 53,
+    "days_since_last_commit": 54,
     "commits_last_30_days": 0,
     "commits_total": 24,
     "loc": 5021,
@@ -2451,9 +2430,9 @@
    "activity": {
     "last_commit": "2026-12-16",
     "days_since_last_commit": 0,
-    "commits_last_30_days": 117,
-    "commits_total": 1521,
-    "loc": 51711,
+    "commits_last_30_days": 111,
+    "commits_total": 1528,
+    "loc": 51889,
     "top_languages": [
      "JavaScript",
      "Rust",
@@ -2507,6 +2486,22 @@
     "commits": [
      {
       "date": "2026-12-16",
+      "subject": "Pin Rusty WASM to v0.27.0; fetch the SMP .bbsa from the v0.27.0 tag"
+     },
+     {
+      "date": "2026-12-13",
+      "subject": "Table cards: offer Rusty's stock card Standard-Modern-Precision (stock: key, BBA sent its .bbsa)"
+     },
+     {
+      "date": "2026-12-16",
+      "subject": "Console: bid or play for the seat on turn at a table"
+     },
+     {
+      "date": "2026-12-16",
+      "subject": "Whole lesson boards, a Notes tab, and Baker Bridge in the deal source picker"
+     },
+     {
+      "date": "2026-12-16",
       "subject": "Declarer's plan on the teacher's page; draw trumps first and notes"
      },
      {
@@ -2520,22 +2515,6 @@
      {
       "date": "2026-12-14",
       "subject": "Class video: a tile for everyone, names and mics on the picture, mute controls"
-     },
-     {
-      "date": "2026-12-14",
-      "subject": "Class video: Step away (camera, mic and speakers off; the class is told)"
-     },
-     {
-      "date": "2026-12-14",
-      "subject": "Class polls: bid, card, typed answer and declarer's plan"
-     },
-     {
-      "date": "2026-12-13",
-      "subject": "Relay keys: Help!, chat, Claim/Undo off, hide the auction and last trick"
-     },
-     {
-      "date": "2026-12-13",
-      "subject": "The board script and the display relay, in the console and at the table"
      }
     ]
    },
@@ -2589,7 +2568,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-05",
-    "days_since_last_commit": 40,
+    "days_since_last_commit": 41,
     "commits_last_30_days": 0,
     "commits_total": 398,
     "loc": 0,
@@ -2649,7 +2628,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 72,
+    "days_since_last_commit": 73,
     "commits_last_30_days": 0,
     "commits_total": 35,
     "loc": 4371,
@@ -2749,7 +2728,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 72,
+    "days_since_last_commit": 73,
     "commits_last_30_days": 0,
     "commits_total": 11,
     "loc": 253,
@@ -2779,7 +2758,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 72,
+    "days_since_last_commit": 73,
     "commits_last_30_days": 0,
     "commits_total": 11,
     "loc": 1545,
@@ -2810,7 +2789,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-08",
-    "days_since_last_commit": 68,
+    "days_since_last_commit": 69,
     "commits_last_30_days": 0,
     "commits_total": 4,
     "loc": 4906,
@@ -2841,7 +2820,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-14",
-    "days_since_last_commit": 92,
+    "days_since_last_commit": 93,
     "commits_last_30_days": 0,
     "commits_total": 14,
     "loc": 0,
@@ -2882,7 +2861,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-11",
-    "days_since_last_commit": 4,
+    "days_since_last_commit": 5,
     "commits_last_30_days": 4,
     "commits_total": 75,
     "loc": 7456,
@@ -2972,8 +2951,8 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-16",
-    "days_since_last_commit": 29,
-    "commits_last_30_days": 2,
+    "days_since_last_commit": 30,
+    "commits_last_30_days": 0,
     "commits_total": 84,
     "loc": 5898,
     "top_languages": [
@@ -2997,14 +2976,6 @@
     "bridge-craftwork/Bridge-Classroom",
     "bridge-craftwork/bridge-common-conventions"
    ],
-   "recent_accomplishments": {
-    "commits": [
-     {
-      "date": "2026-11-16",
-      "subject": "Valid skill paths come from their owners: the conventions pack, and each collection's lesson sets"
-     }
-    ]
-   },
    "next_steps": [
     "pdf-handouts integration and branch protection (remaining Phase 1 items)",
     "Phase 2: publish @bridge-craftwork/bridge-components package and real taxonomy JSON",
@@ -3053,7 +3024,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 72,
+    "days_since_last_commit": 73,
     "commits_last_30_days": 0,
     "commits_total": 6,
     "loc": 975,
@@ -3101,7 +3072,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-14",
-    "days_since_last_commit": 1,
+    "days_since_last_commit": 2,
     "commits_last_30_days": 67,
     "commits_total": 332,
     "loc": 19732,
@@ -3211,7 +3182,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-23",
-    "days_since_last_commit": 22,
+    "days_since_last_commit": 23,
     "commits_last_30_days": 11,
     "commits_total": 69,
     "loc": 6908,
@@ -3312,7 +3283,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-02",
-    "days_since_last_commit": 13,
+    "days_since_last_commit": 14,
     "commits_last_30_days": 5,
     "commits_total": 178,
     "loc": 1859,
@@ -3401,7 +3372,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-01-31",
-    "days_since_last_commit": 318,
+    "days_since_last_commit": 319,
     "commits_last_30_days": 0,
     "commits_total": 3,
     "loc": 0,
@@ -3425,7 +3396,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 72,
+    "days_since_last_commit": 73,
     "commits_last_30_days": 0,
     "commits_total": 34,
     "loc": 2391,
@@ -3471,8 +3442,8 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-15",
-    "days_since_last_commit": 0,
-    "commits_last_30_days": 54,
+    "days_since_last_commit": 1,
+    "commits_last_30_days": 34,
     "commits_total": 260,
     "loc": 21697,
     "top_languages": [
@@ -3520,21 +3491,6 @@
       "date": "2026-11-24",
       "title": "Is there a memory problem?",
       "url": "https://github.com/bridge-craftwork/bridge-solver/issues/63"
-     },
-     {
-      "date": "2026-11-17",
-      "title": "Windows: default thread count uses only one 64-thread processor group",
-      "url": "https://github.com/bridge-craftwork/bridge-solver/issues/49"
-     },
-     {
-      "date": "2026-11-17",
-      "title": "Thread-local pattern pool leaks when a solving thread exits",
-      "url": "https://github.com/bridge-craftwork/bridge-solver/issues/48"
-     },
-     {
-      "date": "2026-11-17",
-      "title": "Parallel batch solving waits on hard deals that start last: schedule hardest-first (DDS fanout)",
-      "url": "https://github.com/bridge-craftwork/bridge-solver/issues/47"
      }
     ],
     "releases": [
@@ -3641,7 +3597,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-23",
-    "days_since_last_commit": 22,
+    "days_since_last_commit": 23,
     "commits_last_30_days": 5,
     "commits_total": 44,
     "loc": 3127,
@@ -3719,7 +3675,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-19",
-    "days_since_last_commit": 26,
+    "days_since_last_commit": 27,
     "commits_last_30_days": 0,
     "commits_total": 53,
     "loc": 1775,
@@ -3795,7 +3751,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-05",
-    "days_since_last_commit": 71,
+    "days_since_last_commit": 72,
     "commits_last_30_days": 0,
     "commits_total": 1,
     "loc": 45,
@@ -3821,8 +3777,8 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-30",
-    "days_since_last_commit": 15,
-    "commits_last_30_days": 30,
+    "days_since_last_commit": 16,
+    "commits_last_30_days": 28,
     "commits_total": 35,
     "loc": 364,
     "top_languages": [
@@ -3858,7 +3814,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 72,
+    "days_since_last_commit": 73,
     "commits_last_30_days": 0,
     "commits_total": 6,
     "loc": 2330,
@@ -3908,8 +3864,8 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-09",
-    "days_since_last_commit": 6,
-    "commits_last_30_days": 16,
+    "days_since_last_commit": 7,
+    "commits_last_30_days": 13,
     "commits_total": 388,
     "loc": 38599,
     "top_languages": [
@@ -4073,7 +4029,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-02",
-    "days_since_last_commit": 104,
+    "days_since_last_commit": 105,
     "commits_last_30_days": 0,
     "commits_total": 31,
     "loc": 13310,
@@ -4119,7 +4075,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-23",
-    "days_since_last_commit": 22,
+    "days_since_last_commit": 23,
     "commits_last_30_days": 8,
     "commits_total": 233,
     "loc": 20853,
@@ -4336,7 +4292,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-21",
-    "days_since_last_commit": 85,
+    "days_since_last_commit": 86,
     "commits_last_30_days": 0,
     "commits_total": 14,
     "loc": 2146,
@@ -4392,7 +4348,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-11",
-    "days_since_last_commit": 4,
+    "days_since_last_commit": 5,
     "commits_last_30_days": 38,
     "commits_total": 88,
     "loc": 311,
@@ -4509,7 +4465,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-07",
-    "days_since_last_commit": 8,
+    "days_since_last_commit": 9,
     "commits_last_30_days": 10,
     "commits_total": 10,
     "loc": 0,
@@ -4536,7 +4492,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-07-09",
-    "days_since_last_commit": 159,
+    "days_since_last_commit": 160,
     "commits_last_30_days": 0,
     "commits_total": 5,
     "loc": 382,
@@ -4575,10 +4531,10 @@
    "status_note": "Live at harmonic-systems-home.github.io/Vibe-Dashboard, updated daily.",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-16",
+    "last_commit": "2026-12-17",
     "days_since_last_commit": 0,
     "commits_last_30_days": 38,
-    "commits_total": 327,
+    "commits_total": 328,
     "loc": 2970,
     "top_languages": [
      "Python",
@@ -4662,10 +4618,10 @@
    "status": "active",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-14",
-    "days_since_last_commit": 1,
+    "last_commit": "2026-12-16",
+    "days_since_last_commit": 0,
     "commits_last_30_days": 39,
-    "commits_total": 98,
+    "commits_total": 99,
     "loc": 1612,
     "top_languages": [
      "Python",
@@ -4694,7 +4650,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-28",
-    "days_since_last_commit": 48,
+    "days_since_last_commit": 49,
     "commits_last_30_days": 0,
     "commits_total": 2,
     "loc": 617,
@@ -4730,7 +4686,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-07",
-    "days_since_last_commit": 8,
+    "days_since_last_commit": 9,
     "commits_last_30_days": 15,
     "commits_total": 63,
     "loc": 1337,
@@ -4763,11 +4719,11 @@
    "status": "active",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-12",
-    "days_since_last_commit": 3,
-    "commits_last_30_days": 10,
-    "commits_total": 111,
-    "loc": 10136,
+    "last_commit": "2026-12-16",
+    "days_since_last_commit": 0,
+    "commits_last_30_days": 11,
+    "commits_total": 112,
+    "loc": 10233,
     "top_languages": [
      "YAML",
      "Python",
@@ -4777,7 +4733,7 @@
    },
    "depends_on": [],
    "recent_accomplishments": {
-    "commit_count": 10
+    "commit_count": 11
    },
    "next_steps": [],
    "used_by": [
@@ -4799,7 +4755,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-19",
-    "days_since_last_commit": 26,
+    "days_since_last_commit": 27,
     "commits_last_30_days": 2,
     "commits_total": 49,
     "loc": 3257,
@@ -4867,7 +4823,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-11",
-    "days_since_last_commit": 95,
+    "days_since_last_commit": 96,
     "commits_last_30_days": 0,
     "commits_total": 63,
     "loc": 0,
@@ -4957,7 +4913,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-08-17",
-    "days_since_last_commit": 120,
+    "days_since_last_commit": 121,
     "commits_last_30_days": 0,
     "commits_total": 1,
     "loc": 0,
@@ -4983,7 +4939,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-22",
-    "days_since_last_commit": 54,
+    "days_since_last_commit": 55,
     "commits_last_30_days": 0,
     "commits_total": 36,
     "loc": 837,
@@ -5015,7 +4971,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-10",
-    "days_since_last_commit": 66,
+    "days_since_last_commit": 67,
     "commits_last_30_days": 0,
     "commits_total": 9,
     "loc": 0,
@@ -5039,7 +4995,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-22",
-    "days_since_last_commit": 23,
+    "days_since_last_commit": 24,
     "commits_last_30_days": 2,
     "commits_total": 22,
     "loc": 0,
@@ -5107,7 +5063,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-08-24",
-    "days_since_last_commit": 113,
+    "days_since_last_commit": 114,
     "commits_last_30_days": 0,
     "commits_total": 30,
     "loc": 618,
@@ -5124,6 +5080,93 @@
    "next_steps": []
   },
   {
+   "name": "lunar-observer",
+   "full_name": "harmonic-systems-home/lunar-observer",
+   "url": "https://github.com/harmonic-systems-home/lunar-observer",
+   "visibility": "public",
+   "description": "Lunar Observer",
+   "description_source": "github",
+   "tech": "Python",
+   "status": "active",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-12-16",
+    "days_since_last_commit": 0,
+    "commits_last_30_days": 22,
+    "commits_total": 22,
+    "loc": 2831,
+    "top_languages": [
+     "Python",
+     "JavaScript",
+     "CSS"
+    ],
+    "latest_release": null
+   },
+   "depends_on": [],
+   "recent_accomplishments": {
+    "commits": [
+     {
+      "date": "2026-12-16",
+      "subject": "Journal: label overlay checkbox (remembered, all photos) and full-resolution downloads"
+     },
+     {
+      "date": "2026-12-16",
+      "subject": "Journal: the three 2026-12-16 Moon Mosaic runs (20:09, 20:22, 20:30)"
+     },
+     {
+      "date": "2026-12-16",
+      "subject": "Online editing is live: Worker deployed, secrets from the Keychain"
+     },
+     {
+      "date": "2026-12-16",
+      "subject": "Online editing: markers, evidence and removals on the site via a passphrase Worker"
+     },
+     {
+      "date": "2026-12-16",
+      "subject": "Moon images publish automatically; 'remove' keeps one off"
+     },
+     {
+      "date": "2026-12-16",
+      "subject": "Review page: say that clicking a confirmed marker undoes the confirmation"
+     },
+     {
+      "date": "2026-12-16",
+      "subject": "Review page: a catalogued name typed in the marker box counts as that feature"
+     },
+     {
+      "date": "2026-12-16",
+      "subject": "Phase 2: photographic evidence"
+     }
+    ]
+   },
+   "next_steps": []
+  },
+  {
+   "name": "lunar-observer-data",
+   "full_name": "harmonic-systems-home/lunar-observer-data",
+   "url": "https://github.com/harmonic-systems-home/lunar-observer-data",
+   "visibility": "private",
+   "description": "",
+   "description_source": "withheld",
+   "tech": "Unknown",
+   "status": "active",
+   "is_fork": false,
+   "activity": {
+    "last_commit": "2026-12-16",
+    "days_since_last_commit": 0,
+    "commits_last_30_days": 3,
+    "commits_total": 3,
+    "loc": 0,
+    "top_languages": [],
+    "latest_release": null
+   },
+   "depends_on": [],
+   "recent_accomplishments": {
+    "commit_count": 3
+   },
+   "next_steps": []
+  },
+  {
    "name": "zoom-sdk-trial",
    "full_name": "bridge-craftwork/zoom-sdk-trial",
    "url": "https://github.com/bridge-craftwork/zoom-sdk-trial",
@@ -5135,7 +5178,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-11",
-    "days_since_last_commit": 4,
+    "days_since_last_commit": 5,
     "commits_last_30_days": 2,
     "commits_total": 2,
     "loc": 461,
