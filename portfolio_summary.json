@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T10:08:47.573152+00:00",
+ "generated_at": "2026-12-18T13:41:39.056968+00:00",
  "about": "Lightweight overview of every repository in the portfolio: what each project is, how they relate, current status, recent work and planned next steps. No daily time series; see the files listed under 'related_files' for those. Curated fields (description, area, kind, depends_on, docs, next_steps, priority, status overrides) come from portfolio_notes.json; everything else is regenerated daily.",
  "field_guide": {
   "status": "active = commit in last 14 days; recent = last 60; dormant = last year; inactive = older. A curated value overrides this.",
@@ -32,7 +32,7 @@
    "active": 26,
    "inactive": 1
   },
-  "total_loc": 554326,
+  "total_loc": 554572,
   "open_issues_public": 156
  },
  "current_focus": [
@@ -1542,11 +1542,11 @@
    "status_note": "v0.20.0; conventions-first 'practice my card' focus; no end users yet beyond the Brill robot.",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-17",
+    "last_commit": "2026-12-18",
     "days_since_last_commit": 0,
     "commits_last_30_days": 512,
-    "commits_total": 1219,
-    "loc": 108819,
+    "commits_total": 1220,
+    "loc": 108937,
     "top_languages": [
      "Rust",
      "Python",
@@ -1619,6 +1619,10 @@
     ],
     "commits": [
      {
+      "date": "2026-12-18",
+      "subject": "Bid-a-deal: scenario picker starts on a random board, with a name filter (#230)"
+     },
+     {
       "date": "2026-12-17",
       "subject": "Brill dashboard data through 2026-12-17"
      },
@@ -1645,10 +1649,6 @@
      {
       "date": "2026-12-17",
       "subject": "cards/README.md: the SMP row plays XYZ, not BBA's Checkback (matches the JSON and the re-exported .bbsa)"
-     },
-     {
-      "date": "2026-12-17",
-      "subject": "interpretation test: the weak-two text reads the card's minimum length (pack #339, \"6+ hearts\")"
      }
     ]
    },
@@ -4173,7 +4173,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-19",
-    "days_since_last_commit": 28,
+    "days_since_last_commit": 29,
     "commits_last_30_days": 2,
     "commits_total": 46,
     "loc": 8436,
@@ -4237,7 +4237,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-19",
-    "days_since_last_commit": 28,
+    "days_since_last_commit": 29,
     "commits_last_30_days": 2,
     "commits_total": 14,
     "loc": 97,
@@ -5037,7 +5037,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-19",
-    "days_since_last_commit": 59,
+    "days_since_last_commit": 60,
     "commits_last_30_days": 0,
     "commits_total": 164,
     "loc": 1940,
@@ -5090,11 +5090,11 @@
    "status": "active",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-17",
+    "last_commit": "2026-12-18",
     "days_since_last_commit": 0,
     "commits_last_30_days": 52,
-    "commits_total": 52,
-    "loc": 3937,
+    "commits_total": 53,
+    "loc": 4065,
     "top_languages": [
      "Python",
      "JavaScript",
@@ -5105,6 +5105,10 @@
    "depends_on": [],
    "recent_accomplishments": {
     "commits": [
+     {
+      "date": "2026-12-18",
+      "subject": "Photo / Render / Elevation switch: publish maptool's companion views at the public image's size, with an elevation legend; About explains them and credits the NASA data"
+     },
      {
       "date": "2026-12-17",
       "subject": "Composite selenographic.json: keep maptool companions out of the stored coordinate reference"
@@ -5132,10 +5136,6 @@
      {
       "date": "2026-12-17",
       "subject": "Gallery (was Journal) first and the landing page; filter for photos with marked features; drop the coordinate-reference count"
-     },
-     {
-      "date": "2026-12-17",
-      "subject": "Shadow profile: no result when the line finds no shadow beyond the summit"
      }
     ]
    },
