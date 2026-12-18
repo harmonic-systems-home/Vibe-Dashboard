@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T14:05:15.475251+00:00",
+ "generated_at": "2026-12-18T10:08:47.573152+00:00",
  "about": "Lightweight overview of every repository in the portfolio: what each project is, how they relate, current status, recent work and planned next steps. No daily time series; see the files listed under 'related_files' for those. Curated fields (description, area, kind, depends_on, docs, next_steps, priority, status overrides) come from portfolio_notes.json; everything else is regenerated daily.",
  "field_guide": {
   "status": "active = commit in last 14 days; recent = last 60; dormant = last year; inactive = older. A curated value overrides this.",
@@ -28,25 +28,25 @@
   "repos": 84,
   "by_status": {
    "recent": 26,
-   "dormant": 30,
-   "active": 27,
+   "dormant": 31,
+   "active": 26,
    "inactive": 1
   },
-  "total_loc": 546580,
-  "open_issues_public": 153
+  "total_loc": 554326,
+  "open_issues_public": 156
  },
  "current_focus": [
   {
    "name": "bridge-common-conventions",
-   "commits_last_30_days": 903
+   "commits_last_30_days": 995
   },
   {
    "name": "rusty-bidding-bot",
-   "commits_last_30_days": 483
+   "commits_last_30_days": 512
   },
   {
    "name": "celestron-workbench",
-   "commits_last_30_days": 123
+   "commits_last_30_days": 126
   },
   {
    "name": "convention-card",
@@ -54,7 +54,7 @@
   },
   {
    "name": "Bridge-Classroom",
-   "commits_last_30_days": 111
+   "commits_last_30_days": 115
   },
   {
    "name": "Better-BBO-Convention-Card",
@@ -66,7 +66,11 @@
   },
   {
    "name": "rusty-seat-service",
-   "commits_last_30_days": 54
+   "commits_last_30_days": 57
+  },
+  {
+   "name": "lunar-observer",
+   "commits_last_30_days": 52
   },
   {
    "name": "family-computing",
@@ -79,10 +83,6 @@
   {
    "name": "Vibe-Dashboard",
    "commits_last_30_days": 38
-  },
-  {
-   "name": "bridge-gallery",
-   "commits_last_30_days": 35
   }
  ],
  "areas": {
@@ -242,7 +242,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-28",
-    "days_since_last_commit": 18,
+    "days_since_last_commit": 19,
     "commits_last_30_days": 3,
     "commits_total": 3,
     "loc": 898,
@@ -294,7 +294,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-28",
-    "days_since_last_commit": 18,
+    "days_since_last_commit": 19,
     "commits_last_30_days": 18,
     "commits_total": 38,
     "loc": 3204,
@@ -388,7 +388,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 73,
+    "days_since_last_commit": 74,
     "commits_last_30_days": 0,
     "commits_total": 105,
     "loc": 3437,
@@ -451,7 +451,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-23",
-    "days_since_last_commit": 23,
+    "days_since_last_commit": 24,
     "commits_last_30_days": 28,
     "commits_total": 53,
     "loc": 8183,
@@ -494,7 +494,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-23",
-    "days_since_last_commit": 23,
+    "days_since_last_commit": 24,
     "commits_last_30_days": 1,
     "commits_total": 166,
     "loc": 11232,
@@ -542,7 +542,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-16",
-    "days_since_last_commit": 0,
+    "days_since_last_commit": 1,
     "commits_last_30_days": 1,
     "commits_total": 12,
     "loc": 1529,
@@ -599,7 +599,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-26",
-    "days_since_last_commit": 51,
+    "days_since_last_commit": 52,
     "commits_last_30_days": 0,
     "commits_total": 70,
     "loc": 5531,
@@ -630,7 +630,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-16",
-    "days_since_last_commit": 30,
+    "days_since_last_commit": 31,
     "commits_last_30_days": 0,
     "commits_total": 2,
     "loc": 854,
@@ -656,11 +656,11 @@
    "status_note": "M3 in progress (per README)",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-16",
+    "last_commit": "2026-12-17",
     "days_since_last_commit": 0,
-    "commits_last_30_days": 123,
-    "commits_total": 199,
-    "loc": 47815,
+    "commits_last_30_days": 126,
+    "commits_total": 209,
+    "loc": 49935,
     "top_languages": [
      "Rust",
      "Swift",
@@ -690,36 +690,36 @@
    "recent_accomplishments": {
     "commits": [
      {
-      "date": "2026-12-16",
-      "subject": "Moon Mosaic: the pan arrows and click-to-recentre go the way they point once oriented"
+      "date": "2026-12-17",
+      "subject": "Moon Mosaic: the preview lines tiles up by their overlaps and shows the sunlit Moon left uncovered"
      },
      {
-      "date": "2026-12-16",
-      "subject": "Moon mosaic TIFF on a black sky: the sky's level taken off, no grey with a black ring"
+      "date": "2026-12-17",
+      "subject": "Moon Mosaic: the preview shown at the end of a capture is saved in the run folder"
      },
      {
-      "date": "2026-12-16",
-      "subject": "Moon mosaic stitching: a tile enblend refuses as wholly overlapped is left out and the blend retried"
+      "date": "2026-12-17",
+      "subject": "Moon composite: the anchor's turn and centre fixed by known craters' rims"
      },
      {
-      "date": "2026-12-16",
-      "subject": "Moon Mosaic camera at full speed: USB bandwidth 100 and high-speed mode"
+      "date": "2026-12-17",
+      "subject": "Moon mosaic stitching: tiles placed by a reference picture; 2026-11-19 re-stitched"
      },
      {
-      "date": "2026-12-16",
-      "subject": "Moon Mosaic Find: track first, search only if needed, then the brightest of nine"
+      "date": "2026-12-17",
+      "subject": "Moon mosaic finishing: a near-full Moon turned zenith up by its craters; coverage kept"
      },
      {
-      "date": "2026-12-15",
-      "subject": "Moon mosaic finishing: a brightened greyscale JPEG, an opaque TIFF, and the telescope in the report"
+      "date": "2026-12-17",
+      "subject": "Moon mosaic report: the final mosaic at its own pixels, and a key for the plan's dots"
      },
      {
-      "date": "2026-12-15",
-      "subject": "Moon mosaic JPEG: the sky filled with the real sky's level, not grey round a black outline"
+      "date": "2026-12-17",
+      "subject": "Moon composite: the sub-solar point in every coordinate block and composite piece"
      },
      {
-      "date": "2026-12-15",
-      "subject": "Moon mosaic processing: tile matches only near the log's shift; the report survives a stale Earth-rotation table"
+      "date": "2026-12-17",
+      "subject": "Moon composite: a mosaic's misplaced part is left out; coordinates for every image"
      }
     ]
    },
@@ -766,7 +766,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 73,
+    "days_since_last_commit": 74,
     "commits_last_30_days": 0,
     "commits_total": 4,
     "loc": 2270,
@@ -794,7 +794,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-03-08",
-    "days_since_last_commit": 283,
+    "days_since_last_commit": 284,
     "commits_last_30_days": 0,
     "commits_total": 7,
     "loc": 1049,
@@ -840,7 +840,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-30",
-    "days_since_last_commit": 16,
+    "days_since_last_commit": 17,
     "commits_last_30_days": 72,
     "commits_total": 83,
     "loc": 4216,
@@ -942,11 +942,11 @@
    "area": "bridge-bidding",
    "kind": "library",
    "tech": "Rust (workspace, WASM, egui)",
-   "status": "recent",
+   "status": "dormant",
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-17",
-    "days_since_last_commit": 60,
+    "days_since_last_commit": 61,
     "commits_last_30_days": 0,
     "commits_total": 15,
     "loc": 10822,
@@ -1022,11 +1022,11 @@
    "status_note": "Phases 0-7 done (cut-over Nov 2026); pack is live and read by the card tools and engine. README still says 'being set up'.",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-15",
-    "days_since_last_commit": 2,
-    "commits_last_30_days": 903,
-    "commits_total": 1598,
-    "loc": 11320,
+    "last_commit": "2026-12-17",
+    "days_since_last_commit": 0,
+    "commits_last_30_days": 995,
+    "commits_total": 1690,
+    "loc": 12298,
     "top_languages": [
      "TOML",
      "Python",
@@ -1078,36 +1078,36 @@
     ],
     "commits": [
      {
-      "date": "2026-12-15",
-      "subject": "Tests: partner's control bids read, our limited hand still passes"
+      "date": "2026-12-17",
+      "subject": "kk_relay notes: Rick 12-17 accepts the slam-stop decisions (6NT proxy off, grand_floor 20, book-count drop)"
      },
      {
-      "date": "2026-12-15",
-      "subject": "slam-entry notes: the captaincy gates restrict our choice, never our reading"
+      "date": "2026-12-17",
+      "subject": "KK Relay asker: continue framing (Rick 2026-12-17), tuning keys, measured defaults"
      },
      {
-      "date": "2026-12-15",
-      "subject": "Captaincy gates restrict our choice, never our reading of partner"
+      "date": "2026-12-17",
+      "subject": "KK Relay slam stop: placements with open keycards, a last resort, notrump without a fit"
      },
      {
-      "date": "2026-12-14",
-      "subject": "Regenerate the conv-priority baseline on bottom-review with rbb v0.26.0; run the step when the baseline or workflow changes"
+      "date": "2026-12-17",
+      "subject": "KK Relay: the asker's slam stop; minor-transfer relay ask kind mt_relay"
      },
      {
-      "date": "2026-12-14",
-      "subject": "Engine pin: rusty-bidding-bot v0.26.0 (release binary)"
+      "date": "2026-12-17",
+      "subject": "engine.env: rbb v0.28.0 release binary (was release-0.28.0 86cdaef from source)"
      },
      {
-      "date": "2026-12-14",
-      "subject": "Name the weak-two 2NT feature ask and its answers \"Feature ask\""
+      "date": "2026-12-17",
+      "subject": "GIB card: doubleton super-accepts in the .test lines (rbb #180, Rick 12-14)"
      },
      {
-      "date": "2026-12-14",
-      "subject": "Notes: the -7 tripwire cost accepted by Rick 2026-12-15; open item on a limited hand at the top of its range"
+      "date": "2026-12-17",
+      "subject": "slam-entry notes: the 6NT gate is the chooser's (release E check)"
      },
      {
-      "date": "2026-12-14",
-      "subject": "Notes: splinters limit responder; measured"
+      "date": "2026-12-17",
+      "subject": "slam-entry: partner's 6NT after his strong notrump is read again (release E blocker, #330)"
      }
     ]
    },
@@ -1159,7 +1159,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-02-13",
-    "days_since_last_commit": 306,
+    "days_since_last_commit": 307,
     "commits_last_30_days": 0,
     "commits_total": 7,
     "loc": 724,
@@ -1208,7 +1208,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-01-31",
-    "days_since_last_commit": 319,
+    "days_since_last_commit": 320,
     "commits_last_30_days": 0,
     "commits_total": 4,
     "loc": 1295,
@@ -1247,7 +1247,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-30",
-    "days_since_last_commit": 47,
+    "days_since_last_commit": 48,
     "commits_last_30_days": 0,
     "commits_total": 5,
     "loc": 1575,
@@ -1278,7 +1278,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-14",
-    "days_since_last_commit": 2,
+    "days_since_last_commit": 3,
     "commits_last_30_days": 119,
     "commits_total": 506,
     "loc": 26112,
@@ -1453,7 +1453,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-23",
-    "days_since_last_commit": 23,
+    "days_since_last_commit": 24,
     "commits_last_30_days": 4,
     "commits_total": 91,
     "loc": 9822,
@@ -1542,19 +1542,19 @@
    "status_note": "v0.20.0; conventions-first 'practice my card' focus; no end users yet beyond the Brill robot.",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-16",
+    "last_commit": "2026-12-17",
     "days_since_last_commit": 0,
-    "commits_last_30_days": 483,
-    "commits_total": 1190,
-    "loc": 105496,
+    "commits_last_30_days": 512,
+    "commits_total": 1219,
+    "loc": 108819,
     "top_languages": [
      "Rust",
      "Python",
      "JavaScript"
     ],
     "latest_release": {
-     "tag": "v0.27.0",
-     "date": "2026-12-15"
+     "tag": "v0.28.0",
+     "date": "2026-12-17"
     }
    },
    "open_issues": {
@@ -1597,6 +1597,10 @@
     ],
     "releases": [
      {
+      "tag": "v0.28.0",
+      "date": "2026-12-17"
+     },
+     {
       "tag": "v0.27.0",
       "date": "2026-12-15"
      },
@@ -1611,44 +1615,40 @@
      {
       "tag": "v0.24.0",
       "date": "2026-12-13"
-     },
-     {
-      "tag": "v0.23.0",
-      "date": "2026-12-13"
      }
     ],
     "commits": [
      {
-      "date": "2026-12-16",
-      "subject": "Brill dashboard data through 2026-12-16"
+      "date": "2026-12-17",
+      "subject": "Brill dashboard data through 2026-12-17"
      },
      {
-      "date": "2026-12-16",
-      "subject": "TRICK-COUNTER 14.2: the menu gate measured (identity, A/B, reading check, speed)"
+      "date": "2026-12-17",
+      "subject": "Beetle report flow on both pages, after Bridge-Classroom's"
      },
      {
-      "date": "2026-12-16",
-      "subject": "slam.worth = menu: the menu's expected value in the worth gate, behind a switch"
+      "date": "2026-12-17",
+      "subject": "Report a problem: in-page bug report on both pages"
      },
      {
-      "date": "2026-12-16",
-      "subject": "KK Relay E5: relay.room(<call>), room for the worst answer (the Death Response check)"
+      "date": "2026-12-17",
+      "subject": "Save board (JSON) on the Bid a deal page too"
      },
      {
-      "date": "2026-12-16",
-      "subject": "KK Relay E6: step(n skip long6), the asker's relay steps over a game bid in the teller's 6+ suit"
+      "date": "2026-12-17",
+      "subject": "Explorer: Save board (JSON), rusty-board/1"
      },
      {
-      "date": "2026-12-16",
-      "subject": "KK Relay E4: sets captain=me, captaincy by agreement (rule language 10)"
+      "date": "2026-12-17",
+      "subject": "pack: rules number 48 (published 2b13a432, from main 26e8c69)"
      },
      {
-      "date": "2026-12-16",
-      "subject": "Ordering a seat's last call that does not exist yet is false, not an error"
+      "date": "2026-12-17",
+      "subject": "cards/README.md: the SMP row plays XYZ, not BBA's Checkback (matches the JSON and the re-exported .bbsa)"
      },
      {
-      "date": "2026-12-16",
-      "subject": "KK Relay E1: the singleton-king scan is its own ask (q5 settled by Ch. 14 p. 254)"
+      "date": "2026-12-17",
+      "subject": "interpretation test: the weak-two text reads the card's minimum length (pack #339, \"6+ hearts\")"
      }
     ]
    },
@@ -1704,7 +1704,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 73,
+    "days_since_last_commit": 74,
     "commits_last_30_days": 0,
     "commits_total": 12,
     "loc": 60,
@@ -1737,7 +1737,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-16",
-    "days_since_last_commit": 0,
+    "days_since_last_commit": 1,
     "commits_last_30_days": 16,
     "commits_total": 88,
     "loc": 1923,
@@ -1784,7 +1784,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-09",
-    "days_since_last_commit": 7,
+    "days_since_last_commit": 8,
     "commits_last_30_days": 3,
     "commits_total": 14,
     "loc": 537,
@@ -1821,7 +1821,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 73,
+    "days_since_last_commit": 74,
     "commits_last_30_days": 0,
     "commits_total": 12,
     "loc": 2060,
@@ -1865,7 +1865,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-16",
-    "days_since_last_commit": 0,
+    "days_since_last_commit": 1,
     "commits_last_30_days": 35,
     "commits_total": 35,
     "loc": 5626,
@@ -1942,7 +1942,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-02",
-    "days_since_last_commit": 105,
+    "days_since_last_commit": 106,
     "commits_last_30_days": 0,
     "commits_total": 13,
     "loc": 1722,
@@ -2003,7 +2003,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-15",
-    "days_since_last_commit": 1,
+    "days_since_last_commit": 2,
     "commits_last_30_days": 4,
     "commits_total": 22,
     "loc": 1250,
@@ -2045,7 +2045,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-16",
-    "days_since_last_commit": 0,
+    "days_since_last_commit": 1,
     "commits_last_30_days": 21,
     "commits_total": 96,
     "loc": 9762,
@@ -2151,10 +2151,10 @@
    "status_note": "In production since 2026-10, entered in the Brill dailies as 'Rusty'.",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-16",
+    "last_commit": "2026-12-17",
     "days_since_last_commit": 0,
-    "commits_last_30_days": 54,
-    "commits_total": 76,
+    "commits_last_30_days": 57,
+    "commits_total": 79,
     "loc": 2760,
     "top_languages": [
      "Rust",
@@ -2162,8 +2162,8 @@
      "Shell"
     ],
     "latest_release": {
-     "tag": "v0.12.2",
-     "date": "2026-12-16"
+     "tag": "v0.12.3",
+     "date": "2026-12-17"
     }
    },
    "open_issues": {
@@ -2187,6 +2187,10 @@
     ],
     "releases": [
      {
+      "tag": "v0.12.3",
+      "date": "2026-12-17"
+     },
+     {
       "tag": "v0.12.2",
       "date": "2026-12-16"
      },
@@ -2201,13 +2205,17 @@
      {
       "tag": "v0.11.0",
       "date": "2026-12-13"
-     },
-     {
-      "tag": "v0.10.0",
-      "date": "2026-12-13"
      }
     ],
     "commits": [
+     {
+      "date": "2026-12-17",
+      "subject": "v0.12.3: on rbb v0.28.0 (rules 48, rule language 10)"
+     },
+     {
+      "date": "2026-12-17",
+      "subject": "Combined image: DDS_MAX_THREADS=1 by default; CardBot is multi-arch since 0.9.0.8 (our CI still builds amd64)"
+     },
      {
       "date": "2026-12-16",
       "subject": "v0.12.2: RUSTY_EXPLANATIONS defaults to standard"
@@ -2231,14 +2239,6 @@
      {
       "date": "2026-12-15",
       "subject": "Seat v0.12.0: rusty-bidding-bot v0.27.0 (rules 46), convention-card v0.65.0"
-     },
-     {
-      "date": "2026-12-14",
-      "subject": "An absent meanings parameter becomes an all-blank array"
-     },
-     {
-      "date": "2026-12-13",
-      "subject": "v0.11.0: rusty-bidding-bot v0.25.0 (rules number 43, bridge-card v0.64.0)"
      }
     ]
    },
@@ -2280,7 +2280,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-24",
-    "days_since_last_commit": 83,
+    "days_since_last_commit": 84,
     "commits_last_30_days": 0,
     "commits_total": 17,
     "loc": 42,
@@ -2310,7 +2310,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-16",
-    "days_since_last_commit": 30,
+    "days_since_last_commit": 31,
     "commits_last_30_days": 0,
     "commits_total": 148,
     "loc": 8474,
@@ -2322,8 +2322,23 @@
     "latest_release": null
    },
    "open_issues": {
-    "count": 20,
+    "count": 23,
     "newest": [
+     {
+      "number": 88,
+      "title": "Classroom report: Baker Bridge - Major Suit Openings · Deal 6",
+      "url": "https://github.com/bridge-craftwork/Baker-Bridge/issues/88"
+     },
+     {
+      "number": 87,
+      "title": "Classroom report: Baker Bridge - Major Suit Openings · Deal 4",
+      "url": "https://github.com/bridge-craftwork/Baker-Bridge/issues/87"
+     },
+     {
+      "number": 86,
+      "title": "Classroom report: Baker Bridge - Major Suit Openings · Deal 2",
+      "url": "https://github.com/bridge-craftwork/Baker-Bridge/issues/86"
+     },
      {
       "number": 85,
       "title": "Classroom report: Baker Bridge - Basic Bidding With No Conventions · Deal 5",
@@ -2333,21 +2348,6 @@
       "number": 83,
       "title": "Classroom report: Baker Bridge - Third Hand Play · Deal 18 (from Linnea)",
       "url": "https://github.com/bridge-craftwork/Baker-Bridge/issues/83"
-     },
-     {
-      "number": 77,
-      "title": "Declarer-play boards don't put the opening lead on the table (49 boards)",
-      "url": "https://github.com/bridge-craftwork/Baker-Bridge/issues/77"
-     },
-     {
-      "number": 76,
-      "title": "Classroom report: Baker Bridge - Third Hand Play · Deal 18",
-      "url": "https://github.com/bridge-craftwork/Baker-Bridge/issues/76"
-     },
-     {
-      "number": 75,
-      "title": "Classroom report: Baker Bridge - Major Suit Openings · Deal 2 (from Jackie Thomas; Please text. let me know.)",
-      "url": "https://github.com/bridge-craftwork/Baker-Bridge/issues/75"
      }
     ]
    },
@@ -2399,7 +2399,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-23",
-    "days_since_last_commit": 54,
+    "days_since_last_commit": 55,
     "commits_last_30_days": 0,
     "commits_total": 24,
     "loc": 5021,
@@ -2428,11 +2428,11 @@
    "status": "active",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-16",
+    "last_commit": "2026-12-17",
     "days_since_last_commit": 0,
-    "commits_last_30_days": 111,
-    "commits_total": 1528,
-    "loc": 51889,
+    "commits_last_30_days": 115,
+    "commits_total": 1532,
+    "loc": 52108,
     "top_languages": [
      "JavaScript",
      "Rust",
@@ -2485,6 +2485,14 @@
    "recent_accomplishments": {
     "commits": [
      {
+      "date": "2026-12-17",
+      "subject": "Beetle: optional public issue for apps in BUG_PUBLIC_REPOS"
+     },
+     {
+      "date": "2026-12-17",
+      "subject": "Pin Rusty WASM to v0.28.0; offer the Standard-Modern-Precision-KK stock card"
+     },
+     {
       "date": "2026-12-16",
       "subject": "Pin Rusty WASM to v0.27.0; fetch the SMP .bbsa from the v0.27.0 tag"
      },
@@ -2507,14 +2515,6 @@
      {
       "date": "2026-12-14",
       "subject": "Students see \"Sound Recording\" (their cameras aren't recorded)"
-     },
-     {
-      "date": "2026-12-14",
-      "subject": "Record the class: a student's view, the teacher's camera, made-up names"
-     },
-     {
-      "date": "2026-12-14",
-      "subject": "Class video: a tile for everyone, names and mics on the picture, mute controls"
      }
     ]
    },
@@ -2568,7 +2568,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-05",
-    "days_since_last_commit": 41,
+    "days_since_last_commit": 42,
     "commits_last_30_days": 0,
     "commits_total": 398,
     "loc": 0,
@@ -2595,7 +2595,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2024-03-04",
-    "days_since_last_commit": 1017,
+    "days_since_last_commit": 1018,
     "commits_last_30_days": 0,
     "commits_total": 217,
     "loc": 122,
@@ -2628,7 +2628,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 73,
+    "days_since_last_commit": 74,
     "commits_last_30_days": 0,
     "commits_total": 35,
     "loc": 4371,
@@ -2694,7 +2694,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-02-23",
-    "days_since_last_commit": 296,
+    "days_since_last_commit": 297,
     "commits_last_30_days": 0,
     "commits_total": 1,
     "loc": 0,
@@ -2728,7 +2728,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 73,
+    "days_since_last_commit": 74,
     "commits_last_30_days": 0,
     "commits_total": 11,
     "loc": 253,
@@ -2758,7 +2758,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 73,
+    "days_since_last_commit": 74,
     "commits_last_30_days": 0,
     "commits_total": 11,
     "loc": 1545,
@@ -2789,7 +2789,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-08",
-    "days_since_last_commit": 69,
+    "days_since_last_commit": 70,
     "commits_last_30_days": 0,
     "commits_total": 4,
     "loc": 4906,
@@ -2820,7 +2820,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-14",
-    "days_since_last_commit": 93,
+    "days_since_last_commit": 94,
     "commits_last_30_days": 0,
     "commits_total": 14,
     "loc": 0,
@@ -2861,7 +2861,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-11",
-    "days_since_last_commit": 5,
+    "days_since_last_commit": 6,
     "commits_last_30_days": 4,
     "commits_total": 75,
     "loc": 7456,
@@ -2951,7 +2951,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-16",
-    "days_since_last_commit": 30,
+    "days_since_last_commit": 31,
     "commits_last_30_days": 0,
     "commits_total": 84,
     "loc": 5898,
@@ -3024,7 +3024,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 73,
+    "days_since_last_commit": 74,
     "commits_last_30_days": 0,
     "commits_total": 6,
     "loc": 975,
@@ -3072,7 +3072,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-14",
-    "days_since_last_commit": 2,
+    "days_since_last_commit": 3,
     "commits_last_30_days": 67,
     "commits_total": 332,
     "loc": 19732,
@@ -3182,7 +3182,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-23",
-    "days_since_last_commit": 23,
+    "days_since_last_commit": 24,
     "commits_last_30_days": 11,
     "commits_total": 69,
     "loc": 6908,
@@ -3278,12 +3278,12 @@
    "area": "bridge-tools",
    "kind": "web-app",
    "tech": "Static HTML/JS SPA (GitHub Pages), bridge-solver WASM; retired Rust/Axum backend",
-   "status": "active",
+   "status": "recent",
    "status_note": "Live on GitHub Pages; droplet container backend retired 2026-06-29",
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-02",
-    "days_since_last_commit": 14,
+    "days_since_last_commit": 15,
     "commits_last_30_days": 5,
     "commits_total": 178,
     "loc": 1859,
@@ -3372,7 +3372,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-01-31",
-    "days_since_last_commit": 319,
+    "days_since_last_commit": 320,
     "commits_last_30_days": 0,
     "commits_total": 3,
     "loc": 0,
@@ -3396,7 +3396,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 73,
+    "days_since_last_commit": 74,
     "commits_last_30_days": 0,
     "commits_total": 34,
     "loc": 2391,
@@ -3442,7 +3442,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-15",
-    "days_since_last_commit": 1,
+    "days_since_last_commit": 2,
     "commits_last_30_days": 34,
     "commits_total": 260,
     "loc": 21697,
@@ -3597,7 +3597,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-23",
-    "days_since_last_commit": 23,
+    "days_since_last_commit": 24,
     "commits_last_30_days": 5,
     "commits_total": 44,
     "loc": 3127,
@@ -3675,7 +3675,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-19",
-    "days_since_last_commit": 27,
+    "days_since_last_commit": 28,
     "commits_last_30_days": 0,
     "commits_total": 53,
     "loc": 1775,
@@ -3751,7 +3751,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-05",
-    "days_since_last_commit": 72,
+    "days_since_last_commit": 73,
     "commits_last_30_days": 0,
     "commits_total": 1,
     "loc": 45,
@@ -3777,7 +3777,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-30",
-    "days_since_last_commit": 16,
+    "days_since_last_commit": 17,
     "commits_last_30_days": 28,
     "commits_total": 35,
     "loc": 364,
@@ -3814,7 +3814,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 73,
+    "days_since_last_commit": 74,
     "commits_last_30_days": 0,
     "commits_total": 6,
     "loc": 2330,
@@ -3864,7 +3864,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-09",
-    "days_since_last_commit": 7,
+    "days_since_last_commit": 8,
     "commits_last_30_days": 13,
     "commits_total": 388,
     "loc": 38599,
@@ -4029,7 +4029,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-02",
-    "days_since_last_commit": 105,
+    "days_since_last_commit": 106,
     "commits_last_30_days": 0,
     "commits_total": 31,
     "loc": 13310,
@@ -4075,7 +4075,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-23",
-    "days_since_last_commit": 23,
+    "days_since_last_commit": 24,
     "commits_last_30_days": 8,
     "commits_total": 233,
     "loc": 20853,
@@ -4292,7 +4292,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-21",
-    "days_since_last_commit": 86,
+    "days_since_last_commit": 87,
     "commits_last_30_days": 0,
     "commits_total": 14,
     "loc": 2146,
@@ -4348,7 +4348,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-11",
-    "days_since_last_commit": 5,
+    "days_since_last_commit": 6,
     "commits_last_30_days": 38,
     "commits_total": 88,
     "loc": 311,
@@ -4465,7 +4465,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-07",
-    "days_since_last_commit": 9,
+    "days_since_last_commit": 10,
     "commits_last_30_days": 10,
     "commits_total": 10,
     "loc": 0,
@@ -4492,7 +4492,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-07-09",
-    "days_since_last_commit": 160,
+    "days_since_last_commit": 161,
     "commits_last_30_days": 0,
     "commits_total": 5,
     "loc": 382,
@@ -4531,10 +4531,10 @@
    "status_note": "Live at harmonic-systems-home.github.io/Vibe-Dashboard, updated daily.",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-17",
+    "last_commit": "2026-12-18",
     "days_since_last_commit": 0,
     "commits_last_30_days": 38,
-    "commits_total": 328,
+    "commits_total": 329,
     "loc": 2970,
     "top_languages": [
      "Python",
@@ -4619,7 +4619,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-16",
-    "days_since_last_commit": 0,
+    "days_since_last_commit": 1,
     "commits_last_30_days": 39,
     "commits_total": 99,
     "loc": 1612,
@@ -4650,7 +4650,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-28",
-    "days_since_last_commit": 49,
+    "days_since_last_commit": 50,
     "commits_last_30_days": 0,
     "commits_total": 2,
     "loc": 617,
@@ -4686,7 +4686,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-07",
-    "days_since_last_commit": 9,
+    "days_since_last_commit": 10,
     "commits_last_30_days": 15,
     "commits_total": 63,
     "loc": 1337,
@@ -4720,7 +4720,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-16",
-    "days_since_last_commit": 0,
+    "days_since_last_commit": 1,
     "commits_last_30_days": 11,
     "commits_total": 112,
     "loc": 10233,
@@ -4755,7 +4755,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-19",
-    "days_since_last_commit": 27,
+    "days_since_last_commit": 28,
     "commits_last_30_days": 2,
     "commits_total": 49,
     "loc": 3257,
@@ -4823,7 +4823,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-11",
-    "days_since_last_commit": 96,
+    "days_since_last_commit": 97,
     "commits_last_30_days": 0,
     "commits_total": 63,
     "loc": 0,
@@ -4850,7 +4850,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-18",
-    "days_since_last_commit": 89,
+    "days_since_last_commit": 90,
     "commits_last_30_days": 0,
     "commits_total": 47,
     "loc": 166,
@@ -4881,7 +4881,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-17",
-    "days_since_last_commit": 90,
+    "days_since_last_commit": 91,
     "commits_last_30_days": 0,
     "commits_total": 14,
     "loc": 0,
@@ -4913,7 +4913,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-08-17",
-    "days_since_last_commit": 121,
+    "days_since_last_commit": 122,
     "commits_last_30_days": 0,
     "commits_total": 1,
     "loc": 0,
@@ -4939,7 +4939,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-22",
-    "days_since_last_commit": 55,
+    "days_since_last_commit": 56,
     "commits_last_30_days": 0,
     "commits_total": 36,
     "loc": 837,
@@ -4971,7 +4971,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-10",
-    "days_since_last_commit": 67,
+    "days_since_last_commit": 68,
     "commits_last_30_days": 0,
     "commits_total": 9,
     "loc": 0,
@@ -4995,7 +4995,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-22",
-    "days_since_last_commit": 24,
+    "days_since_last_commit": 25,
     "commits_last_30_days": 2,
     "commits_total": 22,
     "loc": 0,
@@ -5063,7 +5063,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-08-24",
-    "days_since_last_commit": 114,
+    "days_since_last_commit": 115,
     "commits_last_30_days": 0,
     "commits_total": 30,
     "loc": 618,
@@ -5090,11 +5090,11 @@
    "status": "active",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-16",
+    "last_commit": "2026-12-17",
     "days_since_last_commit": 0,
-    "commits_last_30_days": 22,
-    "commits_total": 22,
-    "loc": 2831,
+    "commits_last_30_days": 52,
+    "commits_total": 52,
+    "loc": 3937,
     "top_languages": [
      "Python",
      "JavaScript",
@@ -5106,36 +5106,36 @@
    "recent_accomplishments": {
     "commits": [
      {
-      "date": "2026-12-16",
-      "subject": "Journal: label overlay checkbox (remembered, all photos) and full-resolution downloads"
+      "date": "2026-12-17",
+      "subject": "Composite selenographic.json: keep maptool companions out of the stored coordinate reference"
      },
      {
-      "date": "2026-12-16",
-      "subject": "Journal: the three 2026-12-16 Moon Mosaic runs (20:09, 20:22, 20:30)"
+      "date": "2026-12-17",
+      "subject": "Gallery thumbnails framed on the Moon's disc so every thumbnail shows the Moon at the same size (DWARF frames use the public image to stay sharp)"
      },
      {
-      "date": "2026-12-16",
-      "subject": "Online editing is live: Worker deployed, secrets from the Keychain"
+      "date": "2026-12-17",
+      "subject": "Journal: the three Moon mosaics of 2026-12-17; composites and coordinates updated"
      },
      {
-      "date": "2026-12-16",
-      "subject": "Online editing: markers, evidence and removals on the site via a passphrase Worker"
+      "date": "2026-12-17",
+      "subject": "Shadow tab: always chart the brightness (marks only when a shadow is found); summit edge taken just before the shadow; option to keep the line along the Sun's direction"
      },
      {
-      "date": "2026-12-16",
-      "subject": "Moon images publish automatically; 'remove' keeps one off"
+      "date": "2026-12-17",
+      "subject": "Shadow profile: show the line's ends on the chart; profile and line results labelled separately; markers' labels staggered"
      },
      {
-      "date": "2026-12-16",
-      "subject": "Review page: say that clicking a confirmed marker undoes the confirmation"
+      "date": "2026-12-17",
+      "subject": "Viewer: save a circle's centre as a feature marker (signed in), prefilled with the nearest catalogued feature"
      },
      {
-      "date": "2026-12-16",
-      "subject": "Review page: a catalogued name typed in the marker box counts as that feature"
+      "date": "2026-12-17",
+      "subject": "Gallery (was Journal) first and the landing page; filter for photos with marked features; drop the coordinate-reference count"
      },
      {
-      "date": "2026-12-16",
-      "subject": "Phase 2: photographic evidence"
+      "date": "2026-12-17",
+      "subject": "Shadow profile: no result when the line finds no shadow beyond the summit"
      }
     ]
    },
@@ -5152,17 +5152,17 @@
    "status": "active",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-16",
+    "last_commit": "2026-12-17",
     "days_since_last_commit": 0,
-    "commits_last_30_days": 3,
-    "commits_total": 3,
+    "commits_last_30_days": 12,
+    "commits_total": 12,
     "loc": 0,
     "top_languages": [],
     "latest_release": null
    },
    "depends_on": [],
    "recent_accomplishments": {
-    "commit_count": 3
+    "commit_count": 7
    },
    "next_steps": []
   },
@@ -5178,7 +5178,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-11",
-    "days_since_last_commit": 5,
+    "days_since_last_commit": 6,
     "commits_last_30_days": 2,
     "commits_total": 2,
     "loc": 461,
@@ -5207,7 +5207,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-12",
-    "days_since_last_commit": 4,
+    "days_since_last_commit": 5,
     "commits_last_30_days": 3,
     "commits_total": 3,
     "loc": 209,

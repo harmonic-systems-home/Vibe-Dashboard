@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:04:31.161902+00:00",
+  "generated_at": "2026-12-18T10:08:05.384362+00:00",
   "count": 11,
   "apps": [
     {
@@ -66,7 +66,7 @@
       "repo": "celestron-workbench",
       "full_name": "harmonic-systems-home/celestron-workbench",
       "url": "https://github.com/harmonic-systems-home/celestron-workbench",
-      "last_commit": "2026-12-16T22:44:33-08:00",
+      "last_commit": "2026-12-17T21:05:33-08:00",
       "manifest": {},
       "bundle_id": "com.popperbiz.ImuLogger",
       "version": "0.1.0",
@@ -95,7 +95,7 @@
       "repo": "celestron-workbench",
       "full_name": "harmonic-systems-home/celestron-workbench",
       "url": "https://github.com/harmonic-systems-home/celestron-workbench",
-      "last_commit": "2026-12-16T22:44:33-08:00",
+      "last_commit": "2026-12-17T21:05:33-08:00",
       "manifest": {},
       "bundle_id": "com.popperbiz.MoonMosaic",
       "version": "0.1.0",
@@ -214,19 +214,19 @@
         "icon": true,
         "asc_registered": true,
         "testflight": true,
-        "screenshots": true,
-        "metadata": true
+        "screenshots": false,
+        "metadata": false
       },
       "source_version": "1.0.0",
       "store": {
-        "state": "WAITING_FOR_REVIEW",
+        "state": "REJECTED",
         "version": "1.0.0",
         "live": null,
         "pending": {
           "version": "1.0.0",
-          "state": "WAITING_FOR_REVIEW",
-          "label": "Waiting for Review",
-          "category": "review",
+          "state": "REJECTED",
+          "label": "Rejected",
+          "category": "rejected",
           "platforms": [
             "macOS"
           ]
@@ -236,9 +236,9 @@
             "live": null,
             "pending": {
               "version": "1.0.0",
-              "state": "WAITING_FOR_REVIEW",
-              "label": "Waiting for Review",
-              "category": "review"
+              "state": "REJECTED",
+              "label": "Rejected",
+              "category": "rejected"
             }
           }
         }
@@ -253,7 +253,7 @@
           "live": null,
           "pending": {
             "version": "1.0.0",
-            "label": "Waiting for Review"
+            "label": "Rejected"
           },
           "url": null
         }
@@ -262,8 +262,8 @@
         "label": "Released \u00b7 update pending",
         "category": "released",
         "safari": {
-          "label": "Waiting for Review",
-          "category": "review"
+          "label": "Rejected",
+          "category": "rejected"
         }
       },
       "browsers": {
@@ -278,7 +278,7 @@
           "live": null,
           "pending": {
             "version": "1.0.0",
-            "label": "Waiting for Review"
+            "label": "Rejected"
           },
           "url": null
         },
