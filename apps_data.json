@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:41:01.153599+00:00",
+  "generated_at": "2026-12-19T10:08:17.757174+00:00",
   "count": 11,
   "apps": [
     {
@@ -66,7 +66,7 @@
       "repo": "celestron-workbench",
       "full_name": "harmonic-systems-home/celestron-workbench",
       "url": "https://github.com/harmonic-systems-home/celestron-workbench",
-      "last_commit": "2026-12-17T21:05:33-08:00",
+      "last_commit": "2026-12-18T23:49:26-08:00",
       "manifest": {},
       "bundle_id": "com.popperbiz.ImuLogger",
       "version": "0.1.0",
@@ -95,7 +95,7 @@
       "repo": "celestron-workbench",
       "full_name": "harmonic-systems-home/celestron-workbench",
       "url": "https://github.com/harmonic-systems-home/celestron-workbench",
-      "last_commit": "2026-12-17T21:05:33-08:00",
+      "last_commit": "2026-12-18T23:49:26-08:00",
       "manifest": {},
       "bundle_id": "com.popperbiz.MoonMosaic",
       "version": "0.1.0",
@@ -118,79 +118,6 @@
       "status": {
         "label": "Development",
         "category": "development"
-      }
-    },
-    {
-      "name": "Kennit",
-      "repo": "Kennit-App",
-      "full_name": "harmonic-systems-home/Kennit-App",
-      "url": "https://github.com/harmonic-systems-home/Kennit-App",
-      "last_commit": "2026-11-23T10:16:17-08:00",
-      "manifest": {
-        "tagline": "Learn names, remember faces",
-        "priority": "high",
-        "next_step": "1.1: repair existing duplicate subjects (needs createdAt on Person/Pet, so it rides a schema promotion) and give custom relationship links an inverse label"
-      },
-      "bundle_id": "com.popperbiz.kennit",
-      "version": "1.0",
-      "build": "1",
-      "platforms": [
-        "iOS",
-        "macOS"
-      ],
-      "icon": "app_icons/Kennit-App.png",
-      "xcodeproj": "Kennit.xcodeproj",
-      "readiness": {
-        "icon": true,
-        "asc_registered": true,
-        "testflight": true,
-        "screenshots": true,
-        "metadata": true
-      },
-      "store": {
-        "state": "READY_FOR_DISTRIBUTION",
-        "version": "1.0",
-        "live": {
-          "version": "1.0",
-          "platforms": [
-            "iOS",
-            "macOS"
-          ]
-        },
-        "pending": null,
-        "by_platform": {
-          "iOS": {
-            "live": "1.0",
-            "pending": null
-          },
-          "macOS": {
-            "live": "1.0",
-            "pending": null
-          }
-        },
-        "url": "https://apps.apple.com/app/id6775224401"
-      },
-      "testflight": {
-        "external": "EXPIRED",
-        "internal": "EXPIRED"
-      },
-      "apple_platforms": {
-        "iOS": {
-          "state": "live",
-          "live": "1.0",
-          "pending": null,
-          "url": "https://apps.apple.com/app/id6775224401"
-        },
-        "macOS": {
-          "state": "live",
-          "live": "1.0",
-          "pending": null,
-          "url": "https://apps.apple.com/app/id6775224401"
-        }
-      },
-      "status": {
-        "label": "Released",
-        "category": "released"
       }
     },
     {
@@ -294,6 +221,79 @@
           "pending": null,
           "url": "https://microsoftedge.microsoft.com/addons/detail/pjjbclpmnnpbaibdomplffibmabljoka"
         }
+      }
+    },
+    {
+      "name": "Kennit",
+      "repo": "Kennit-App",
+      "full_name": "harmonic-systems-home/Kennit-App",
+      "url": "https://github.com/harmonic-systems-home/Kennit-App",
+      "last_commit": "2026-12-18T10:27:24-08:00",
+      "manifest": {
+        "tagline": "Learn names, remember faces",
+        "priority": "high",
+        "next_step": "1.1: repair existing duplicate subjects (needs createdAt on Person/Pet, so it rides a schema promotion) and give custom relationship links an inverse label"
+      },
+      "bundle_id": "com.popperbiz.kennit",
+      "version": "1.0",
+      "build": "1",
+      "platforms": [
+        "iOS",
+        "macOS"
+      ],
+      "icon": "app_icons/Kennit-App.png",
+      "xcodeproj": "Kennit.xcodeproj",
+      "readiness": {
+        "icon": true,
+        "asc_registered": true,
+        "testflight": true,
+        "screenshots": true,
+        "metadata": true
+      },
+      "store": {
+        "state": "READY_FOR_DISTRIBUTION",
+        "version": "1.0",
+        "live": {
+          "version": "1.0",
+          "platforms": [
+            "iOS",
+            "macOS"
+          ]
+        },
+        "pending": null,
+        "by_platform": {
+          "iOS": {
+            "live": "1.0",
+            "pending": null
+          },
+          "macOS": {
+            "live": "1.0",
+            "pending": null
+          }
+        },
+        "url": "https://apps.apple.com/app/id6775224401"
+      },
+      "testflight": {
+        "external": "EXPIRED",
+        "internal": "EXPIRED"
+      },
+      "apple_platforms": {
+        "iOS": {
+          "state": "live",
+          "live": "1.0",
+          "pending": null,
+          "url": "https://apps.apple.com/app/id6775224401"
+        },
+        "macOS": {
+          "state": "live",
+          "live": "1.0",
+          "pending": null,
+          "url": "https://apps.apple.com/app/id6775224401"
+        }
+      },
+      "status": {
+        "label": "Released",
+        "category": "released"
       }
     },
     {
