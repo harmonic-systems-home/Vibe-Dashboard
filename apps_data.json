@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:05:39.210301+00:00",
+  "generated_at": "2026-12-21T10:09:28.270523+00:00",
   "count": 11,
   "apps": [
     {
@@ -66,7 +66,7 @@
       "repo": "celestron-workbench",
       "full_name": "harmonic-systems-home/celestron-workbench",
       "url": "https://github.com/harmonic-systems-home/celestron-workbench",
-      "last_commit": "2026-12-19T17:58:53-08:00",
+      "last_commit": "2026-12-20T16:51:06-08:00",
       "manifest": {},
       "bundle_id": "com.popperbiz.ImuLogger",
       "version": "0.1.0",
@@ -95,7 +95,7 @@
       "repo": "celestron-workbench",
       "full_name": "harmonic-systems-home/celestron-workbench",
       "url": "https://github.com/harmonic-systems-home/celestron-workbench",
-      "last_commit": "2026-12-19T17:58:53-08:00",
+      "last_commit": "2026-12-20T16:51:06-08:00",
       "manifest": {},
       "bundle_id": "com.popperbiz.MoonMosaic",
       "version": "0.1.0",
@@ -425,11 +425,87 @@
       }
     },
     {
+      "name": "IceQueue",
+      "repo": "ice-queue",
+      "full_name": "harmonic-systems-home/ice-queue",
+      "url": "https://github.com/harmonic-systems-home/ice-queue",
+      "last_commit": "2026-12-19T18:06:36-08:00",
+      "manifest": {},
+      "bundle_id": "com.github.rick-wilson.IceQueue",
+      "version": "1.0",
+      "build": "1",
+      "platforms": [
+        "iOS",
+        "macOS",
+        "visionOS"
+      ],
+      "icon": "app_icons/ice-queue.png",
+      "xcodeproj": "IceQueue/IceQueue.xcodeproj",
+      "readiness": {
+        "icon": true,
+        "asc_registered": true,
+        "testflight": true,
+        "screenshots": true,
+        "metadata": true
+      },
+      "store": {
+        "state": "READY_FOR_DISTRIBUTION",
+        "version": "1.0",
+        "live": {
+          "version": "1.0",
+          "platforms": [
+            "iOS",
+            "macOS"
+          ]
+        },
+        "pending": null,
+        "by_platform": {
+          "iOS": {
+            "live": "1.0",
+            "pending": null
+          },
+          "macOS": {
+            "live": "1.0",
+            "pending": null
+          }
+        },
+        "url": "https://apps.apple.com/app/id6835692918"
+      },
+      "testflight": {
+        "external": "READY_FOR_BETA_SUBMISSION",
+        "internal": "READY_FOR_BETA_TESTING"
+      },
+      "apple_platforms": {
+        "iOS": {
+          "state": "live",
+          "live": "1.0",
+          "pending": null,
+          "url": "https://apps.apple.com/app/id6835692918"
+        },
+        "macOS": {
+          "state": "live",
+          "live": "1.0",
+          "pending": null,
+          "url": "https://apps.apple.com/app/id6835692918"
+        },
+        "visionOS": {
+          "state": "absent",
+          "live": null,
+          "pending": null,
+          "url": null
+        }
+      },
+      "status": {
+        "label": "Released",
+        "category": "released"
+      }
+    },
+    {
       "name": "Bridge Classroom Fetch",
       "repo": "bridge-classroom-fetch",
       "full_name": "bridge-craftwork/bridge-classroom-fetch",
       "url": "https://github.com/bridge-craftwork/bridge-classroom-fetch",
-      "last_commit": "2026-12-14T18:31:43-08:00",
+      "last_commit": "2026-12-20T17:46:05-08:00",
       "manifest": {},
       "bundle_id": "org.bridge-classroom.bridge-classroom-fetch",
       "version": "1.1.0",
@@ -529,12 +605,13 @@
       "repo": "bridge-classroom-fetch",
       "full_name": "bridge-craftwork/bridge-classroom-fetch",
       "url": "https://github.com/bridge-craftwork/bridge-classroom-fetch",
-      "last_commit": "2026-12-14T18:31:43-08:00",
+      "last_commit": "2026-12-20T17:46:05-08:00",
       "manifest": {},
       "bundle_id": "org.bridge-classroom.bridge-craftwork-dd",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "build": "1",
       "platforms": [
+        "iOS",
         "macOS"
       ],
       "icon": "app_icons/bridge-classroom-fetch-Bridge-Craftwork-DD.png",
@@ -546,7 +623,7 @@
         "screenshots": true,
         "metadata": true
       },
-      "source_version": "1.1.1",
+      "source_version": "1.1.2",
       "store": {
         "state": "READY_FOR_DISTRIBUTION",
         "version": "1.1.1",
@@ -556,29 +633,64 @@
             "macOS"
           ]
         },
-        "pending": null,
+        "pending": {
+          "version": "1.1.2",
+          "state": "WAITING_FOR_REVIEW",
+          "label": "Waiting for Review",
+          "category": "review",
+          "platforms": [
+            "iOS",
+            "macOS"
+          ]
+        },
         "by_platform": {
+          "iOS": {
+            "live": null,
+            "pending": {
+              "version": "1.1.2",
+              "state": "WAITING_FOR_REVIEW",
+              "label": "Waiting for Review",
+              "category": "review"
+            }
+          },
           "macOS": {
             "live": "1.1.1",
-            "pending": null
+            "pending": {
+              "version": "1.1.2",
+              "state": "WAITING_FOR_REVIEW",
+              "label": "Waiting for Review",
+              "category": "review"
+            }
           }
         },
         "url": "https://apps.apple.com/app/id6838192935"
       },
       "testflight": {
         "external": "READY_FOR_BETA_SUBMISSION",
-        "internal": "READY_FOR_BETA_TESTING"
+        "internal": "IN_BETA_TESTING"
       },
       "apple_platforms": {
+        "iOS": {
+          "state": "pending",
+          "live": null,
+          "pending": {
+            "version": "1.1.2",
+            "label": "Waiting for Review"
+          },
+          "url": null
+        },
         "macOS": {
-          "state": "live",
+          "state": "update",
           "live": "1.1.1",
-          "pending": null,
+          "pending": {
+            "version": "1.1.2",
+            "label": "Waiting for Review"
+          },
           "url": "https://apps.apple.com/app/id6838192935"
         }
       },
       "status": {
-        "label": "Released",
+        "label": "Released \u00b7 update pending",
         "category": "released",
         "safari": {
           "label": "Released",
@@ -588,104 +700,31 @@
       "browsers": {
         "chrome": {
           "state": "live",
-          "live": "1.1.1",
+          "live": "1.1.2",
           "pending": null,
           "url": "https://chromewebstore.google.com/detail/afaopnjobibdnpfaplcfemliaoejpjgl"
         },
         "safari": {
-          "state": "live",
+          "state": "update",
           "live": "1.1.1",
-          "pending": null,
+          "pending": {
+            "version": "1.1.2",
+            "label": "Waiting for Review"
+          },
           "url": "https://apps.apple.com/app/id6838192935"
         },
         "firefox": {
           "state": "live",
-          "live": "1.1.1",
+          "live": "1.1.2",
           "pending": null,
           "url": "https://addons.mozilla.org/en-US/firefox/addon/bridge-craftwork-dd/"
         },
         "edge": {
           "state": "live",
-          "live": "1.1.1",
+          "live": "1.1.2",
           "pending": null,
           "url": "https://microsoftedge.microsoft.com/addons/detail/oehjjelleedfafdeffbcmnigmolhemem"
         }
-      }
-    },
-    {
-      "name": "IceQueue",
-      "repo": "ice-queue",
-      "full_name": "harmonic-systems-home/ice-queue",
-      "url": "https://github.com/harmonic-systems-home/ice-queue",
-      "last_commit": "2026-12-19T18:06:36-08:00",
-      "manifest": {},
-      "bundle_id": "com.github.rick-wilson.IceQueue",
-      "version": "1.0",
-      "build": "1",
-      "platforms": [
-        "iOS",
-        "macOS",
-        "visionOS"
-      ],
-      "icon": "app_icons/ice-queue.png",
-      "xcodeproj": "IceQueue/IceQueue.xcodeproj",
-      "readiness": {
-        "icon": true,
-        "asc_registered": true,
-        "testflight": true,
-        "screenshots": true,
-        "metadata": true
-      },
-      "store": {
-        "state": "READY_FOR_DISTRIBUTION",
-        "version": "1.0",
-        "live": {
-          "version": "1.0",
-          "platforms": [
-            "iOS",
-            "macOS"
-          ]
-        },
-        "pending": null,
-        "by_platform": {
-          "iOS": {
-            "live": "1.0",
-            "pending": null
-          },
-          "macOS": {
-            "live": "1.0",
-            "pending": null
-          }
-        },
-        "url": "https://apps.apple.com/app/id6835692918"
-      },
-      "testflight": {
-        "external": "READY_FOR_BETA_SUBMISSION",
-        "internal": "READY_FOR_BETA_TESTING"
-      },
-      "apple_platforms": {
-        "iOS": {
-          "state": "live",
-          "live": "1.0",
-          "pending": null,
-          "url": "https://apps.apple.com/app/id6835692918"
-        },
-        "macOS": {
-          "state": "live",
-          "live": "1.0",
-          "pending": null,
-          "url": "https://apps.apple.com/app/id6835692918"
-        },
-        "visionOS": {
-          "state": "absent",
-          "live": null,
-          "pending": null,
-          "url": null
-        }
-      },
-      "status": {
-        "label": "Released",
-        "category": "released"
       }
     }
   ]
