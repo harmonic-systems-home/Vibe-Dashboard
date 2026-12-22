@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "lastComputedDate": "2026-12-21",
-  "totalUserPrompts": 27405,
-  "totalSessions": 547,
-  "totalToolCalls": 155561,
+  "lastComputedDate": "2026-12-22",
+  "totalUserPrompts": 27563,
+  "totalSessions": 549,
+  "totalToolCalls": 156291,
   "totalMessages": 147332,
   "firstSessionDate": "2025-12-29",
   "modelUsage": {
@@ -32,10 +32,10 @@
       "cacheCreationInputTokens": 4304353
     },
     "claude-opus-5-5": {
-      "inputTokens": 179268,
-      "outputTokens": 53138760,
-      "cacheReadInputTokens": 17645786470,
-      "cacheCreationInputTokens": 536875181
+      "inputTokens": 181142,
+      "outputTokens": 53731962,
+      "cacheReadInputTokens": 17771897285,
+      "cacheCreationInputTokens": 540578434
     },
     "claude-haiku-4-5-20251001": {
       "inputTokens": 26,
@@ -50,10 +50,10 @@
       "cacheCreationInputTokens": 4757478
     },
     "claude-haiku-5-5": {
-      "inputTokens": 820,
-      "outputTokens": 352917,
-      "cacheReadInputTokens": 53909968,
-      "cacheCreationInputTokens": 2996027
+      "inputTokens": 836,
+      "outputTokens": 363726,
+      "cacheReadInputTokens": 54036520,
+      "cacheCreationInputTokens": 3081771
     },
     "claude-fable-5-2": {
       "inputTokens": 4450,
@@ -62,10 +62,10 @@
       "cacheCreationInputTokens": 5216479
     },
     "claude-sonnet-5-5": {
-      "inputTokens": 28256,
-      "outputTokens": 9171975,
-      "cacheReadInputTokens": 3050313536,
-      "cacheCreationInputTokens": 110057196
+      "inputTokens": 30042,
+      "outputTokens": 9751473,
+      "cacheReadInputTokens": 3221473353,
+      "cacheCreationInputTokens": 112857525
     }
   },
   "dailyModelTokens": [
@@ -1307,10 +1307,22 @@
       "date": "2026-12-21",
       "tokensByModel": {
         "claude-opus-5-5": {
-          "inputTokens": 42,
-          "outputTokens": 10482,
-          "cacheReadInputTokens": 2906070,
-          "cacheCreationInputTokens": 138939
+          "inputTokens": 1916,
+          "outputTokens": 603684,
+          "cacheReadInputTokens": 129016885,
+          "cacheCreationInputTokens": 3842192
+        },
+        "claude-sonnet-5-5": {
+          "inputTokens": 1786,
+          "outputTokens": 579498,
+          "cacheReadInputTokens": 171159817,
+          "cacheCreationInputTokens": 2800329
+        },
+        "claude-haiku-5-5": {
+          "inputTokens": 16,
+          "outputTokens": 10809,
+          "cacheReadInputTokens": 126552,
+          "cacheCreationInputTokens": 85744
         }
       }
     }
@@ -3286,9 +3298,9 @@
     },
     {
       "date": "2026-12-21",
-      "userPrompts": 2,
-      "sessionCount": 0,
-      "toolCallCount": 0
+      "userPrompts": 160,
+      "sessionCount": 2,
+      "toolCallCount": 730
     }
   ],
   "hourCounts": {
