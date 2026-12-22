@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:39:07.879133+00:00",
+  "generated_at": "2026-12-22T10:10:16.267923+00:00",
   "count": 11,
   "apps": [
     {
@@ -66,7 +66,7 @@
       "repo": "celestron-workbench",
       "full_name": "harmonic-systems-home/celestron-workbench",
       "url": "https://github.com/harmonic-systems-home/celestron-workbench",
-      "last_commit": "2026-12-20T16:51:06-08:00",
+      "last_commit": "2026-12-21T20:57:56-08:00",
       "manifest": {},
       "bundle_id": "com.popperbiz.ImuLogger",
       "version": "0.1.0",
@@ -95,7 +95,7 @@
       "repo": "celestron-workbench",
       "full_name": "harmonic-systems-home/celestron-workbench",
       "url": "https://github.com/harmonic-systems-home/celestron-workbench",
-      "last_commit": "2026-12-20T16:51:06-08:00",
+      "last_commit": "2026-12-21T20:57:56-08:00",
       "manifest": {},
       "bundle_id": "com.popperbiz.MoonMosaic",
       "version": "0.1.0",
@@ -626,32 +626,18 @@
       "source_version": "1.1.2",
       "store": {
         "state": "READY_FOR_DISTRIBUTION",
-        "version": "1.1.1",
+        "version": "1.1.2",
         "live": {
-          "version": "1.1.1",
-          "platforms": [
-            "macOS"
-          ]
-        },
-        "pending": {
           "version": "1.1.2",
-          "state": "WAITING_FOR_REVIEW",
-          "label": "Waiting for Review",
-          "category": "review",
           "platforms": [
-            "iOS",
-            "macOS"
+            "iOS"
           ]
         },
+        "pending": null,
         "by_platform": {
           "iOS": {
-            "live": null,
-            "pending": {
-              "version": "1.1.2",
-              "state": "WAITING_FOR_REVIEW",
-              "label": "Waiting for Review",
-              "category": "review"
-            }
+            "live": "1.1.2",
+            "pending": null
           },
           "macOS": {
             "live": "1.1.1",
@@ -671,13 +657,10 @@
       },
       "apple_platforms": {
         "iOS": {
-          "state": "pending",
-          "live": null,
-          "pending": {
-            "version": "1.1.2",
-            "label": "Waiting for Review"
-          },
-          "url": null
+          "state": "live",
+          "live": "1.1.2",
+          "pending": null,
+          "url": "https://apps.apple.com/app/id6838192935"
         },
         "macOS": {
           "state": "update",
@@ -706,7 +689,7 @@
         },
         "safari": {
           "state": "update",
-          "live": "1.1.1",
+          "live": "1.1.2",
           "pending": {
             "version": "1.1.2",
             "label": "Waiting for Review"
