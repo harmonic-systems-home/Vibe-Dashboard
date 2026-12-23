@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:53:21.905147+00:00",
+  "generated_at": "2026-12-23T10:11:35.115292+00:00",
   "count": 11,
   "apps": [
     {
@@ -66,7 +66,7 @@
       "repo": "celestron-workbench",
       "full_name": "harmonic-systems-home/celestron-workbench",
       "url": "https://github.com/harmonic-systems-home/celestron-workbench",
-      "last_commit": "2026-12-21T20:57:56-08:00",
+      "last_commit": "2026-12-22T20:53:52-08:00",
       "manifest": {},
       "bundle_id": "com.popperbiz.ImuLogger",
       "version": "0.1.0",
@@ -95,7 +95,7 @@
       "repo": "celestron-workbench",
       "full_name": "harmonic-systems-home/celestron-workbench",
       "url": "https://github.com/harmonic-systems-home/celestron-workbench",
-      "last_commit": "2026-12-21T20:57:56-08:00",
+      "last_commit": "2026-12-22T20:53:52-08:00",
       "manifest": {},
       "bundle_id": "com.popperbiz.MoonMosaic",
       "version": "0.1.0",
@@ -141,19 +141,19 @@
         "icon": true,
         "asc_registered": true,
         "testflight": true,
-        "screenshots": false,
-        "metadata": false
+        "screenshots": true,
+        "metadata": true
       },
       "source_version": "1.0.0",
       "store": {
-        "state": "REJECTED",
+        "state": "WAITING_FOR_REVIEW",
         "version": "1.0.0",
         "live": null,
         "pending": {
           "version": "1.0.0",
-          "state": "REJECTED",
-          "label": "Rejected",
-          "category": "rejected",
+          "state": "WAITING_FOR_REVIEW",
+          "label": "Waiting for Review",
+          "category": "review",
           "platforms": [
             "macOS"
           ]
@@ -163,9 +163,9 @@
             "live": null,
             "pending": {
               "version": "1.0.0",
-              "state": "REJECTED",
-              "label": "Rejected",
-              "category": "rejected"
+              "state": "WAITING_FOR_REVIEW",
+              "label": "Waiting for Review",
+              "category": "review"
             }
           }
         }
@@ -180,7 +180,7 @@
           "live": null,
           "pending": {
             "version": "1.0.0",
-            "label": "Rejected"
+            "label": "Waiting for Review"
           },
           "url": null
         }
@@ -189,8 +189,8 @@
         "label": "Released \u00b7 update pending",
         "category": "released",
         "safari": {
-          "label": "Rejected",
-          "category": "rejected"
+          "label": "Waiting for Review",
+          "category": "review"
         }
       },
       "browsers": {
@@ -205,7 +205,7 @@
           "live": null,
           "pending": {
             "version": "1.0.0",
-            "label": "Rejected"
+            "label": "Waiting for Review"
           },
           "url": null
         },
@@ -505,7 +505,7 @@
       "repo": "bridge-classroom-fetch",
       "full_name": "bridge-craftwork/bridge-classroom-fetch",
       "url": "https://github.com/bridge-craftwork/bridge-classroom-fetch",
-      "last_commit": "2026-12-20T17:46:05-08:00",
+      "last_commit": "2026-12-22T08:30:58-08:00",
       "manifest": {},
       "bundle_id": "org.bridge-classroom.bridge-classroom-fetch",
       "version": "1.1.0",
@@ -605,10 +605,10 @@
       "repo": "bridge-classroom-fetch",
       "full_name": "bridge-craftwork/bridge-classroom-fetch",
       "url": "https://github.com/bridge-craftwork/bridge-classroom-fetch",
-      "last_commit": "2026-12-20T17:46:05-08:00",
+      "last_commit": "2026-12-22T08:30:58-08:00",
       "manifest": {},
       "bundle_id": "org.bridge-classroom.bridge-craftwork-dd",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "build": "1",
       "platforms": [
         "iOS",
@@ -623,7 +623,7 @@
         "screenshots": true,
         "metadata": true
       },
-      "source_version": "1.1.2",
+      "source_version": "1.1.3",
       "store": {
         "state": "READY_FOR_DISTRIBUTION",
         "version": "1.1.2",
@@ -643,8 +643,8 @@
             "live": "1.1.1",
             "pending": {
               "version": "1.1.2",
-              "state": "WAITING_FOR_REVIEW",
-              "label": "Waiting for Review",
+              "state": "IN_REVIEW",
+              "label": "In Review",
               "category": "review"
             }
           }
@@ -667,7 +667,7 @@
           "live": "1.1.1",
           "pending": {
             "version": "1.1.2",
-            "label": "Waiting for Review"
+            "label": "In Review"
           },
           "url": "https://apps.apple.com/app/id6838192935"
         }
@@ -692,7 +692,7 @@
           "live": "1.1.2",
           "pending": {
             "version": "1.1.2",
-            "label": "Waiting for Review"
+            "label": "In Review"
           },
           "url": "https://apps.apple.com/app/id6838192935"
         },
@@ -704,7 +704,7 @@
         },
         "edge": {
           "state": "live",
-          "live": "1.1.2",
+          "live": "1.1.3",
           "pending": null,
           "url": "https://microsoftedge.microsoft.com/addons/detail/oehjjelleedfafdeffbcmnigmolhemem"
         }
