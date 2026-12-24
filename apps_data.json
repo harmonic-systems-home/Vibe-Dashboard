@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:43:31.010104+00:00",
+  "generated_at": "2026-12-24T10:09:47.248717+00:00",
   "count": 11,
   "apps": [
     {
@@ -66,7 +66,7 @@
       "repo": "celestron-workbench",
       "full_name": "harmonic-systems-home/celestron-workbench",
       "url": "https://github.com/harmonic-systems-home/celestron-workbench",
-      "last_commit": "2026-12-22T20:53:52-08:00",
+      "last_commit": "2026-12-23T16:44:43-08:00",
       "manifest": {},
       "bundle_id": "com.popperbiz.ImuLogger",
       "version": "0.1.0",
@@ -95,7 +95,7 @@
       "repo": "celestron-workbench",
       "full_name": "harmonic-systems-home/celestron-workbench",
       "url": "https://github.com/harmonic-systems-home/celestron-workbench",
-      "last_commit": "2026-12-22T20:53:52-08:00",
+      "last_commit": "2026-12-23T16:44:43-08:00",
       "manifest": {},
       "bundle_id": "com.popperbiz.MoonMosaic",
       "version": "0.1.0",
@@ -630,7 +630,8 @@
         "live": {
           "version": "1.1.2",
           "platforms": [
-            "iOS"
+            "iOS",
+            "macOS"
           ]
         },
         "pending": null,
@@ -640,13 +641,8 @@
             "pending": null
           },
           "macOS": {
-            "live": "1.1.1",
-            "pending": {
-              "version": "1.1.2",
-              "state": "IN_REVIEW",
-              "label": "In Review",
-              "category": "review"
-            }
+            "live": "1.1.2",
+            "pending": null
           }
         },
         "url": "https://apps.apple.com/app/id6838192935"
@@ -663,17 +659,14 @@
           "url": "https://apps.apple.com/app/id6838192935"
         },
         "macOS": {
-          "state": "update",
-          "live": "1.1.1",
-          "pending": {
-            "version": "1.1.2",
-            "label": "In Review"
-          },
+          "state": "live",
+          "live": "1.1.2",
+          "pending": null,
           "url": "https://apps.apple.com/app/id6838192935"
         }
       },
       "status": {
-        "label": "Released \u00b7 update pending",
+        "label": "Released",
         "category": "released",
         "safari": {
           "label": "Released",
@@ -688,12 +681,9 @@
           "url": "https://chromewebstore.google.com/detail/afaopnjobibdnpfaplcfemliaoejpjgl"
         },
         "safari": {
-          "state": "update",
+          "state": "live",
           "live": "1.1.2",
-          "pending": {
-            "version": "1.1.2",
-            "label": "In Review"
-          },
+          "pending": null,
           "url": "https://apps.apple.com/app/id6838192935"
         },
         "firefox": {
