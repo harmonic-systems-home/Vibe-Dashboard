@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:43:54.224188+00:00",
+  "generated_at": "2026-12-25T10:08:37.933440+00:00",
   "count": 11,
   "apps": [
     {
@@ -339,8 +339,8 @@
         "url": "https://apps.apple.com/app/id6780239795"
       },
       "testflight": {
-        "external": "EXPIRED",
-        "internal": "EXPIRED"
+        "external": "READY_FOR_BETA_SUBMISSION",
+        "internal": "IN_BETA_TESTING"
       },
       "apple_platforms": {
         "iOS": {
@@ -350,9 +350,12 @@
           "url": null
         },
         "macOS": {
-          "state": "live",
+          "state": "update",
           "live": "1.0.1",
-          "pending": null,
+          "pending": {
+            "version": "1.0.2",
+            "label": "TestFlight"
+          },
           "url": "https://apps.apple.com/app/id6780239795"
         },
         "visionOS": {
@@ -505,7 +508,7 @@
       "repo": "bridge-classroom-fetch",
       "full_name": "bridge-craftwork/bridge-classroom-fetch",
       "url": "https://github.com/bridge-craftwork/bridge-classroom-fetch",
-      "last_commit": "2026-12-22T08:30:58-08:00",
+      "last_commit": "2026-12-24T13:44:24-08:00",
       "manifest": {},
       "bundle_id": "org.bridge-classroom.bridge-classroom-fetch",
       "version": "1.1.0",
@@ -605,7 +608,7 @@
       "repo": "bridge-classroom-fetch",
       "full_name": "bridge-craftwork/bridge-classroom-fetch",
       "url": "https://github.com/bridge-craftwork/bridge-classroom-fetch",
-      "last_commit": "2026-12-22T08:30:58-08:00",
+      "last_commit": "2026-12-24T13:44:24-08:00",
       "manifest": {},
       "bundle_id": "org.bridge-classroom.bridge-craftwork-dd",
       "version": "1.1.3",
@@ -634,7 +637,15 @@
             "macOS"
           ]
         },
-        "pending": null,
+        "pending": {
+          "version": "1.1.3",
+          "state": "WAITING_FOR_REVIEW",
+          "label": "Waiting for Review",
+          "category": "review",
+          "platforms": [
+            "macOS"
+          ]
+        },
         "by_platform": {
           "iOS": {
             "live": "1.1.2",
@@ -642,7 +653,12 @@
           },
           "macOS": {
             "live": "1.1.2",
-            "pending": null
+            "pending": {
+              "version": "1.1.3",
+              "state": "WAITING_FOR_REVIEW",
+              "label": "Waiting for Review",
+              "category": "review"
+            }
           }
         },
         "url": "https://apps.apple.com/app/id6838192935"
@@ -659,14 +675,17 @@
           "url": "https://apps.apple.com/app/id6838192935"
         },
         "macOS": {
-          "state": "live",
+          "state": "update",
           "live": "1.1.2",
-          "pending": null,
+          "pending": {
+            "version": "1.1.3",
+            "label": "Waiting for Review"
+          },
           "url": "https://apps.apple.com/app/id6838192935"
         }
       },
       "status": {
-        "label": "Released",
+        "label": "Released \u00b7 update pending",
         "category": "released",
         "safari": {
           "label": "Released",
@@ -681,9 +700,12 @@
           "url": "https://chromewebstore.google.com/detail/afaopnjobibdnpfaplcfemliaoejpjgl"
         },
         "safari": {
-          "state": "live",
+          "state": "update",
           "live": "1.1.2",
-          "pending": null,
+          "pending": {
+            "version": "1.1.3",
+            "label": "Waiting for Review"
+          },
           "url": "https://apps.apple.com/app/id6838192935"
         },
         "firefox": {
