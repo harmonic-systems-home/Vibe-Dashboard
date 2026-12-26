@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "lastComputedDate": "2026-12-25",
-  "totalUserPrompts": 28030,
+  "lastComputedDate": "2026-12-26",
+  "totalUserPrompts": 28062,
   "totalSessions": 553,
-  "totalToolCalls": 158488,
+  "totalToolCalls": 158564,
   "totalMessages": 147332,
   "firstSessionDate": "2025-12-29",
   "modelUsage": {
@@ -32,10 +32,10 @@
       "cacheCreationInputTokens": 4304353
     },
     "claude-opus-5-5": {
-      "inputTokens": 188690,
-      "outputTokens": 55918795,
-      "cacheReadInputTokens": 18385869852,
-      "cacheCreationInputTokens": 556187814
+      "inputTokens": 190026,
+      "outputTokens": 56240182,
+      "cacheReadInputTokens": 18529625261,
+      "cacheCreationInputTokens": 558203142
     },
     "claude-haiku-4-5-20251001": {
       "inputTokens": 26,
@@ -1386,6 +1386,17 @@
           "outputTokens": 5251,
           "cacheReadInputTokens": 112649,
           "cacheCreationInputTokens": 87477
+        }
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "tokensByModel": {
+        "claude-opus-5-5": {
+          "inputTokens": 1336,
+          "outputTokens": 321387,
+          "cacheReadInputTokens": 143755409,
+          "cacheCreationInputTokens": 2015328
         }
       }
     }
@@ -3382,10 +3393,16 @@
       "userPrompts": 95,
       "sessionCount": 1,
       "toolCallCount": 423
+    },
+    {
+      "date": "2026-12-25",
+      "userPrompts": 32,
+      "sessionCount": 0,
+      "toolCallCount": 76
     }
   ],
   "hourCounts": {
-    "7": 504,
+    "7": 515,
     "8": 446,
     "11": 603,
     "13": 422,
@@ -3401,13 +3418,13 @@
     "3": 104,
     "4": 212,
     "5": 319,
-    "6": 454,
+    "6": 456,
     "9": 549,
     "12": 544,
     "10": 686,
     "23": 244,
     "0": 129,
-    "2": 67,
+    "2": 68,
     "1": 78
   },
   "longestSession": {
