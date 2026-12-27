@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T10:08:47.252806+00:00",
+ "generated_at": "2026-12-27T14:17:13.505788+00:00",
  "about": "Lightweight overview of every repository in the portfolio: what each project is, how they relate, current status, recent work and planned next steps. No daily time series; see the files listed under 'related_files' for those. Curated fields (description, area, kind, depends_on, docs, next_steps, priority, status overrides) come from portfolio_notes.json; everything else is regenerated daily.",
  "field_guide": {
   "status": "active = commit in last 14 days; recent = last 60; dormant = last year; inactive = older. A curated value overrides this.",
@@ -32,7 +32,7 @@
    "active": 27,
    "inactive": 1
   },
-  "total_loc": 587087,
+  "total_loc": 588660,
   "open_issues_public": 156
  },
  "current_focus": [
@@ -42,7 +42,7 @@
   },
   {
    "name": "rusty-bidding-bot",
-   "commits_last_30_days": 582
+   "commits_last_30_days": 590
   },
   {
    "name": "Bridge-Classroom",
@@ -1500,11 +1500,11 @@
    "status_note": "v0.20.0; conventions-first 'practice my card' focus; no end users yet beyond the Brill robot.",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-26",
+    "last_commit": "2026-12-27",
     "days_since_last_commit": 0,
-    "commits_last_30_days": 582,
-    "commits_total": 1308,
-    "loc": 121414,
+    "commits_last_30_days": 590,
+    "commits_total": 1324,
+    "loc": 122987,
     "top_languages": [
      "Rust",
      "Python",
@@ -1570,6 +1570,14 @@
     ],
     "commits": [
      {
+      "date": "2026-12-27",
+      "subject": "two_hand_survey: --compare scores named contracts over the same layouts"
+     },
+     {
+      "date": "2026-12-27",
+      "subject": "Add two_hand_survey.py: zero-grey DD survey of one pair's two hands, with explorer link"
+     },
+     {
       "date": "2026-12-26",
       "subject": "Release 0.33.0: version, rules 74 compiled in (pack 51e397aa)"
      },
@@ -1586,20 +1594,12 @@
       "subject": "meanings::parse: choices as hulls, two-suit counts, tops, partner's ranges"
      },
      {
-      "date": "2026-12-23",
-      "subject": "A replacing text silent on flags keeps our rule's flags"
+      "date": "2026-12-24",
+      "subject": "brill_partner_gaps.py: separate Rusty-no-rule from Brill-no-rule"
      },
      {
-      "date": "2026-12-23",
-      "subject": "Read Brill's predicate-style explanation texts in announced meanings"
-     },
-     {
-      "date": "2026-12-22",
-      "subject": "sim: dealer3 script with named definitions per seat and call"
-     },
-     {
-      "date": "2026-12-22",
-      "subject": "brill_replay.py: executable (the docs run it directly)"
+      "date": "2026-12-24",
+      "subject": "bba_gap: fix X/XX spelling, decision-point tables, severity ranking"
      }
     ]
    },
@@ -3253,7 +3253,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-08-11",
-    "days_since_last_commit": 137,
+    "days_since_last_commit": 138,
     "commits_last_30_days": 0,
     "commits_total": 4,
     "loc": 1094,
@@ -4007,7 +4007,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-19",
-    "days_since_last_commit": 37,
+    "days_since_last_commit": 38,
     "commits_last_30_days": 0,
     "commits_total": 46,
     "loc": 8436,
@@ -4063,7 +4063,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-19",
-    "days_since_last_commit": 37,
+    "days_since_last_commit": 38,
     "commits_last_30_days": 0,
     "commits_total": 14,
     "loc": 97,
@@ -4855,7 +4855,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-19",
-    "days_since_last_commit": 68,
+    "days_since_last_commit": 69,
     "commits_last_30_days": 0,
     "commits_total": 164,
     "loc": 1940,
