@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "lastComputedDate": "2026-12-27",
-  "totalUserPrompts": 28118,
+  "lastComputedDate": "2026-12-28",
+  "totalUserPrompts": 28174,
   "totalSessions": 553,
-  "totalToolCalls": 158804,
+  "totalToolCalls": 158974,
   "totalMessages": 147332,
   "firstSessionDate": "2025-12-29",
   "modelUsage": {
@@ -32,10 +32,10 @@
       "cacheCreationInputTokens": 4304353
     },
     "claude-opus-5-5": {
-      "inputTokens": 190612,
-      "outputTokens": 56402924,
-      "cacheReadInputTokens": 18569294867,
-      "cacheCreationInputTokens": 559575921
+      "inputTokens": 191100,
+      "outputTokens": 56516783,
+      "cacheReadInputTokens": 18612919031,
+      "cacheCreationInputTokens": 560534255
     },
     "claude-haiku-4-5-20251001": {
       "inputTokens": 26,
@@ -62,10 +62,16 @@
       "cacheCreationInputTokens": 5216479
     },
     "claude-sonnet-5-5": {
-      "inputTokens": 34152,
-      "outputTokens": 10902064,
-      "cacheReadInputTokens": 3548043249,
-      "cacheCreationInputTokens": 121792431
+      "inputTokens": 34240,
+      "outputTokens": 10957998,
+      "cacheReadInputTokens": 3552229487,
+      "cacheCreationInputTokens": 122123378
+    },
+    "claude-opus-5-6": {
+      "inputTokens": 22,
+      "outputTokens": 1394,
+      "cacheReadInputTokens": 1443796,
+      "cacheCreationInputTokens": 162269
     }
   },
   "dailyModelTokens": [
@@ -1414,6 +1420,29 @@
           "outputTokens": 29463,
           "cacheReadInputTokens": 14141585,
           "cacheCreationInputTokens": 158622
+        }
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "tokensByModel": {
+        "claude-opus-5-5": {
+          "inputTokens": 488,
+          "outputTokens": 113859,
+          "cacheReadInputTokens": 43624164,
+          "cacheCreationInputTokens": 958334
+        },
+        "claude-sonnet-5-5": {
+          "inputTokens": 88,
+          "outputTokens": 55934,
+          "cacheReadInputTokens": 4186238,
+          "cacheCreationInputTokens": 330947
+        },
+        "claude-opus-5-6": {
+          "inputTokens": 22,
+          "outputTokens": 1394,
+          "cacheReadInputTokens": 1443796,
+          "cacheCreationInputTokens": 162269
         }
       }
     }
@@ -3422,11 +3451,15 @@
       "userPrompts": 56,
       "sessionCount": 0,
       "toolCallCount": 240
+    },
+    {
+      "date": "2026-12-27",
+      "userPrompts": 56,
+      "sessionCount": 0,
+      "toolCallCount": 170
     }
   ],
   "hourCounts": {
-    "7": 515,
-    "8": 446,
     "11": 603,
     "13": 422,
     "14": 412,
@@ -3438,13 +3471,15 @@
     "20": 371,
     "21": 289,
     "22": 330,
-    "3": 104,
+    "3": 116,
     "4": 212,
     "5": 319,
     "6": 456,
     "9": 549,
     "12": 544,
     "10": 686,
+    "8": 446,
+    "7": 515,
     "23": 244,
     "0": 129,
     "2": 68,
