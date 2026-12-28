@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T14:17:13.505788+00:00",
+ "generated_at": "2026-12-28T10:09:05.494015+00:00",
  "about": "Lightweight overview of every repository in the portfolio: what each project is, how they relate, current status, recent work and planned next steps. No daily time series; see the files listed under 'related_files' for those. Curated fields (description, area, kind, depends_on, docs, next_steps, priority, status overrides) come from portfolio_notes.json; everything else is regenerated daily.",
  "field_guide": {
   "status": "active = commit in last 14 days; recent = last 60; dormant = last year; inactive = older. A curated value overrides this.",
@@ -27,26 +27,26 @@
  "totals": {
   "repos": 85,
   "by_status": {
-   "recent": 23,
-   "dormant": 34,
+   "recent": 24,
+   "dormant": 33,
    "active": 27,
    "inactive": 1
   },
-  "total_loc": 588660,
+  "total_loc": 588664,
   "open_issues_public": 156
  },
  "current_focus": [
   {
    "name": "bridge-common-conventions",
-   "commits_last_30_days": 1032
+   "commits_last_30_days": 1021
   },
   {
    "name": "rusty-bidding-bot",
-   "commits_last_30_days": 590
+   "commits_last_30_days": 588
   },
   {
    "name": "Bridge-Classroom",
-   "commits_last_30_days": 141
+   "commits_last_30_days": 135
   },
   {
    "name": "lunar-observer",
@@ -54,14 +54,10 @@
   },
   {
    "name": "convention-card",
-   "commits_last_30_days": 95
+   "commits_last_30_days": 88
   },
   {
    "name": "rusty-seat-service",
-   "commits_last_30_days": 68
-  },
-  {
-   "name": "Better-BBO-Convention-Card",
    "commits_last_30_days": 66
   },
   {
@@ -78,11 +74,15 @@
   },
   {
    "name": "bridge-classroom-fetch",
-   "commits_last_30_days": 46
+   "commits_last_30_days": 41
   },
   {
    "name": "Bobs-3D-Print-Gallery",
    "commits_last_30_days": 38
+  },
+  {
+   "name": "bridge-table-service",
+   "commits_last_30_days": 34
   }
  ],
  "areas": {
@@ -243,8 +243,8 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-28",
-    "days_since_last_commit": 28,
-    "commits_last_30_days": 3,
+    "days_since_last_commit": 29,
+    "commits_last_30_days": 2,
     "commits_total": 3,
     "loc": 898,
     "top_languages": [
@@ -262,10 +262,6 @@
      {
       "date": "2026-11-28",
       "subject": "Search message text too: conversations opened one a second in the background tab"
-     },
-     {
-      "date": "2026-11-27",
-      "subject": "Better Gmail Search: Chrome extension for fragment search of recent Gmail"
      }
     ]
    },
@@ -295,7 +291,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-28",
-    "days_since_last_commit": 28,
+    "days_since_last_commit": 29,
     "commits_last_30_days": 1,
     "commits_total": 38,
     "loc": 3204,
@@ -353,7 +349,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 83,
+    "days_since_last_commit": 84,
     "commits_last_30_days": 0,
     "commits_total": 105,
     "loc": 3437,
@@ -416,7 +412,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-19",
-    "days_since_last_commit": 7,
+    "days_since_last_commit": 8,
     "commits_last_30_days": 2,
     "commits_total": 55,
     "loc": 8968,
@@ -459,7 +455,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-18",
-    "days_since_last_commit": 8,
+    "days_since_last_commit": 9,
     "commits_last_30_days": 1,
     "commits_total": 167,
     "loc": 11232,
@@ -507,7 +503,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-18",
-    "days_since_last_commit": 8,
+    "days_since_last_commit": 9,
     "commits_last_30_days": 3,
     "commits_total": 14,
     "loc": 1629,
@@ -578,7 +574,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-20",
-    "days_since_last_commit": 6,
+    "days_since_last_commit": 7,
     "commits_last_30_days": 7,
     "commits_total": 77,
     "loc": 6824,
@@ -612,7 +608,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-16",
-    "days_since_last_commit": 40,
+    "days_since_last_commit": 41,
     "commits_last_30_days": 0,
     "commits_total": 2,
     "loc": 854,
@@ -639,7 +635,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-23",
-    "days_since_last_commit": 3,
+    "days_since_last_commit": 4,
     "commits_last_30_days": 51,
     "commits_total": 236,
     "loc": 56697,
@@ -748,7 +744,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 83,
+    "days_since_last_commit": 84,
     "commits_last_30_days": 0,
     "commits_total": 4,
     "loc": 2270,
@@ -776,7 +772,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-03-08",
-    "days_since_last_commit": 293,
+    "days_since_last_commit": 294,
     "commits_last_30_days": 0,
     "commits_total": 7,
     "loc": 1049,
@@ -822,8 +818,8 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-30",
-    "days_since_last_commit": 26,
-    "commits_last_30_days": 66,
+    "days_since_last_commit": 27,
+    "commits_last_30_days": 13,
     "commits_total": 83,
     "loc": 4216,
     "top_languages": [
@@ -849,12 +845,6 @@
     "bridge-craftwork/bridge-craftwork-site"
    ],
    "recent_accomplishments": {
-    "releases": [
-     {
-      "tag": "v1.0.0",
-      "date": "2026-11-27"
-     }
-    ],
     "commits": [
      {
       "date": "2026-11-30",
@@ -928,7 +918,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-17",
-    "days_since_last_commit": 70,
+    "days_since_last_commit": 71,
     "commits_last_30_days": 0,
     "commits_total": 15,
     "loc": 10822,
@@ -1005,8 +995,8 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-26",
-    "days_since_last_commit": 0,
-    "commits_last_30_days": 1032,
+    "days_since_last_commit": 1,
+    "commits_last_30_days": 1021,
     "commits_total": 1769,
     "loc": 12696,
     "top_languages": [
@@ -1134,7 +1124,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-02-13",
-    "days_since_last_commit": 316,
+    "days_since_last_commit": 317,
     "commits_last_30_days": 0,
     "commits_total": 7,
     "loc": 724,
@@ -1183,7 +1173,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-01-31",
-    "days_since_last_commit": 329,
+    "days_since_last_commit": 330,
     "commits_last_30_days": 0,
     "commits_total": 4,
     "loc": 1295,
@@ -1222,7 +1212,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-30",
-    "days_since_last_commit": 57,
+    "days_since_last_commit": 58,
     "commits_last_30_days": 0,
     "commits_total": 5,
     "loc": 1575,
@@ -1253,8 +1243,8 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-19",
-    "days_since_last_commit": 7,
-    "commits_last_30_days": 95,
+    "days_since_last_commit": 8,
+    "commits_last_30_days": 88,
     "commits_total": 510,
     "loc": 26160,
     "top_languages": [
@@ -1306,11 +1296,6 @@
       "date": "2026-11-28",
       "title": "ACBL New: the second 1NT range's seat/vulnerability words are dropped",
       "url": "https://github.com/bridge-craftwork/convention-card/issues/145"
-     },
-     {
-      "date": "2026-11-27",
-      "title": "PDF export: option to print the player's entries in green, like BBO's card (default on)",
-      "url": "https://github.com/bridge-craftwork/convention-card/issues/140"
      }
     ],
     "releases": [
@@ -1423,7 +1408,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-23",
-    "days_since_last_commit": 33,
+    "days_since_last_commit": 34,
     "commits_last_30_days": 0,
     "commits_total": 91,
     "loc": 9822,
@@ -1502,7 +1487,7 @@
    "activity": {
     "last_commit": "2026-12-27",
     "days_since_last_commit": 0,
-    "commits_last_30_days": 590,
+    "commits_last_30_days": 588,
     "commits_total": 1324,
     "loc": 122987,
     "top_languages": [
@@ -1655,7 +1640,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 83,
+    "days_since_last_commit": 84,
     "commits_last_30_days": 0,
     "commits_total": 12,
     "loc": 60,
@@ -1688,8 +1673,8 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-16",
-    "days_since_last_commit": 10,
-    "commits_last_30_days": 16,
+    "days_since_last_commit": 11,
+    "commits_last_30_days": 12,
     "commits_total": 88,
     "loc": 1923,
     "top_languages": [
@@ -1709,7 +1694,7 @@
     "bridge-craftwork/ben-service"
    ],
    "recent_accomplishments": {
-    "commit_count": 8
+    "commit_count": 6
    },
    "next_steps": [],
    "used_by": [
@@ -1735,7 +1720,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-09",
-    "days_since_last_commit": 17,
+    "days_since_last_commit": 18,
     "commits_last_30_days": 3,
     "commits_total": 14,
     "loc": 537,
@@ -1772,7 +1757,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 83,
+    "days_since_last_commit": 84,
     "commits_last_30_days": 0,
     "commits_total": 12,
     "loc": 2060,
@@ -1816,7 +1801,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-23",
-    "days_since_last_commit": 3,
+    "days_since_last_commit": 4,
     "commits_last_30_days": 50,
     "commits_total": 50,
     "loc": 6911,
@@ -1893,7 +1878,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-02",
-    "days_since_last_commit": 115,
+    "days_since_last_commit": 116,
     "commits_last_30_days": 0,
     "commits_total": 13,
     "loc": 1722,
@@ -1954,7 +1939,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-18",
-    "days_since_last_commit": 8,
+    "days_since_last_commit": 9,
     "commits_last_30_days": 6,
     "commits_total": 24,
     "loc": 1352,
@@ -1996,7 +1981,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-23",
-    "days_since_last_commit": 3,
+    "days_since_last_commit": 4,
     "commits_last_30_days": 34,
     "commits_total": 109,
     "loc": 12031,
@@ -2102,19 +2087,19 @@
    "status_note": "In production since 2026-10, entered in the Brill dailies as 'Rusty'.",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-26",
+    "last_commit": "2026-12-27",
     "days_since_last_commit": 0,
-    "commits_last_30_days": 68,
-    "commits_total": 96,
-    "loc": 2844,
+    "commits_last_30_days": 66,
+    "commits_total": 98,
+    "loc": 2845,
     "top_languages": [
      "Rust",
      "Python",
      "Shell"
     ],
     "latest_release": {
-     "tag": "v0.12.9",
-     "date": "2026-12-26"
+     "tag": "v0.12.10",
+     "date": "2026-12-27"
     }
    },
    "open_issues": {
@@ -2131,6 +2116,10 @@
    "recent_accomplishments": {
     "releases": [
      {
+      "tag": "v0.12.10",
+      "date": "2026-12-27"
+     },
+     {
       "tag": "v0.12.9",
       "date": "2026-12-26"
      },
@@ -2145,13 +2134,13 @@
      {
       "tag": "v0.12.6",
       "date": "2026-12-19"
-     },
-     {
-      "tag": "v0.12.5",
-      "date": "2026-12-18"
      }
     ],
     "commits": [
+     {
+      "date": "2026-12-27",
+      "subject": "Default card Standard-Modern-Precision-KK for the 2026 Brill Cup"
+     },
      {
       "date": "2026-12-26",
       "subject": "v0.12.9: pin rusty-bidding-bot v0.33.0 (rules 74)"
@@ -2179,10 +2168,6 @@
      {
       "date": "2026-12-20",
       "subject": "v0.12.7: on rbb v0.31.3 (rules 58, the double after Stayman fixed)"
-     },
-     {
-      "date": "2026-12-19",
-      "subject": "v0.12.6: on rbb v0.31.0 (rules 54, reads rule language 12)"
      }
     ]
    },
@@ -2224,7 +2209,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-24",
-    "days_since_last_commit": 93,
+    "days_since_last_commit": 94,
     "commits_last_30_days": 0,
     "commits_total": 17,
     "loc": 42,
@@ -2254,7 +2239,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-16",
-    "days_since_last_commit": 40,
+    "days_since_last_commit": 41,
     "commits_last_30_days": 0,
     "commits_total": 148,
     "loc": 8474,
@@ -2343,7 +2328,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-23",
-    "days_since_last_commit": 64,
+    "days_since_last_commit": 65,
     "commits_last_30_days": 0,
     "commits_total": 24,
     "loc": 5021,
@@ -2373,8 +2358,8 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-24",
-    "days_since_last_commit": 2,
-    "commits_last_30_days": 141,
+    "days_since_last_commit": 3,
+    "commits_last_30_days": 135,
     "commits_total": 1577,
     "loc": 54017,
     "top_languages": [
@@ -2512,7 +2497,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-05",
-    "days_since_last_commit": 51,
+    "days_since_last_commit": 52,
     "commits_last_30_days": 0,
     "commits_total": 398,
     "loc": 0,
@@ -2539,7 +2524,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2024-03-04",
-    "days_since_last_commit": 1027,
+    "days_since_last_commit": 1028,
     "commits_last_30_days": 0,
     "commits_total": 217,
     "loc": 122,
@@ -2572,7 +2557,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 83,
+    "days_since_last_commit": 84,
     "commits_last_30_days": 0,
     "commits_total": 35,
     "loc": 4371,
@@ -2638,7 +2623,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-02-23",
-    "days_since_last_commit": 306,
+    "days_since_last_commit": 307,
     "commits_last_30_days": 0,
     "commits_total": 1,
     "loc": 0,
@@ -2672,7 +2657,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 83,
+    "days_since_last_commit": 84,
     "commits_last_30_days": 0,
     "commits_total": 11,
     "loc": 253,
@@ -2702,7 +2687,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 83,
+    "days_since_last_commit": 84,
     "commits_last_30_days": 0,
     "commits_total": 11,
     "loc": 1545,
@@ -2733,7 +2718,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-08",
-    "days_since_last_commit": 79,
+    "days_since_last_commit": 80,
     "commits_last_30_days": 0,
     "commits_total": 4,
     "loc": 4906,
@@ -2764,7 +2749,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-14",
-    "days_since_last_commit": 103,
+    "days_since_last_commit": 104,
     "commits_last_30_days": 0,
     "commits_total": 14,
     "loc": 0,
@@ -2805,7 +2790,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-11",
-    "days_since_last_commit": 15,
+    "days_since_last_commit": 16,
     "commits_last_30_days": 4,
     "commits_total": 75,
     "loc": 7456,
@@ -2895,7 +2880,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-16",
-    "days_since_last_commit": 40,
+    "days_since_last_commit": 41,
     "commits_last_30_days": 0,
     "commits_total": 84,
     "loc": 5898,
@@ -2968,7 +2953,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 83,
+    "days_since_last_commit": 84,
     "commits_last_30_days": 0,
     "commits_total": 6,
     "loc": 975,
@@ -3016,8 +3001,8 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-24",
-    "days_since_last_commit": 2,
-    "commits_last_30_days": 46,
+    "days_since_last_commit": 3,
+    "commits_last_30_days": 41,
     "commits_total": 352,
     "loc": 20743,
     "top_languages": [
@@ -3127,7 +3112,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-23",
-    "days_since_last_commit": 33,
+    "days_since_last_commit": 34,
     "commits_last_30_days": 0,
     "commits_total": 69,
     "loc": 6908,
@@ -3200,7 +3185,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-02",
-    "days_since_last_commit": 24,
+    "days_since_last_commit": 25,
     "commits_last_30_days": 2,
     "commits_total": 178,
     "loc": 1859,
@@ -3281,7 +3266,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-01-31",
-    "days_since_last_commit": 329,
+    "days_since_last_commit": 330,
     "commits_last_30_days": 0,
     "commits_total": 3,
     "loc": 0,
@@ -3305,7 +3290,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 83,
+    "days_since_last_commit": 84,
     "commits_last_30_days": 0,
     "commits_total": 34,
     "loc": 2391,
@@ -3351,7 +3336,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-15",
-    "days_since_last_commit": 11,
+    "days_since_last_commit": 12,
     "commits_last_30_days": 9,
     "commits_total": 260,
     "loc": 21697,
@@ -3479,7 +3464,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-23",
-    "days_since_last_commit": 33,
+    "days_since_last_commit": 34,
     "commits_last_30_days": 0,
     "commits_total": 44,
     "loc": 3127,
@@ -3541,7 +3526,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-19",
-    "days_since_last_commit": 37,
+    "days_since_last_commit": 38,
     "commits_last_30_days": 0,
     "commits_total": 53,
     "loc": 1775,
@@ -3609,7 +3594,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-05",
-    "days_since_last_commit": 82,
+    "days_since_last_commit": 83,
     "commits_last_30_days": 0,
     "commits_total": 1,
     "loc": 45,
@@ -3635,8 +3620,8 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-30",
-    "days_since_last_commit": 26,
-    "commits_last_30_days": 22,
+    "days_since_last_commit": 27,
+    "commits_last_30_days": 18,
     "commits_total": 35,
     "loc": 364,
     "top_languages": [
@@ -3650,7 +3635,7 @@
     "bridge-craftwork/bridge-craftwork-platform"
    ],
    "recent_accomplishments": {
-    "commit_count": 11
+    "commit_count": 9
    },
    "next_steps": [],
    "used_by": [
@@ -3672,7 +3657,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-04",
-    "days_since_last_commit": 83,
+    "days_since_last_commit": 84,
     "commits_last_30_days": 0,
     "commits_total": 6,
     "loc": 2330,
@@ -3722,7 +3707,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-23",
-    "days_since_last_commit": 3,
+    "days_since_last_commit": 4,
     "commits_last_30_days": 13,
     "commits_total": 390,
     "loc": 38739,
@@ -3887,7 +3872,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-02",
-    "days_since_last_commit": 115,
+    "days_since_last_commit": 116,
     "commits_last_30_days": 0,
     "commits_total": 31,
     "loc": 13310,
@@ -3933,7 +3918,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-23",
-    "days_since_last_commit": 33,
+    "days_since_last_commit": 34,
     "commits_last_30_days": 0,
     "commits_total": 233,
     "loc": 20853,
@@ -4110,7 +4095,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-21",
-    "days_since_last_commit": 96,
+    "days_since_last_commit": 97,
     "commits_last_30_days": 0,
     "commits_total": 14,
     "loc": 2146,
@@ -4166,8 +4151,8 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-22",
-    "days_since_last_commit": 4,
-    "commits_last_30_days": 29,
+    "days_since_last_commit": 5,
+    "commits_last_30_days": 21,
     "commits_total": 94,
     "loc": 311,
     "top_languages": [
@@ -4283,7 +4268,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-07",
-    "days_since_last_commit": 19,
+    "days_since_last_commit": 20,
     "commits_last_30_days": 10,
     "commits_total": 10,
     "loc": 0,
@@ -4310,7 +4295,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-07-09",
-    "days_since_last_commit": 170,
+    "days_since_last_commit": 171,
     "commits_last_30_days": 0,
     "commits_total": 5,
     "loc": 382,
@@ -4349,10 +4334,10 @@
    "status_note": "Live at harmonic-systems-home.github.io/Vibe-Dashboard, updated daily.",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-27",
+    "last_commit": "2026-12-28",
     "days_since_last_commit": 0,
-    "commits_last_30_days": 32,
-    "commits_total": 338,
+    "commits_last_30_days": 33,
+    "commits_total": 339,
     "loc": 2970,
     "top_languages": [
      "Python",
@@ -4417,7 +4402,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-24",
-    "days_since_last_commit": 2,
+    "days_since_last_commit": 3,
     "commits_last_30_days": 10,
     "commits_total": 104,
     "loc": 1621,
@@ -4448,7 +4433,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-28",
-    "days_since_last_commit": 59,
+    "days_since_last_commit": 60,
     "commits_last_30_days": 0,
     "commits_total": 2,
     "loc": 617,
@@ -4484,8 +4469,8 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-07",
-    "days_since_last_commit": 19,
-    "commits_last_30_days": 12,
+    "days_since_last_commit": 20,
+    "commits_last_30_days": 7,
     "commits_total": 63,
     "loc": 1337,
     "top_languages": [
@@ -4500,7 +4485,7 @@
     "harmonic-systems-home/Home-Assistant"
    ],
    "recent_accomplishments": {
-    "commit_count": 12
+    "commit_count": 7
    },
    "next_steps": []
   },
@@ -4518,8 +4503,8 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-16",
-    "days_since_last_commit": 10,
-    "commits_last_30_days": 8,
+    "days_since_last_commit": 11,
+    "commits_last_30_days": 6,
     "commits_total": 112,
     "loc": 10233,
     "top_languages": [
@@ -4531,7 +4516,7 @@
    },
    "depends_on": [],
    "recent_accomplishments": {
-    "commit_count": 8
+    "commit_count": 6
    },
    "next_steps": [],
    "used_by": [
@@ -4552,11 +4537,11 @@
    "status": "active",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-24",
-    "days_since_last_commit": 2,
-    "commits_last_30_days": 6,
-    "commits_total": 55,
-    "loc": 3656,
+    "last_commit": "2026-12-27",
+    "days_since_last_commit": 0,
+    "commits_last_30_days": 8,
+    "commits_total": 57,
+    "loc": 3659,
     "top_languages": [
      "JSX",
      "JavaScript",
@@ -4569,6 +4554,10 @@
    ],
    "recent_accomplishments": {
     "commits": [
+     {
+      "date": "2026-12-26",
+      "subject": "Flow records: store the valve setup; only Normal sets the pump curve and filter PSI"
+     },
      {
       "date": "2026-12-24",
       "subject": "Worker: serve firmware for the pad boards' self-update"
@@ -4629,18 +4618,21 @@
    "area": "home",
    "kind": "data",
    "tech": "JSON",
-   "status": "dormant",
+   "status": "active",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-09-11",
-    "days_since_last_commit": 106,
-    "commits_last_30_days": 0,
-    "commits_total": 63,
+    "last_commit": "2026-12-27",
+    "days_since_last_commit": 0,
+    "commits_last_30_days": 5,
+    "commits_total": 68,
     "loc": 0,
     "top_languages": [],
     "latest_release": null
    },
    "depends_on": [],
+   "recent_accomplishments": {
+    "commit_count": 5
+   },
    "next_steps": [],
    "used_by": [
     "harmonic-systems-home/Justin-s-Pool"
@@ -4660,7 +4652,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-18",
-    "days_since_last_commit": 99,
+    "days_since_last_commit": 100,
     "commits_last_30_days": 0,
     "commits_total": 47,
     "loc": 166,
@@ -4691,7 +4683,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-17",
-    "days_since_last_commit": 100,
+    "days_since_last_commit": 101,
     "commits_last_30_days": 0,
     "commits_total": 14,
     "loc": 0,
@@ -4723,7 +4715,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-08-17",
-    "days_since_last_commit": 131,
+    "days_since_last_commit": 132,
     "commits_last_30_days": 0,
     "commits_total": 1,
     "loc": 0,
@@ -4749,7 +4741,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-22",
-    "days_since_last_commit": 65,
+    "days_since_last_commit": 66,
     "commits_last_30_days": 0,
     "commits_total": 36,
     "loc": 837,
@@ -4781,7 +4773,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-10",
-    "days_since_last_commit": 77,
+    "days_since_last_commit": 78,
     "commits_last_30_days": 0,
     "commits_total": 9,
     "loc": 0,
@@ -4805,7 +4797,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-26",
-    "days_since_last_commit": 0,
+    "days_since_last_commit": 1,
     "commits_last_30_days": 4,
     "commits_total": 26,
     "loc": 0,
@@ -4881,7 +4873,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-08-24",
-    "days_since_last_commit": 124,
+    "days_since_last_commit": 125,
     "commits_last_30_days": 0,
     "commits_total": 30,
     "loc": 618,
@@ -4909,7 +4901,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-24",
-    "days_since_last_commit": 2,
+    "days_since_last_commit": 3,
     "commits_last_30_days": 38,
     "commits_total": 38,
     "loc": 2002,
@@ -4980,7 +4972,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-23",
-    "days_since_last_commit": 3,
+    "days_since_last_commit": 4,
     "commits_last_30_days": 106,
     "commits_total": 106,
     "loc": 5507,
@@ -5042,7 +5034,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-23",
-    "days_since_last_commit": 3,
+    "days_since_last_commit": 4,
     "commits_last_30_days": 56,
     "commits_total": 56,
     "loc": 0,
@@ -5067,7 +5059,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-11",
-    "days_since_last_commit": 15,
+    "days_since_last_commit": 16,
     "commits_last_30_days": 2,
     "commits_total": 2,
     "loc": 461,
@@ -5092,11 +5084,11 @@
    "description": "",
    "description_source": "withheld",
    "tech": "JavaScript",
-   "status": "active",
+   "status": "recent",
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-12",
-    "days_since_last_commit": 14,
+    "days_since_last_commit": 15,
     "commits_last_30_days": 3,
     "commits_total": 3,
     "loc": 209,
