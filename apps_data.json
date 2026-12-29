@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:08:25.891337+00:00",
+  "generated_at": "2026-12-29T15:42:22.824898+00:00",
   "count": 11,
   "apps": [
     {
@@ -140,7 +140,7 @@
       "readiness": {
         "icon": true,
         "asc_registered": true,
-        "testflight": true,
+        "testflight": false,
         "screenshots": true,
         "metadata": true
       },
@@ -170,10 +170,7 @@
           }
         }
       },
-      "testflight": {
-        "external": "READY_FOR_BETA_SUBMISSION",
-        "internal": "READY_FOR_BETA_TESTING"
-      },
+      "testflight": null,
       "apple_platforms": {
         "macOS": {
           "state": "pending",
@@ -190,7 +187,8 @@
         "category": "released",
         "safari": {
           "label": "Waiting for Review",
-          "category": "review"
+          "category": "review",
+          "note": "testflight lookup failed: HTTPSConnectionPool(host='api.appstoreconnect.apple.com', port=443): Read timed out. (read timeout=30)"
         }
       },
       "browsers": {
