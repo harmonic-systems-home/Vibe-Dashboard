@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:34:01.576491+00:00",
+  "generated_at": "2026-12-29T10:08:25.891337+00:00",
   "count": 11,
   "apps": [
     {
@@ -642,36 +642,22 @@
       "source_version": "1.1.3",
       "store": {
         "state": "READY_FOR_DISTRIBUTION",
-        "version": "1.1.2",
+        "version": "1.1.3",
         "live": {
-          "version": "1.1.2",
-          "platforms": [
-            "iOS",
-            "macOS"
-          ]
-        },
-        "pending": {
           "version": "1.1.3",
-          "state": "WAITING_FOR_REVIEW",
-          "label": "Waiting for Review",
-          "category": "review",
           "platforms": [
             "macOS"
           ]
         },
+        "pending": null,
         "by_platform": {
           "iOS": {
             "live": "1.1.2",
             "pending": null
           },
           "macOS": {
-            "live": "1.1.2",
-            "pending": {
-              "version": "1.1.3",
-              "state": "WAITING_FOR_REVIEW",
-              "label": "Waiting for Review",
-              "category": "review"
-            }
+            "live": "1.1.3",
+            "pending": null
           }
         },
         "url": "https://apps.apple.com/app/id6838192935"
@@ -688,17 +674,14 @@
           "url": "https://apps.apple.com/app/id6838192935"
         },
         "macOS": {
-          "state": "update",
-          "live": "1.1.2",
-          "pending": {
-            "version": "1.1.3",
-            "label": "Waiting for Review"
-          },
+          "state": "live",
+          "live": "1.1.3",
+          "pending": null,
           "url": "https://apps.apple.com/app/id6838192935"
         }
       },
       "status": {
-        "label": "Released \u00b7 update pending",
+        "label": "Released",
         "category": "released",
         "safari": {
           "label": "Released",
@@ -713,12 +696,9 @@
           "url": "https://chromewebstore.google.com/detail/afaopnjobibdnpfaplcfemliaoejpjgl"
         },
         "safari": {
-          "state": "update",
-          "live": "1.1.2",
-          "pending": {
-            "version": "1.1.3",
-            "label": "Waiting for Review"
-          },
+          "state": "live",
+          "live": "1.1.3",
+          "pending": null,
           "url": "https://apps.apple.com/app/id6838192935"
         },
         "firefox": {
