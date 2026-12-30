@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T10:09:31.716996+00:00",
+ "generated_at": "2026-12-30T14:59:25.546340+00:00",
  "about": "Lightweight overview of every repository in the portfolio: what each project is, how they relate, current status, recent work and planned next steps. No daily time series; see the files listed under 'related_files' for those. Curated fields (description, area, kind, depends_on, docs, next_steps, priority, status overrides) come from portfolio_notes.json; everything else is regenerated daily.",
  "field_guide": {
   "status": "active = commit in last 14 days; recent = last 60; dormant = last year; inactive = older. A curated value overrides this.",
@@ -491,7 +491,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-18",
-    "days_since_last_commit": 11,
+    "days_since_last_commit": 12,
     "commits_last_30_days": 3,
     "commits_total": 14,
     "loc": 1629,
@@ -882,7 +882,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-17",
-    "days_since_last_commit": 73,
+    "days_since_last_commit": 74,
     "commits_last_30_days": 0,
     "commits_total": 15,
     "loc": 10822,
@@ -1443,7 +1443,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-27",
-    "days_since_last_commit": 2,
+    "days_since_last_commit": 3,
     "commits_last_30_days": 569,
     "commits_total": 1324,
     "loc": 122987,
@@ -2044,10 +2044,10 @@
    "status_note": "In production since 2026-10, entered in the Brill dailies as 'Rusty'.",
    "is_fork": false,
    "activity": {
-    "last_commit": "2026-12-27",
-    "days_since_last_commit": 2,
+    "last_commit": "2026-12-30",
+    "days_since_last_commit": 0,
     "commits_last_30_days": 66,
-    "commits_total": 98,
+    "commits_total": 100,
     "loc": 2845,
     "top_languages": [
      "Rust",
@@ -2055,8 +2055,8 @@
      "Shell"
     ],
     "latest_release": {
-     "tag": "v0.12.10",
-     "date": "2026-12-27"
+     "tag": "v0.12.11",
+     "date": "2026-12-30"
     }
    },
    "open_issues": {
@@ -2073,6 +2073,10 @@
    "recent_accomplishments": {
     "releases": [
      {
+      "tag": "v0.12.11",
+      "date": "2026-12-30"
+     },
+     {
       "tag": "v0.12.10",
       "date": "2026-12-27"
      },
@@ -2087,13 +2091,13 @@
      {
       "tag": "v0.12.7",
       "date": "2026-12-20"
-     },
-     {
-      "tag": "v0.12.6",
-      "date": "2026-12-19"
      }
     ],
     "commits": [
+     {
+      "date": "2026-12-30",
+      "subject": "Default card back to Brill-GIB-BBO after the 2026 Brill Cup"
+     },
      {
       "date": "2026-12-27",
       "subject": "Default card Standard-Modern-Precision-KK for the 2026 Brill Cup"
@@ -2121,10 +2125,6 @@
      {
       "date": "2026-12-20",
       "subject": "CLAUDE.md: the double came in with v0.12.0"
-     },
-     {
-      "date": "2026-12-20",
-      "subject": "v0.12.7: on rbb v0.31.3 (rules 58, the double after Stayman fixed)"
      }
     ]
    },
@@ -3195,7 +3195,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-08-11",
-    "days_since_last_commit": 140,
+    "days_since_last_commit": 141,
     "commits_last_30_days": 0,
     "commits_total": 4,
     "loc": 1094,
@@ -3949,7 +3949,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-19",
-    "days_since_last_commit": 40,
+    "days_since_last_commit": 41,
     "commits_last_30_days": 0,
     "commits_total": 46,
     "loc": 8436,
@@ -4005,7 +4005,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-11-19",
-    "days_since_last_commit": 40,
+    "days_since_last_commit": 41,
     "commits_last_30_days": 0,
     "commits_total": 14,
     "loc": 97,
@@ -4108,7 +4108,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-12-22",
-    "days_since_last_commit": 7,
+    "days_since_last_commit": 8,
     "commits_last_30_days": 8,
     "commits_total": 94,
     "loc": 311,
@@ -4597,7 +4597,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-09-18",
-    "days_since_last_commit": 102,
+    "days_since_last_commit": 103,
     "commits_last_30_days": 0,
     "commits_total": 47,
     "loc": 166,
@@ -4792,7 +4792,7 @@
    "is_fork": false,
    "activity": {
     "last_commit": "2026-10-19",
-    "days_since_last_commit": 71,
+    "days_since_last_commit": 72,
     "commits_last_30_days": 0,
     "commits_total": 164,
     "loc": 1940,
