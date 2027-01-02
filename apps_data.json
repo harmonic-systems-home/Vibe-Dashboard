@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:37:56.152258+00:00",
+  "generated_at": "2027-01-02T10:09:18.424434+00:00",
   "count": 11,
   "apps": [
     {
@@ -322,31 +322,18 @@
       },
       "store": {
         "state": "READY_FOR_DISTRIBUTION",
-        "version": "1.0.1",
+        "version": "1.0.2",
         "live": {
-          "version": "1.0.1",
-          "platforms": [
-            "macOS"
-          ]
-        },
-        "pending": {
           "version": "1.0.2",
-          "state": "WAITING_FOR_REVIEW",
-          "label": "Waiting for Review",
-          "category": "review",
           "platforms": [
             "macOS"
           ]
         },
+        "pending": null,
         "by_platform": {
           "macOS": {
-            "live": "1.0.1",
-            "pending": {
-              "version": "1.0.2",
-              "state": "WAITING_FOR_REVIEW",
-              "label": "Waiting for Review",
-              "category": "review"
-            }
+            "live": "1.0.2",
+            "pending": null
           }
         },
         "url": "https://apps.apple.com/app/id6780239795"
@@ -363,12 +350,9 @@
           "url": null
         },
         "macOS": {
-          "state": "update",
-          "live": "1.0.1",
-          "pending": {
-            "version": "1.0.2",
-            "label": "Waiting for Review"
-          },
+          "state": "live",
+          "live": "1.0.2",
+          "pending": null,
           "url": "https://apps.apple.com/app/id6780239795"
         },
         "visionOS": {
